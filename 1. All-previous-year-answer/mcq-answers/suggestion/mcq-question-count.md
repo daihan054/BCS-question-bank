@@ -7,10 +7,11 @@
 | english-language | 19 |
 | general-science | 18 |
 | bangla-bhasha | 16 |
+| computer-ict | 14 |
 | bangla-sahitya | 13 |
 | english-literature | 11 |
 
-**Total: 125**
+**Total: 139**
 
 ---
 
@@ -18,8 +19,8 @@
 
 | Exam | Subjects done |
 |---|---|
-| 50th BCS (2026-01-30) | বাংলা সাহিত্য ✓, বাংলা ভাষা ✓, English Literature ✓, English Language ✓, বাংলাদেশ বিষয়াবলি ✓, আন্তর্জাতিক বিষয়াবলি ✓, সাধারণ বিজ্ঞান ✓ |
+| 50th BCS (2026-01-30) | বাংলা সাহিত্য ✓, বাংলা ভাষা ✓, English Literature ✓, English Language ✓, বাংলাদেশ বিষয়াবলি ✓, আন্তর্জাতিক বিষয়াবলি ✓, সাধারণ বিজ্ঞান ✓, কম্পিউটার ও তথ্যপ্রযুক্তি ✓ |
 
-**বাকি সাবজেক্ট (50th BCS):** মানসিক দক্ষতা, কম্পিউটার ও তথ্যপ্রযুক্তি, ভূগোল-পরিবেশ, নৈতিকতা-সুশাসন, গাণিতিক যুক্তি (math — পরে)।
+**বাকি সাবজেক্ট (50th BCS):** মানসিক দক্ষতা, ভূগোল-পরিবেশ, নৈতিকতা-সুশাসন, গাণিতিক যুক্তি (math — পরে)।
 
 > Source: uttoron.academy public question bank (প্রশ্ন+অপশন+উত্তর). Explanation সব নিজের লেখা, কপি নয়। ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন explanation-এ নোট করা আছে।
