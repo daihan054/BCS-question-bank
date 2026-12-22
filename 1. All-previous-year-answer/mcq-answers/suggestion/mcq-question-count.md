@@ -11,9 +11,10 @@
 | ethics-governance | 14 |
 | bangla-sahitya | 13 |
 | english-literature | 11 |
+| mental-ability | 10 |
 | geography-environment | 5 |
 
-**Total: 158**
+**Total: 168**
 
 ---
 
@@ -21,8 +22,8 @@
 
 | Exam | Subjects done |
 |---|---|
-| 50th BCS (2026-01-30) | ৯টি General সাবজেক্ট (বাংলা সাহিত্য, বাংলা ভাষা, English Lit, English Lang, বাংলাদেশ, আন্তর্জাতিক, বিজ্ঞান, কম্পিউটার, নৈতিকতা) ✓ + ভূগোল-পরিবেশ ✓ |
+| 50th BCS (2026-01-30) | ১১টি সাবজেক্ট ✓ (বাংলা সাহিত্য, বাংলা ভাষা, English Lit, English Lang, বাংলাদেশ, আন্তর্জাতিক, বিজ্ঞান, কম্পিউটার, নৈতিকতা, ভূগোল, মানসিক দক্ষতা) |
 
-**বাকি সাবজেক্ট (50th BCS):** মানসিক দক্ষতা, গাণিতিক যুক্তি (math — KaTeX বলে আলাদা কৌশলে সবশেষে)।
+**বাকি (50th BCS):** গাণিতিক যুক্তি (math — KaTeX বলে আলাদা কৌশলে পরে)।
 
 > Source: uttoron.academy public question bank (প্রশ্ন+অপশন+উত্তর). Explanation সব নিজের লেখা, কপি নয়। ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন explanation-এ নোট করা আছে।
