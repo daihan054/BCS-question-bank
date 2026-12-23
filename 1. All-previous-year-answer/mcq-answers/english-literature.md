@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 178 questions
+**Table of Contents** — 5 subtopics · 183 questions
 
-- [Poetry (60)](#poetry-60)
-- [Drama (45)](#drama-45)
-- [Novel & Fiction (44)](#novel--fiction-44)
+- [Poetry (61)](#poetry-61)
+- [Drama (47)](#drama-47)
+- [Novel & Fiction (45)](#novel--fiction-45)
 - [Literary Movement & Criticism (21)](#literary-movement--criticism-21)
-- [Prose (8)](#prose-8)
+- [Prose (9)](#prose-9)
 
 <!-- TOC END -->
 
 ---
 
-## Poetry (60)
+## Poetry (61)
 
 1. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
    (a) Scholar Gipsy  
@@ -1035,9 +1035,26 @@
     </blockquote>
     </details>
 
-## Drama (45)
+61. **"Into the ____ of death rode the six hundred".** *[29th BCS 2009-08-14]*  
+    (a) city  
+    (b) tunnel  
+    (c) road  
+    (d) valley
 
-61. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+    answer: d — valley  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) valley।** পঙ্‌ক্তিটি Alfred Lord Tennyson-এর বিখ্যাত কবিতা ‘The Charge of the Light Brigade’-এর— ‘Into the valley of death rode the six hundred’।
+
+    </blockquote>
+    </details>
+
+## Drama (47)
+
+62. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
     (a) Pygmalion  
     (b) The Skin Game  
     (c) Waiting for Godot  
@@ -1054,7 +1071,7 @@
     </blockquote>
     </details>
 
-62. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+63. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
     (a) Oliver  
     (b) Orlando  
     (c) Jaques  
@@ -1071,7 +1088,7 @@
     </blockquote>
     </details>
 
-63. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+64. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
     (a) Christopher Marlowe  
     (b) Thomas Kyd  
     (c) William Haughton  
@@ -1090,7 +1107,7 @@
     </blockquote>
     </details>
 
-64. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
+65. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
     (a) a comedy  
     (b) a tragedy  
     (c) a historical novel  
@@ -1107,7 +1124,7 @@
     </blockquote>
     </details>
 
-65. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
+66. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
     (a) G. B. Shaw  
     (b) Oscar Wilde  
     (c) J. M. Synge  
@@ -1124,7 +1141,7 @@
     </blockquote>
     </details>
 
-66. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
+67. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
     (a) Macbeth  
     (b) King Lear  
     (c) Measure for Measure  
@@ -1141,7 +1158,7 @@
     </blockquote>
     </details>
 
-67. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
+68. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
     (a) Julius Caesar  
     (b) Romeo and Juliet  
     (c) The Tempest  
@@ -1158,7 +1175,7 @@
     </blockquote>
     </details>
 
-68. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
+69. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
     (a) Christopher Marlowe  
     (b) Henrick Ibsen  
     (c) John Milton  
@@ -1175,7 +1192,7 @@
     </blockquote>
     </details>
 
-69. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
+70. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
     (a) Jean Genet  
     (b) Samuel Beckett  
     (c) Harold Pinter  
@@ -1192,7 +1209,7 @@
     </blockquote>
     </details>
 
-70. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
+71. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
     (a) Hamlet  
     (b) Macbeth  
     (c) Othello  
@@ -1209,7 +1226,7 @@
     </blockquote>
     </details>
 
-71. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
+72. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
     (a) Horatio  
     (b) Hamlet  
     (c) King Lear  
@@ -1226,7 +1243,7 @@
     </blockquote>
     </details>
 
-72. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
+73. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
     (a) Macbeth  
     (b) Othello  
     (c) Hamlet  
@@ -1243,7 +1260,7 @@
     </blockquote>
     </details>
 
-73. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
+74. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
     (a) Julias Caesar  
     (b) Macbeth  
     (c) Comedy of Errors  
@@ -1260,7 +1277,7 @@
     </blockquote>
     </details>
 
-74. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
+75. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
     (a) Lady Macbeth  
     (b) Banquo  
     (c) Duncan  
@@ -1277,7 +1294,7 @@
     </blockquote>
     </details>
 
-75. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
+76. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
     (a) Harold Pinter  
     (b) G.B. Shaw  
     (c) T.S. Eliot  
@@ -1294,7 +1311,7 @@
     </blockquote>
     </details>
 
-76. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
+77. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
     (a) John Dryden  
     (b) William Congreve  
     (c) John Bunyan  
@@ -1311,7 +1328,7 @@
     </blockquote>
     </details>
 
-77. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
+78. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
     (a) The Tempest  
     (b) Hamlet  
     (c) Macbeth  
@@ -1328,7 +1345,7 @@
     </blockquote>
     </details>
 
-78. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
+79. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
     (a) a tragedy by William Shakespeare  
     (b) a poem by Lord Byron  
     (c) a play by Bernard Shaw  
@@ -1345,7 +1362,7 @@
     </blockquote>
     </details>
 
-79. **Who wrote the play ‘The Way of the World’?** *[43rd BCS 2021-10-29]*  
+80. **Who wrote the play ‘The Way of the World’?** *[43rd BCS 2021-10-29]*  
     (a) William Shakespeare  
     (b) William Congreve  
     (c) Ben Jonson  
@@ -1362,7 +1379,7 @@
     </blockquote>
     </details>
 
-80. **Where is the setting of the play ‘Hamlet’?** *[43rd BCS 2021-10-29]*  
+81. **Where is the setting of the play ‘Hamlet’?** *[43rd BCS 2021-10-29]*  
     (a) England  
     (b) Italy  
     (c) France  
@@ -1379,7 +1396,7 @@
     </blockquote>
     </details>
 
-81. **What kind of play is ‘Julius Ceasar’?** *[43rd BCS 2021-10-29]*  
+82. **What kind of play is ‘Julius Ceasar’?** *[43rd BCS 2021-10-29]*  
     (a) romantic  
     (b) anti-romantic  
     (c) comedy  
@@ -1396,7 +1413,7 @@
     </blockquote>
     </details>
 
-82. **‘Shylock’ is a character in the play-** *[41st BCS 2021-03-19]*  
+83. **‘Shylock’ is a character in the play-** *[41st BCS 2021-03-19]*  
     (a) Twelfth Night  
     (b) The Merchant of Venice  
     (c) Romeo and Juliet  
@@ -1413,7 +1430,7 @@
     </blockquote>
     </details>
 
-83. **The play ‘The Birthday Party’ is written by-** *[41st BCS 2021-03-19]*  
+84. **The play ‘The Birthday Party’ is written by-** *[41st BCS 2021-03-19]*  
     (a) Samuel Beckett  
     (b) Henry Livings  
     (c) Harold Pinter  
@@ -1430,7 +1447,7 @@
     </blockquote>
     </details>
 
-84. **‘Why, then, ‘its none to you, for there is nothing either good or bad, but thinking makes it so.’ This extract is taken from the drama-** *[41st BCS 2021-03-19]*  
+85. **‘Why, then, ‘its none to you, for there is nothing either good or bad, but thinking makes it so.’ This extract is taken from the drama-** *[41st BCS 2021-03-19]*  
     (a) King Lear  
     (b) Macbeth  
     (c) As You Like It  
@@ -1447,7 +1464,7 @@
     </blockquote>
     </details>
 
-85. **In Shakespeare’s play Hamlet, Hamlet was prince of-** *[41st BCS 2021-03-19]*  
+86. **In Shakespeare’s play Hamlet, Hamlet was prince of-** *[41st BCS 2021-03-19]*  
     (a) Norway  
     (b) Britain  
     (c) Denmark  
@@ -1464,7 +1481,7 @@
     </blockquote>
     </details>
 
-86. **‘Was this the face that launch’d a thousand ships, And burnt the topless towers of Ilium?’ Who speaks the famous lines?** *[41st BCS 2021-03-19]*  
+87. **‘Was this the face that launch’d a thousand ships, And burnt the topless towers of Ilium?’ Who speaks the famous lines?** *[41st BCS 2021-03-19]*  
     (a) Caesar  
     (b) Antony  
     (c) Faustus  
@@ -1481,7 +1498,7 @@
     </blockquote>
     </details>
 
-87. **The Character ‘Alfred Doolittle’ is taken from Shaw’s play titled-** *[41st BCS 2021-03-19]*  
+88. **The Character ‘Alfred Doolittle’ is taken from Shaw’s play titled-** *[41st BCS 2021-03-19]*  
     (a) Pygmalion  
     (b) Man and Superman  
     (c) The Doctor’s Dilemma  
@@ -1498,7 +1515,7 @@
     </blockquote>
     </details>
 
-88. **William Shakespeare was born in -** *[40th BCS 2019-05-03]*  
+89. **William Shakespeare was born in -** *[40th BCS 2019-05-03]*  
     (a) 1616  
     (b) 1664  
     (c) 1564  
@@ -1515,7 +1532,7 @@
     </blockquote>
     </details>
 
-89. **‘Sweet Helen make me immortal with a kiss.’ The sentence has been taken from the play-** *[40th BCS 2019-05-03]*  
+90. **‘Sweet Helen make me immortal with a kiss.’ The sentence has been taken from the play-** *[40th BCS 2019-05-03]*  
     (a) Remeo and Juliet  
     (b) Caesar and Cleopatra  
     (c) Doctor Faustus  
@@ -1532,7 +1549,7 @@
     </blockquote>
     </details>
 
-90. **‘What’s in a name? That which we call a rose By any other name would smell as sweet’- Who said this?** *[40th BCS 2019-05-03]*  
+91. **‘What’s in a name? That which we call a rose By any other name would smell as sweet’- Who said this?** *[40th BCS 2019-05-03]*  
     (a) Juliet  
     (b) Romeo  
     (c) Portia  
@@ -1549,7 +1566,7 @@
     </blockquote>
     </details>
 
-91. **‘All the perfumes of Arabia will not sweeten this little hand.’- Who said this?** *[40th BCS 2019-05-03]*  
+92. **‘All the perfumes of Arabia will not sweeten this little hand.’- Who said this?** *[40th BCS 2019-05-03]*  
     (a) Macbeth  
     (b) Lady Macbeth  
     (c) Lady Macduff  
@@ -1566,7 +1583,7 @@
     </blockquote>
     </details>
 
-92. **‘To be, or not to be that is the question,’ – is a famous soliloquy from –** *[39th BCS 2018-08-03]*  
+93. **‘To be, or not to be that is the question,’ – is a famous soliloquy from –** *[39th BCS 2018-08-03]*  
     (a) Macbeth  
     (b) King Lear  
     (c) Othello  
@@ -1583,7 +1600,7 @@
     </blockquote>
     </details>
 
-93. **Who is the author of ‘Man and Superman’?** *[38th BCS 2017-12-29]*  
+94. **Who is the author of ‘Man and Superman’?** *[38th BCS 2017-12-29]*  
     (a) G.B. Shaw  
     (b) Thomas Hardy  
     (c) Ernest Hemingway  
@@ -1600,7 +1617,7 @@
     </blockquote>
     </details>
 
-94. **The play ‘The Spanish Tragedy’ is written by–** *[38th BCS 2017-12-29]*  
+95. **The play ‘The Spanish Tragedy’ is written by–** *[38th BCS 2017-12-29]*  
     (a) Thomas Kyd  
     (b) Christopher Marlowe  
     (c) Shakespeare  
@@ -1617,7 +1634,7 @@
     </blockquote>
     </details>
 
-95. **Fill in the blank.‘_____’ is Shakespeare's last play.** *[37th BCS 2016-09-30]*  
+96. **Fill in the blank.‘_____’ is Shakespeare's last play.** *[37th BCS 2016-09-30]*  
     (a) As You Like It  
     (b) Macbeth  
     (c) Tempest  
@@ -1634,7 +1651,7 @@
     </blockquote>
     </details>
 
-96. **Who has written the play ‘Volpone’?** *[37th BCS 2016-09-30]*  
+97. **Who has written the play ‘Volpone’?** *[37th BCS 2016-09-30]*  
     (a) John Webster  
     (b) Ben Jonson  
     (c) Christopher Marlowe  
@@ -1651,7 +1668,7 @@
     </blockquote>
     </details>
 
-97. **Othello gave Desdemona _____ as a token of love :** *[37th BCS 2016-09-30]*  
+98. **Othello gave Desdemona _____ as a token of love :** *[37th BCS 2016-09-30]*  
     (a) Ring  
     (b) Handkerchief  
     (c) Pendant  
@@ -1668,7 +1685,7 @@
     </blockquote>
     </details>
 
-98. **Shakespeare's ‘Measure for Measure’ is a successful–** *[36th BCS 2016-01-08]*  
+99. **Shakespeare's ‘Measure for Measure’ is a successful–** *[36th BCS 2016-01-08]*  
     (a) tragedy  
     (b) comedy  
     (c) tragi-comedy  
@@ -1685,24 +1702,24 @@
     </blockquote>
     </details>
 
-99. **‘Frailty thy name is woman’–is a famous dialogue from.** *[36th BCS 2016-01-08]*  
-    (a) Christopher Marlowe  
-    (b) John Webstar  
-    (c) W. Shakespeare  
-    (d) T.S. Eliot
+100. **‘Frailty thy name is woman’–is a famous dialogue from.** *[36th BCS 2016-01-08]*  
+     (a) Christopher Marlowe  
+     (b) John Webstar  
+     (c) W. Shakespeare  
+     (d) T.S. Eliot
 
-    answer: c — W. Shakespeare  
+     answer: c — W. Shakespeare  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (c) W. Shakespeare।** ‘Frailty, thy name is woman’ শেক্সপিয়ারের ‘Hamlet’ নাটকের বিখ্যাত সংলাপ।
+     **সঠিক উত্তর: (c) W. Shakespeare।** ‘Frailty, thy name is woman’ শেক্সপিয়ারের ‘Hamlet’ নাটকের বিখ্যাত সংলাপ।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-100. **‘The Merchant of Venice’ is a Shakespearean play about–** *[36th BCS 2016-01-08]*  
+101. **‘The Merchant of Venice’ is a Shakespearean play about–** *[36th BCS 2016-01-08]*  
      (a) a Jew  
      (b) a Moor  
      (c) a Roman  
@@ -1719,7 +1736,7 @@
      </blockquote>
      </details>
 
-101. **The play ‘Candida’ is by–** *[36th BCS 2016-01-08]*  
+102. **The play ‘Candida’ is by–** *[36th BCS 2016-01-08]*  
      (a) James Joyce  
      (b) Shakespeare  
      (c) G. B. Shaw  
@@ -1736,7 +1753,7 @@
      </blockquote>
      </details>
 
-102. **The play Arms and the Man is by-** *[35th BCS 2015-03-06]*  
+103. **The play Arms and the Man is by-** *[35th BCS 2015-03-06]*  
      (a) James Joyce  
      (b) Samuel Beckett  
      (c) Arthur Miller  
@@ -1753,7 +1770,7 @@
      </blockquote>
      </details>
 
-103. **Othello is a Shakespeare's play about -** *[35th BCS 2015-03-06]*  
+104. **Othello is a Shakespeare's play about -** *[35th BCS 2015-03-06]*  
      (a) A Jew  
      (b) A Roman  
      (c) A Turk  
@@ -1770,7 +1787,7 @@
      </blockquote>
      </details>
 
-104. **Riders to the Sea is -** *[35th BCS 2015-03-06]*  
+105. **Riders to the Sea is -** *[35th BCS 2015-03-06]*  
      (a) an epic poem  
      (b) a novella  
      (c) a one-act play  
@@ -1787,7 +1804,7 @@
      </blockquote>
      </details>
 
-105. **"To be, or not to be, that is the question" is a famous dialogue from-** *[35th BCS 2015-03-06]*  
+106. **"To be, or not to be, that is the question" is a famous dialogue from-** *[35th BCS 2015-03-06]*  
      (a) Othello  
      (b) Romeo and Juliet  
      (c) Hamlet  
@@ -1804,9 +1821,43 @@
      </blockquote>
      </details>
 
-## Novel & Fiction (44)
+107. **"To be or not to be, that is the ____."** *[29th BCS 2009-08-14]*  
+     (a) meaning  
+     (b) question  
+     (c) answer  
+     (d) issue
 
-106. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
+     answer: b — question  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) question।** বিখ্যাত উক্তিটি শেক্সপিয়রের নাটক ‘Hamlet’-এর— ‘To be or not to be, that is the question’।
+
+     </blockquote>
+     </details>
+
+108. **Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream?** *[29th BCS 2009-08-14]*  
+     (a) Ben Johnson  
+     (b) Christopher Marlowe  
+     (c) John Dryden  
+     (d) William Shakespeare
+
+     answer: d — William Shakespeare  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) William Shakespeare।** ‘The Tempest’ ও ‘A Midsummer Night’s Dream’— উভয় নাটকের রচয়িতা উইলিয়াম শেক্সপিয়র।
+
+     </blockquote>
+     </details>
+
+## Novel & Fiction (45)
+
+109. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
      (a) pride  
      (b) lies  
      (c) peace & wisdom  
@@ -1823,7 +1874,7 @@
      </blockquote>
      </details>
 
-107. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
+110. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
      (a) Jane Eyre  
      (b) Emma  
      (c) Wuthering Heights  
@@ -1840,7 +1891,7 @@
      </blockquote>
      </details>
 
-108. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
+111. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
      (a) Shadow of the Moon by MM Kaye  
      (b) Bhowani Junction by John Masters  
      (c) Kim by Rudyard Kipling  
@@ -1857,7 +1908,7 @@
      </blockquote>
      </details>
 
-109. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
+112. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
      (a) Ellise Bellet  
      (b) Ellis Belle  
      (c) Ellis Bell  
@@ -1876,7 +1927,7 @@
      </blockquote>
      </details>
 
-110. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
+113. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
      (a) Robinson Crusoe  
      (b) A Doll’s House  
      (c) Vanity Fair  
@@ -1895,7 +1946,7 @@
      </blockquote>
      </details>
 
-111. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
+114. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
      (a) poet  
      (b) playwright  
      (c) politician  
@@ -1912,7 +1963,7 @@
      </blockquote>
      </details>
 
-112. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
+115. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
      (a) William Shakespeare  
      (b) William Wordsworth  
      (c) William Golding  
@@ -1929,7 +1980,7 @@
      </blockquote>
      </details>
 
-113. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
+116. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
      (a) E. M. Forster  
      (b) Virginia Woolf  
      (c) Aldous Leonard Huxley  
@@ -1946,7 +1997,7 @@
      </blockquote>
      </details>
 
-114. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
+117. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
      (a) Joseph Conrad  
      (b) Doris Lessing  
      (c) John Osborne  
@@ -1963,7 +2014,7 @@
      </blockquote>
      </details>
 
-115. **The two cities in A Tale of Two Cities are -** *[46th BCS 2024-04-26]*  
+118. **The two cities in A Tale of Two Cities are -** *[46th BCS 2024-04-26]*  
      (a) London and Manchester  
      (b) London and Paris  
      (c) Paris and New York  
@@ -1980,7 +2031,7 @@
      </blockquote>
      </details>
 
-116. **The author of A Farewell to Arms is -** *[46th BCS 2024-04-26]*  
+119. **The author of A Farewell to Arms is -** *[46th BCS 2024-04-26]*  
      (a) Somerset Maugham  
      (b) Ernest Hemingway  
      (c) D.H. Lawrence  
@@ -1997,7 +2048,7 @@
      </blockquote>
      </details>
 
-117. **Which novel is written by an Indian novelist?** *[46th BCS 2024-04-26]*  
+120. **Which novel is written by an Indian novelist?** *[46th BCS 2024-04-26]*  
      (a) The Ministry of Utmost Happiness  
      (b) The Return of the Native  
      (c) Things Fall Apart  
@@ -2014,7 +2065,7 @@
      </blockquote>
      </details>
 
-118. **Which of the following novels was written by George Orwell?** *[45th BCS 2023-05-19]*  
+121. **Which of the following novels was written by George Orwell?** *[45th BCS 2023-05-19]*  
      (a) 1984  
      (b) Brave New World  
      (c) A clockwork Orange  
@@ -2031,7 +2082,7 @@
      </blockquote>
      </details>
 
-119. **The character, Elizabeth Bennett, appears in the novel––** *[45th BCS 2023-05-19]*  
+122. **The character, Elizabeth Bennett, appears in the novel––** *[45th BCS 2023-05-19]*  
      (a) Pride and Prejudice  
      (b) Tess of the D’Urbervilles  
      (c) Wuthering Heights  
@@ -2048,7 +2099,7 @@
      </blockquote>
      </details>
 
-120. **Clym Yeobringht is the protagonist of the novel––** *[45th BCS 2023-05-19]*  
+123. **Clym Yeobringht is the protagonist of the novel––** *[45th BCS 2023-05-19]*  
      (a) David Copperfield  
      (b) Adam Bede  
      (c) A passage of India  
@@ -2065,7 +2116,7 @@
      </blockquote>
      </details>
 
-121. **Who wrote the picaresque novel titled ‘Tom Jones’?** *[44th BCS 2022-05-27]*  
+124. **Who wrote the picaresque novel titled ‘Tom Jones’?** *[44th BCS 2022-05-27]*  
      (a) Samuel Richardson  
      (b) Horace Walpole  
      (c) Henry Fielding  
@@ -2082,7 +2133,7 @@
      </blockquote>
      </details>
 
-122. **The story of ‘Moby Dick’ centres on-** *[44th BCS 2022-05-27]*  
+125. **The story of ‘Moby Dick’ centres on-** *[44th BCS 2022-05-27]*  
      (a) a mermaid  
      (b) a whale  
      (c) a crocodile  
@@ -2099,7 +2150,7 @@
      </blockquote>
      </details>
 
-123. **Who wrote the short story ‘The Ant and the Grasshopper’?** *[44th BCS 2022-05-27]*  
+126. **Who wrote the short story ‘The Ant and the Grasshopper’?** *[44th BCS 2022-05-27]*  
      (a) Guy de Maupassant  
      (b) W. Somerest Maugham  
      (c) J.K. Rawlings  
@@ -2116,7 +2167,7 @@
      </blockquote>
      </details>
 
-124. **Who is the author of ‘Jane Eyre’?** *[43rd BCS 2021-10-29]*  
+127. **Who is the author of ‘Jane Eyre’?** *[43rd BCS 2021-10-29]*  
      (a) Charlotte Bronte  
      (b) Emily Bronte  
      (c) Jane Austen  
@@ -2133,7 +2184,7 @@
      </blockquote>
      </details>
 
-125. **Which of the following novels is not written by an English writer?** *[43rd BCS 2021-10-29]*  
+128. **Which of the following novels is not written by an English writer?** *[43rd BCS 2021-10-29]*  
      (a) A Passage to India  
      (b) Sons and Lovers  
      (c) Once Hundred Years of Solitude  
@@ -2150,7 +2201,7 @@
      </blockquote>
      </details>
 
-126. **O’Henry was from-** *[43rd BCS 2021-10-29]*  
+129. **O’Henry was from-** *[43rd BCS 2021-10-29]*  
      (a) Canada  
      (b) America  
      (c) England  
@@ -2167,7 +2218,7 @@
      </blockquote>
      </details>
 
-127. **Who is the author of the novel ‘The God of Small Things’?** *[43rd BCS 2021-10-29]*  
+130. **Who is the author of the novel ‘The God of Small Things’?** *[43rd BCS 2021-10-29]*  
      (a) Thomas Hardy  
      (b) Jhumpa Lahiri  
      (c) R. K. Narayan  
@@ -2184,7 +2235,7 @@
      </blockquote>
      </details>
 
-128. **‘Moby Dick’ a novel, was written by-** *[43rd BCS 2021-10-29]*  
+131. **‘Moby Dick’ a novel, was written by-** *[43rd BCS 2021-10-29]*  
      (a) Herman Melville  
      (b) Nathaniel Hawthorne  
      (c) Mark Twain  
@@ -2201,7 +2252,7 @@
      </blockquote>
      </details>
 
-129. **“A Passage to India” is written by:** *[42nd BCS (Special-Health) 2021-02-26]*  
+132. **“A Passage to India” is written by:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) E.M. Forster  
      (b) Nirad C. Chaudhuri  
      (c) Rudyard Kipling  
@@ -2218,7 +2269,7 @@
      </blockquote>
      </details>
 
-130. **Who wrote Dr. Zivago?** *[42nd BCS (Special-Health) 2021-02-26]*  
+133. **Who wrote Dr. Zivago?** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) Maxim Gorky  
      (b) Boris Pastornak  
      (c) Fyodor Dostoevsky  
@@ -2235,7 +2286,7 @@
      </blockquote>
      </details>
 
-131. **‘Vanity Fair’ is a novel written by-** *[41st BCS 2021-03-19]*  
+134. **‘Vanity Fair’ is a novel written by-** *[41st BCS 2021-03-19]*  
      (a) D. H. Lawrence  
      (b) William Makepeace Thackeray  
      (c) Joseph Conrad  
@@ -2252,7 +2303,7 @@
      </blockquote>
      </details>
 
-132. **‘Pip’ is the protagonist in Charles Dickens’ novel-** *[41st BCS 2021-03-19]*  
+135. **‘Pip’ is the protagonist in Charles Dickens’ novel-** *[41st BCS 2021-03-19]*  
      (a) A Christmas Carol  
      (b) A Tale of Two Cities  
      (c) Oliver Twist  
@@ -2269,7 +2320,7 @@
      </blockquote>
      </details>
 
-133. **‘Lady Chatterley’s Lover’ was written by the author of-** *[41st BCS 2021-03-19]*  
+136. **‘Lady Chatterley’s Lover’ was written by the author of-** *[41st BCS 2021-03-19]*  
      (a) Lord Jim  
      (b) The Rainbow  
      (c) Ulysses  
@@ -2286,7 +2337,7 @@
      </blockquote>
      </details>
 
-134. **Who is the author of the first scientific romance ‘The Time Machine’?** *[41st BCS 2021-03-19]*  
+137. **Who is the author of the first scientific romance ‘The Time Machine’?** *[41st BCS 2021-03-19]*  
      (a) H. G. Wells  
      (b) Samuel Butler  
      (c) Henry James  
@@ -2303,7 +2354,7 @@
      </blockquote>
      </details>
 
-135. **Adela Quested and Mrs. Moore are characters from the novel-** *[41st BCS 2021-03-19]*  
+138. **Adela Quested and Mrs. Moore are characters from the novel-** *[41st BCS 2021-03-19]*  
      (a) David Copperfield  
      (b) The Return of the Native  
      (c) A Passage to India  
@@ -2320,7 +2371,7 @@
      </blockquote>
      </details>
 
-136. **‘Ulysses’ is a novel written by-** *[40th BCS 2019-05-03]*  
+139. **‘Ulysses’ is a novel written by-** *[40th BCS 2019-05-03]*  
      (a) Joseph Conrad  
      (b) Thomas Hardy  
      (c) Charles Dickens  
@@ -2337,7 +2388,7 @@
      </blockquote>
      </details>
 
-137. **The short story ‘The Diamond Necklace’ was written by-** *[40th BCS 2019-05-03]*  
+140. **The short story ‘The Diamond Necklace’ was written by-** *[40th BCS 2019-05-03]*  
      (a) Guy de Maupassant  
      (b) O Henry  
      (c) Somerset Maugham  
@@ -2354,7 +2405,7 @@
      </blockquote>
      </details>
 
-138. **Who is the central character of ‘Wuthering Height’' by Emily Bronte?** *[40th BCS 2019-05-03]*  
+141. **Who is the central character of ‘Wuthering Height’' by Emily Bronte?** *[40th BCS 2019-05-03]*  
      (a) Mr. Earnshaw  
      (b) Catherine  
      (c) Heathcliff  
@@ -2371,7 +2422,7 @@
      </blockquote>
      </details>
 
-139. **‘A Christmas Carol’ is a ___ by Charles Dickens.** *[39th BCS 2018-08-03]*  
+142. **‘A Christmas Carol’ is a ___ by Charles Dickens.** *[39th BCS 2018-08-03]*  
      (a) ballad  
      (b) sketch story  
      (c) historical novel  
@@ -2388,7 +2439,7 @@
      </blockquote>
      </details>
 
-140. **Who among the following Indian English writers is famous novelist?** *[38th BCS 2017-12-29]*  
+143. **Who among the following Indian English writers is famous novelist?** *[38th BCS 2017-12-29]*  
      (a) Gayatri Chakravorty Spivak  
      (b) R.K. Narayan  
      (c) Nissim Ezekiel  
@@ -2405,7 +2456,7 @@
      </blockquote>
      </details>
 
-141. **‘The Sun Also Rises’ is a novel written by–** *[37th BCS 2016-09-30]*  
+144. **‘The Sun Also Rises’ is a novel written by–** *[37th BCS 2016-09-30]*  
      (a) Charles Dickens  
      (b) Hermanne Melville  
      (c) Earnest Hemingway  
@@ -2422,7 +2473,7 @@
      </blockquote>
      </details>
 
-142. **‘David Copperfield’ is a/an _____ novel.** *[36th BCS 2016-01-08]*  
+145. **‘David Copperfield’ is a/an _____ novel.** *[36th BCS 2016-01-08]*  
      (a) Victorian  
      (b) Eligabethan  
      (c) Romantic  
@@ -2439,7 +2490,7 @@
      </blockquote>
      </details>
 
-143. **Which of the following books is written by Thomas Hardy?** *[36th BCS 2016-01-08]*  
+146. **Which of the following books is written by Thomas Hardy?** *[36th BCS 2016-01-08]*  
      (a) Vanity Fair  
      (b) The Return of the Native  
      (c) Pride and Prejudice  
@@ -2456,7 +2507,7 @@
      </blockquote>
      </details>
 
-144. **London town is found a living being in the works of–** *[36th BCS 2016-01-08]*  
+147. **London town is found a living being in the works of–** *[36th BCS 2016-01-08]*  
      (a) Thomas Hardy  
      (b) Charles Dickens  
      (c) W. Congreve  
@@ -2473,7 +2524,7 @@
      </blockquote>
      </details>
 
-145. **“A Passage to India” is written by–** *[36th BCS 2016-01-08]*  
+148. **“A Passage to India” is written by–** *[36th BCS 2016-01-08]*  
      (a) E.M. Forster  
      (b) Rudyard Kipling  
      (c) Galls Worthy  
@@ -2490,7 +2541,7 @@
      </blockquote>
      </details>
 
-146. **Who of the following writers was not a novelist?** *[36th BCS 2016-01-08]*  
+149. **Who of the following writers was not a novelist?** *[36th BCS 2016-01-08]*  
      (a) Charles Dickens  
      (b) W.B. Yeats  
      (c) James Joyce  
@@ -2507,7 +2558,7 @@
      </blockquote>
      </details>
 
-147. **Who among the following writers is not a Nobel Laureate?** *[35th BCS 2015-03-06]*  
+150. **Who among the following writers is not a Nobel Laureate?** *[35th BCS 2015-03-06]*  
      (a) T.S. Eliot  
      (b) Toni Morrison  
      (c) Grahame Greene  
@@ -2524,7 +2575,7 @@
      </blockquote>
      </details>
 
-148. **Find the odd-man-out –** *[35th BCS 2015-03-06]*  
+151. **Find the odd-man-out –** *[35th BCS 2015-03-06]*  
      (a) George Eliot  
      (b) Thomas Hardy  
      (c) Joseph Conrad  
@@ -2541,7 +2592,7 @@
      </blockquote>
      </details>
 
-149. **Find the odd-man-out-** *[35th BCS 2015-03-06]*  
+152. **Find the odd-man-out-** *[35th BCS 2015-03-06]*  
      (a) The Bluest Eye  
      (b) Sula  
      (c) As I Lay Dying  
@@ -2558,9 +2609,26 @@
      </blockquote>
      </details>
 
+153. **Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?** *[29th BCS 2009-08-14]*  
+     (a) Thomas Hardy  
+     (b) Jane Austen  
+     (c) George Eliot  
+     (d) Charles Dickens
+
+     answer: d — Charles Dickens  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Charles Dickens।** ‘David Copperfield’ ও ‘A Tale of Two Cities’— উভয় উপন্যাসের লেখক ইংরেজ ঔপন্যাসিক চার্লস ডিকেন্স।
+
+     </blockquote>
+     </details>
+
 ## Literary Movement & Criticism (21)
 
-150. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+154. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
      (a) Ordinary life  
      (b) Everyday language  
      (c) Expression of feelings rather than action or plot  
@@ -2577,7 +2645,7 @@
      </blockquote>
      </details>
 
-151. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+155. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
      (a) Coleridge  
      (b) William Wordsworth  
      (c) TS Eliot  
@@ -2594,7 +2662,7 @@
      </blockquote>
      </details>
 
-152. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
+156. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
      (a) George Orwell  
      (b) Aldous Leonard Huxley  
      (c) T. S. Eliot  
@@ -2611,7 +2679,7 @@
      </blockquote>
      </details>
 
-153. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
+157. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
      (a) French revolution  
      (b) Industrial Revolution  
      (c) Russian Revolution  
@@ -2628,7 +2696,7 @@
      </blockquote>
      </details>
 
-154. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
+158. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
      (a) The Victorian Age  
      (b) The Elizabethan Age  
      (c) The Eighteen century  
@@ -2645,7 +2713,7 @@
      </blockquote>
      </details>
 
-155. **Who is not an Irish writer?** *[43rd BCS 2021-10-29]*  
+159. **Who is not an Irish writer?** *[43rd BCS 2021-10-29]*  
      (a) Oscar Wilde  
      (b) James Joyce  
      (c) Jonathan Swift  
@@ -2662,7 +2730,7 @@
      </blockquote>
      </details>
 
-156. **‘Jacobean Period’ of English Literature refers to–** *[38th BCS 2017-12-29]*  
+160. **‘Jacobean Period’ of English Literature refers to–** *[38th BCS 2017-12-29]*  
      (a) 1558-1603  
      (b) 1625-1649  
      (c) 1603-1625  
@@ -2679,7 +2747,7 @@
      </blockquote>
      </details>
 
-157. **The literary term ‘euphemism’ means–** *[38th BCS 2017-12-29]*  
+161. **The literary term ‘euphemism’ means–** *[38th BCS 2017-12-29]*  
      (a) vague idea  
      (b) in offensive expression  
      (c) a sonnet  
@@ -2696,7 +2764,7 @@
      </blockquote>
      </details>
 
-158. **Which period is known as ‘The golden age of English literature’?** *[38th BCS 2017-12-29]*  
+162. **Which period is known as ‘The golden age of English literature’?** *[38th BCS 2017-12-29]*  
      (a) The Victorian age  
      (b) The Elizabethan age  
      (c) The Restoration age  
@@ -2713,7 +2781,7 @@
      </blockquote>
      </details>
 
-159. **Shakespeare composed much of his plays in what sort of verse?** *[37th BCS 2016-09-30]*  
+163. **Shakespeare composed much of his plays in what sort of verse?** *[37th BCS 2016-09-30]*  
      (a) Alliterative verse  
      (b) Sonnet form  
      (c) Iambic pentameter  
@@ -2730,7 +2798,7 @@
      </blockquote>
      </details>
 
-160. **The repetition of beginning consonant sound is know as–** *[37th BCS 2016-09-30]*  
+164. **The repetition of beginning consonant sound is know as–** *[37th BCS 2016-09-30]*  
      (a) Personification  
      (b) onomatopoeia  
      (c) alliteration  
@@ -2747,7 +2815,7 @@
      </blockquote>
      </details>
 
-161. **Which of the following is not a poetic tradition?** *[37th BCS 2016-09-30]*  
+165. **Which of the following is not a poetic tradition?** *[37th BCS 2016-09-30]*  
      (a) The Epic  
      (b) The Comic  
      (c) The Occult  
@@ -2764,7 +2832,7 @@
      </blockquote>
      </details>
 
-162. **The comparison of unlike things using the words like on as is known to be–** *[37th BCS 2016-09-30]*  
+166. **The comparison of unlike things using the words like on as is known to be–** *[37th BCS 2016-09-30]*  
      (a) metaphor  
      (b) simile  
      (c) alliteration  
@@ -2781,7 +2849,7 @@
      </blockquote>
      </details>
 
-163. **‘Restoration period’ in English literature refers to–** *[37th BCS 2016-09-30]*  
+167. **‘Restoration period’ in English literature refers to–** *[37th BCS 2016-09-30]*  
      (a) 1560  
      (b) 1660  
      (c) 1760  
@@ -2798,7 +2866,7 @@
      </blockquote>
      </details>
 
-164. **The romantic age in English literature began with the publication of–** *[36th BCS 2016-01-08]*  
+168. **The romantic age in English literature began with the publication of–** *[36th BCS 2016-01-08]*  
      (a) Preface to Shakespeare  
      (b) Perface to Lyrical Ballads  
      (c) Preface to Ancient Mariners  
@@ -2815,7 +2883,7 @@
      </blockquote>
      </details>
 
-165. **Which of the following writers belongs to the romantic period in English literature?** *[36th BCS 2016-01-08]*  
+169. **Which of the following writers belongs to the romantic period in English literature?** *[36th BCS 2016-01-08]*  
      (a) A. Tennyson  
      (b) Alexander Pope  
      (c) John Dryden  
@@ -2832,7 +2900,7 @@
      </blockquote>
      </details>
 
-166. **The Climax of a plot is what happens–** *[36th BCS 2016-01-08]*  
+170. **The Climax of a plot is what happens–** *[36th BCS 2016-01-08]*  
      (a) in the beginning  
      (b) at the height  
      (c) at the end  
@@ -2849,7 +2917,7 @@
      </blockquote>
      </details>
 
-167. **‘Man is a political animal’– who said this?** *[36th BCS 2016-01-08]*  
+171. **‘Man is a political animal’– who said this?** *[36th BCS 2016-01-08]*  
      (a) Dante  
      (b) Plato  
      (c) Aristotle  
@@ -2866,7 +2934,7 @@
      </blockquote>
      </details>
 
-168. **The 'climax' of a plot is what happens-** *[35th BCS 2015-03-06]*  
+172. **The 'climax' of a plot is what happens-** *[35th BCS 2015-03-06]*  
      (a) in the beginning  
      (b) at the end  
      (c) at the height  
@@ -2883,7 +2951,7 @@
      </blockquote>
      </details>
 
-169. **Which of the following writers belong to the Elizabethan period?** *[35th BCS 2015-03-06]*  
+173. **Which of the following writers belong to the Elizabethan period?** *[35th BCS 2015-03-06]*  
      (a) Christopher Marlowe  
      (b) Alexander Pope  
      (c) John Dryden  
@@ -2900,7 +2968,7 @@
      </blockquote>
      </details>
 
-170. **Class relations and societal conflict is the key understanding of-** *[35th BCS 2015-03-06]*  
+174. **Class relations and societal conflict is the key understanding of-** *[35th BCS 2015-03-06]*  
      (a) Feminism  
      (b) Formalism  
      (c) Structuralism  
@@ -2917,9 +2985,9 @@
      </blockquote>
      </details>
 
-## Prose (8)
+## Prose (9)
 
-171. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+175. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
      (a) Holy Living and Holy Dying  
      (b) Areopagitica  
      (c) Religio Medici  
@@ -2936,7 +3004,7 @@
      </blockquote>
      </details>
 
-172. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+176. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
      (a) Claire Clairmont  
      (b) Marry Wollstonecraft  
      (c) Mary Wollstonecraft Godwin  
@@ -2955,7 +3023,7 @@
      </blockquote>
      </details>
 
-173. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
+177. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
      (a) Francis Bacon  
      (b) George Orwell  
      (c) Joseph Addison  
@@ -2972,7 +3040,7 @@
      </blockquote>
      </details>
 
-174. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
+178. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
      (a) Samuel Johnson  
      (b) T.S. Eliot  
      (c) John Dryden  
@@ -2989,7 +3057,7 @@
      </blockquote>
      </details>
 
-175. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
+179. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
      (a) Alexander Pope  
      (b) Jonathan Swift  
      (c) John Dryden  
@@ -3006,7 +3074,7 @@
      </blockquote>
      </details>
 
-176. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
+180. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
      (a) essayist  
      (b) dramatist  
      (c) novelist  
@@ -3023,7 +3091,7 @@
      </blockquote>
      </details>
 
-177. **The most famous satirist in English literature is–** *[38th BCS 2017-12-29]*  
+181. **The most famous satirist in English literature is–** *[38th BCS 2017-12-29]*  
      (a) Jonathan Swift  
      (b) Alexander Pope  
      (c) Joseph Addison  
@@ -3040,7 +3108,7 @@
      </blockquote>
      </details>
 
-178. **Who wrote “Biographia Literaria”?** *[37th BCS 2016-09-30]*  
+182. **Who wrote “Biographia Literaria”?** *[37th BCS 2016-09-30]*  
      (a) Lord Byron  
      (b) P.B. Shelley  
      (c) S.T. Coleridge  
@@ -3053,6 +3121,23 @@
      <blockquote>
 
      **সঠিক উত্তর: (c) S.T. Coleridge।** সাহিত্য-সমালোচনার বিখ্যাত গ্রন্থ ‘Biographia Literaria’ এস.টি. কোলরিজের রচনা।
+
+     </blockquote>
+     </details>
+
+183. **"I have a ____ that one day this nation will live out the true meaning of its creed that all men are created equal."** *[29th BCS 2009-08-14]*  
+     (a) desire  
+     (b) hope  
+     (c) dream  
+     (d) wish
+
+     answer: c — dream  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) dream।** উক্তিটি মার্টিন লুথার কিং জুনিয়রের বিখ্যাত ভাষণ ‘I Have a Dream’ (১৯৬৩)-এর অংশ।
 
      </blockquote>
      </details>
