@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| international-affairs | 61 |
-| bangladesh-affairs | 56 |
-| english-language | 50 |
-| math | 46 |
-| bangla-bhasha | 45 |
-| bangla-sahitya | 25 |
-| english-literature | 21 |
-| general-science | 19 |
-| mental-ability | 16 |
-| computer-ict | 15 |
-| geography-environment | 14 |
-| ethics-governance | 14 |
+| bangladesh-affairs | 86 |
+| international-affairs | 81 |
+| english-language | 70 |
+| bangla-bhasha | 61 |
+| math | 61 |
+| bangla-sahitya | 44 |
+| english-literature | 36 |
+| general-science | 34 |
+| mental-ability | 31 |
+| computer-ict | 30 |
+| ethics-governance | 24 |
+| geography-environment | 24 |
 
-**Total: 382**
+**Total: 582**
 
 ---
 
@@ -23,14 +23,24 @@
 
 | Exam | Status |
 |---|---|
-| 50th BCS (2026-01-30) | ✅ সম্পূর্ণ — ১২টি সাবজেক্ট (math সহ), ১৮২ প্রশ্ন |
-| 49th BCS (2025-10-10) | ✅ সম্পূর্ণ — স্পেশাল (এডুকেশন) জেনারেল পার্ট, ১০০ প্রশ্ন বিষয়ভিত্তিক মার্জড |
-| 48th BCS (2025-07-18) | ✅ সম্পূর্ণ — স্পেশাল (হেলথ) জেনারেল পার্ট, ১০০ প্রশ্ন বিষয়ভিত্তিক মার্জড |
+| 50th BCS (2026-01-30) | ✅ সম্পূর্ণ — ১৮২ প্রশ্ন |
+| 49th BCS (2025-10-10) | ✅ সম্পূর্ণ — স্পেশাল (এডুকেশন), ১০০ প্রশ্ন |
+| 48th BCS (2025-07-18) | ✅ সম্পূর্ণ — স্পেশাল (হেলথ), ১০০ প্রশ্ন |
+| 47th BCS (2025-09-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 47th BCS → 46th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 46th BCS → 45th BCS → ... → 10th BCS (একই লুপে)।
 
-### চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন (সংক্ষেপে)
-**৪৯তম:** math Q85 (ত্রিভুজ, সঠিক PR=2PQ; override), math Q18 (ল.সা.গু ছাপার ভুল), international Q69 (IWT সঠিক ১৯৬০ অপশনে নেই), bangladesh Q90 (দ্বি-জাতি তত্ত্ব→RSS override), english Q48 (passive b/c উভয়ই শুদ্ধ), bangla-bhasha Q76/Q87 (বিতর্কিত, নোটসহ)।
-**৪৮তম:** bangladesh Q81 (কৃষি % — সাম্প্রতিক ~১০.৯৪%, অপশনে নেই → flawed), bangladesh Q65 (জিডিপি খাত ১৫ পুরনো; বর্তমানে ১৯), math Q28 ও Q84 (চিত্রনির্ভর— চিত্র ছাড়া উত্তর+ব্যাখ্যা দেওয়া)।
+### ৪৭তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **math Q164** (x³+8/x³): সঠিক 28√5 (C); উৎসে ভুল (A) → override।
+- **math Q165** (|x−5|<2): সঠিক {4,5,6} (C); উৎসে ভুল (B) → override।
+- **math Q166** (উৎপাদক x−3, k): সঠিক −120 (C); উৎসে ভুল (A) → override।
+- **international Q110** (ফোরদো কেন্দ্র): কোম (Qom) প্রদেশে— অপশনে নেই → flawed।
+- **science Q139** (ইথার মিথ্যা): কাল্পনিক ইথার রাসায়নিক তরল নয় → (a); modern physics-এ (c)-ও মিথ্যা, তাই বিতর্কিত।
+- **ICT Q146** (clock cycle 4GHz): সঠিক ০.২৫ ns— অপশনে নেই (a সম্ভবত টাইপো) → flawed।
+- চিত্রনির্ভর কয়েকটি (mental Q178/179/180/188/190, math Q28/Q84 আগের সেটে): চিত্র ছাড়া উত্তর+ব্যাখ্যা দেওয়া।
 
-> Source: uttoron.academy public question bank (প্রশ্ন+অপশন+উত্তর). Explanation সব নিজের লেখা, কপি নয়। ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন explanation-এ নোট করা আছে। গাণিতিক যুক্তির সমীকরণ Unicode-এ ট্রান্সক্রাইব করা।
+### আগের সেটে চিহ্নিত (৪৯তম/৪৮তম)
+- ৪৯তম: math Q85 (override→C), international Q69 (IWT সঠিক ১৯৬০ অপশনে নেই), bangladesh Q90 (দ্বি-জাতি→RSS override)।
+- ৪৮তম: bangladesh Q81 (কৃষি% ~১০.৯৪ অপশনে নেই), Q65 (জিডিপি খাত ১৫ পুরনো→বর্তমানে ১৯)।
+
+> Source: uttoron.academy public question bank (প্রশ্ন+অপশন+উত্তর). Explanation সব নিজের লেখা, কপি নয়। ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন explanation-এ নোট করা আছে। গাণিতিক যুক্তির সমীকরণ Unicode-এ ট্রান্সক্রাইব করা। উৎসের উত্তর-কি রেন্ডার-সেটল অবস্থায় যাচাই করা হয়েছে।
