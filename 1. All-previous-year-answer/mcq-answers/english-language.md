@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 97 questions
+**Table of Contents** — 8 subtopics · 123 questions
 
-- [Parts of Speech (34)](#parts-of-speech-34)
-- [Vocabulary (synonym, antonym, spelling, meaning) (20)](#vocabulary-synonym-antonym-spelling-meaning-20)
-- [Clause & Sentence Types (13)](#clause--sentence-types-13)
-- [Idioms, Phrases & Proverbs (10)](#idioms-phrases--proverbs-10)
-- [Preposition (8)](#preposition-8)
-- [Voice (7)](#voice-7)
-- [Tense ও Conditional (3)](#tense-ও-conditional-3)
+- [Parts of Speech (37)](#parts-of-speech-37)
+- [Vocabulary (synonym, antonym, spelling, meaning) (30)](#vocabulary-synonym-antonym-spelling-meaning-30)
+- [Clause & Sentence Types (16)](#clause--sentence-types-16)
+- [Idioms, Phrases & Proverbs (13)](#idioms-phrases--proverbs-13)
+- [Preposition (12)](#preposition-12)
+- [Voice (9)](#voice-9)
+- [Tense ও Conditional (4)](#tense-ও-conditional-4)
 - [Narration (2)](#narration-2)
 
 <!-- TOC END -->
 
 ---
 
-## Parts of Speech (34)
+## Parts of Speech (37)
 
 1. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
    (a) sleep  
@@ -608,9 +608,60 @@
     </blockquote>
     </details>
 
-## Vocabulary (synonym, antonym, spelling, meaning) (20)
+35. **She insisted on ––– leaving the house.** *[45th BCS 2023-05-19]*  
+    (a) he  
+    (b) him  
+    (c) himself  
+    (d) his
 
-35. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
+    answer: d — his  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) his।** Preposition (on)-এর পরে gerund (leaving) থাকলে তার কর্তা possessive form-এ বসে— তাই ‘his leaving’ সঠিক।
+
+    </blockquote>
+    </details>
+
+36. **Choose the right form of verb: The boy (to lie) on the floor yesterday.** *[45th BCS 2023-05-19]*  
+    (a) lies  
+    (b) lied  
+    (c) lay  
+    (d) layed
+
+    answer: c — lay  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) lay।** ‘lie’ (শোয়া) অকর্মক ক্রিয়ার past form ‘lay’। ‘yesterday’ থাকায় past tense দরকার— তাই ‘lay’। (‘lied’ হলো মিথ্যা বলার past।)
+
+    </blockquote>
+    </details>
+
+37. **Choose the correct sentence:** *[45th BCS 2023-05-19]*  
+    (a) He discussed the matter.  
+    (b) He discussed about the mater.  
+    (c) He discussed on the matter.  
+    (d) None of the above.
+
+    answer: a — He discussed the matter.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) He discussed the matter.** ‘discuss’ একটি সকর্মক (transitive) ক্রিয়া— এর পরে সরাসরি object বসে, কোনো preposition (about/on) লাগে না।
+
+    </blockquote>
+    </details>
+
+## Vocabulary (synonym, antonym, spelling, meaning) (30)
+
+38. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
     (a) shrewdness  
     (b) dullness  
     (c) discerning  
@@ -627,7 +678,7 @@
     </blockquote>
     </details>
 
-36. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
+39. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
     (a) diletante  
     (b) homonym  
     (c) cromulent  
@@ -644,7 +695,7 @@
     </blockquote>
     </details>
 
-37. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
+40. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
     (a) terminal  
     (b) aerodrome  
     (c) hanger  
@@ -661,7 +712,7 @@
     </blockquote>
     </details>
 
-38. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
+41. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
     (a) nocturnal  
     (b) diurnal  
     (c) cathemeral  
@@ -678,7 +729,7 @@
     </blockquote>
     </details>
 
-39. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
+42. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
     (a) Gazete  
     (b) Gazzete  
     (c) Gaggete  
@@ -695,7 +746,7 @@
     </blockquote>
     </details>
 
-40. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
+43. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
     (a) masculine  
     (b) feminine  
     (c) neuter  
@@ -712,7 +763,7 @@
     </blockquote>
     </details>
 
-41. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
+44. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
     (a) Conscintious  
     (b) Consientious  
     (c) concientious  
@@ -731,7 +782,7 @@
     </blockquote>
     </details>
 
-42. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
+45. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
     (a) immigrant  
     (b) expatriate  
     (c) emigrant  
@@ -750,7 +801,7 @@
     </blockquote>
     </details>
 
-43. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
+46. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
     (a) placidity  
     (b) composure  
     (c) apprehension  
@@ -769,7 +820,7 @@
     </blockquote>
     </details>
 
-44. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
+47. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
     (a) ugly  
     (b) spacious  
     (c) spatial  
@@ -786,7 +837,7 @@
     </blockquote>
     </details>
 
-45. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
+48. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
     (a) Pneumonia  
     (b) Dyspepsia  
     (c) Gastitris  
@@ -803,7 +854,7 @@
     </blockquote>
     </details>
 
-46. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
+49. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
     (a) Repeatition  
     (b) Repeatation  
     (c) Repetition  
@@ -820,7 +871,7 @@
     </blockquote>
     </details>
 
-47. **A speech made without any previous thought, preparation or practice is called a/an ____.** *[47th BCS 2025-09-19]*  
+50. **A speech made without any previous thought, preparation or practice is called a/an ____.** *[47th BCS 2025-09-19]*  
     (a) free speech  
     (b) extempore speech  
     (c) maiden speech  
@@ -837,7 +888,7 @@
     </blockquote>
     </details>
 
-48. **Find out the correctly spelt word:** *[47th BCS 2025-09-19]*  
+51. **Find out the correctly spelt word:** *[47th BCS 2025-09-19]*  
     (a) reminiscence  
     (b) reminescence  
     (c) reminicense  
@@ -854,7 +905,7 @@
     </blockquote>
     </details>
 
-49. **Select the synonym for ‘inclement’:** *[47th BCS 2025-09-19]*  
+52. **Select the synonym for ‘inclement’:** *[47th BCS 2025-09-19]*  
     (a) affable  
     (b) mild  
     (c) rough  
@@ -871,7 +922,7 @@
     </blockquote>
     </details>
 
-50. **Choose the antonym of ‘controversy:** *[47th BCS 2025-09-19]*  
+53. **Choose the antonym of ‘controversy:** *[47th BCS 2025-09-19]*  
     (a) contention  
     (b) bickering  
     (c) unanimity  
@@ -888,7 +939,7 @@
     </blockquote>
     </details>
 
-51. **সঠিক বানান কোনটি, চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
+54. **সঠিক বানান কোনটি, চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
     (a) Consciencious  
     (b) Conscienctious  
     (c) Consciencitious  
@@ -905,7 +956,7 @@
     </blockquote>
     </details>
 
-52. **‘Ubiquitous’ সমার্থক শব্দ কোনটি চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
+55. **‘Ubiquitous’ সমার্থক শব্দ কোনটি চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
     (a) Scarce  
     (b) Abundant  
     (c) Widespread  
@@ -922,7 +973,7 @@
     </blockquote>
     </details>
 
-53. **The antonym of ‘boisterous’ is -** *[46th BCS 2024-04-26]*  
+56. **The antonym of ‘boisterous’ is -** *[46th BCS 2024-04-26]*  
     (a) noisy  
     (b) quit  
     (c) unruly  
@@ -939,7 +990,7 @@
     </blockquote>
     </details>
 
-54. **‘Plagiarism’ means-** *[46th BCS 2024-04-26]*  
+57. **‘Plagiarism’ means-** *[46th BCS 2024-04-26]*  
     (a) the act of using someones else’s idea as one’s own.  
     (b) the act of planning everything beforehand.  
     (c) the act of playing a musical instrument.  
@@ -956,9 +1007,179 @@
     </blockquote>
     </details>
 
-## Clause & Sentence Types (13)
+58. **Millennium is a period of–––** *[45th BCS 2023-05-19]*  
+    (a) 100 year  
+    (b) 1000 year  
+    (c) 1 million year  
+    (d) 1 million year
 
-55. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
+    answer: b — 1000 year  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) 1000 year।** Millennium অর্থ সহস্রাব্দ, অর্থাৎ ১০০০ বছরের সময়কাল। (century = ১০০ বছর।)
+
+    </blockquote>
+    </details>
+
+59. **The synonyms of ‘altitude’ is–––** *[45th BCS 2023-05-19]*  
+    (a) height  
+    (b) width  
+    (c) length  
+    (d) depth
+
+    answer: a — height  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) height।** ‘altitude’ অর্থ উচ্চতা, সুতরাং এর সমার্থক শব্দ ‘height’।
+
+    </blockquote>
+    </details>
+
+60. **What may be considered courteous in one culture may be arrogant in another. Here the underlined word “arrogant” means–––** *[45th BCS 2023-05-19]*  
+    (a) rude  
+    (b) gracious  
+    (c) coarse  
+    (d) pretentious
+
+    answer: a — rude  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) rude।** ‘arrogant’ অর্থ উদ্ধত/অভদ্র; প্রসঙ্গ অনুযায়ী এর নিকটতম অর্থ ‘rude’ (অভদ্র)। (pretentious = ভানকারী— ভিন্ন অর্থ।)
+
+    </blockquote>
+    </details>
+
+61. **“Black Death” is the name of a ––** *[45th BCS 2023-05-19]*  
+    (a) fever  
+    (b) black fever  
+    (c) plague pandemic  
+    (d) death of black people
+
+    answer: c — plague pandemic  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) plague pandemic।** ‘Black Death’ হলো চতুর্দশ শতকে ইউরোপে ছড়িয়ে পড়া ভয়াবহ প্লেগ মহামারি, যাতে ইউরোপের বিপুল জনসংখ্যা মারা যায়।
+
+    </blockquote>
+    </details>
+
+62. **No one can ––– that he is clever.** *[45th BCS 2023-05-19]*  
+    (a) defy  
+    (b) deny  
+    (c) admire  
+    (d) denounce
+
+    answer: b — deny  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) deny।** বাক্যের অর্থ— সে যে চতুর তা কেউ অস্বীকার করতে পারে না; ‘deny’ অর্থ অস্বীকার করা, যা প্রসঙ্গে মানানসই।
+
+    </blockquote>
+    </details>
+
+63. **Antonym for Adieu–––** *[45th BCS 2023-05-19]*  
+    (a) Farewell  
+    (b) Good bye  
+    (c) Hello  
+    (d) Valediction
+
+    answer: c — Hello  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Hello।** ‘Adieu’ অর্থ বিদায় (goodbye); এর বিপরীত শব্দ ‘Hello’ (অভিবাদন/স্বাগত)। (Farewell ও Valediction সমার্থক।)
+
+    </blockquote>
+    </details>
+
+64. **A number of singers in a church is called––** *[45th BCS 2023-05-19]*  
+    (a) Choir  
+    (b) Cast  
+    (c) Claque  
+    (d) Clump
+
+    answer: a — Choir  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Choir।** গির্জায় সমবেত গানের দল/সংগীতশিল্পীদের দলকে ‘choir’ বলে।
+
+    </blockquote>
+    </details>
+
+65. **Put the right word in the blank. “He reached the ––– of his literary carrer.”** *[45th BCS 2023-05-19]*  
+    (a) abattoir  
+    (b) acme  
+    (c) admonish  
+    (d) abdicate
+
+    answer: b — acme  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) acme।** ‘acme’ অর্থ সর্বোচ্চ শিখর/চূড়া; তাই ‘reached the acme of his literary career’— সাহিত্যিক জীবনের শিখরে পৌঁছানো। (abattoir = কসাইখানা।)
+
+    </blockquote>
+    </details>
+
+66. **Identify the correct spelt word.** *[45th BCS 2023-05-19]*  
+    (a) Horroscope  
+    (b) Pneumonia  
+    (c) Occasion  
+    (d) Embarass
+
+    answer: b — Pneumonia  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Pneumonia।** শুদ্ধ বানান Pneumonia। (Horroscope→Horoscope, Embarass→Embarrass ভুল।) *উৎসে (c) Occasion-ও শুদ্ধ বানান— ফলে প্রশ্নে দুটি শুদ্ধ অপশন থাকায় এটি বিতর্কিত; উৎসের নির্ধারিত উত্তর Pneumonia।*
+
+    </blockquote>
+    </details>
+
+67. **Meteorology is related to––** *[45th BCS 2023-05-19]*  
+    (a) concrete slabs  
+    (b) motor vehicles  
+    (c) weather forecasting  
+    (d) motor neurone disease
+
+    answer: c — weather forecasting  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) weather forecasting।** Meteorology হলো আবহাওয়াবিজ্ঞান— বায়ুমণ্ডল ও আবহাওয়া পূর্বাভাস সংক্রান্ত বিদ্যা।
+
+    </blockquote>
+    </details>
+
+## Clause & Sentence Types (16)
+
+68. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
     (a) relative clause  
     (b) noun clause  
     (c) adverbial clause  
@@ -975,7 +1196,7 @@
     </blockquote>
     </details>
 
-56. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
+69. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
     (a) transition sentence  
     (b) topic sentence  
     (c) supporting sentence  
@@ -992,7 +1213,7 @@
     </blockquote>
     </details>
 
-57. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
+70. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
     (a) Eigher you do it or you will be fined  
     (b) Unless you do it, you will be fined  
     (c) Do it or I shall fine you  
@@ -1011,7 +1232,7 @@
     </blockquote>
     </details>
 
-58. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
+71. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
     (a) noun clause  
     (b) adverbial clause  
     (c) adjective clause  
@@ -1030,7 +1251,7 @@
     </blockquote>
     </details>
 
-59. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
+72. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
     (a) Complex  
     (b) Simple  
     (c) Compound  
@@ -1047,7 +1268,7 @@
     </blockquote>
     </details>
 
-60. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
+73. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
     (a) adjective clause  
     (b) noun clause  
     (c) adverbial clause  
@@ -1064,7 +1285,7 @@
     </blockquote>
     </details>
 
-61. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
+74. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
     (a) His father has died five years ago.  
     (b) His father died five years ago.  
     (c) His father has died for five years.  
@@ -1081,7 +1302,7 @@
     </blockquote>
     </details>
 
-62. **He is a man to depend on. The underlined part (to depend on) is ______ .** *[46th BCS 2024-04-26]*  
+75. **He is a man to depend on. The underlined part (to depend on) is ______ .** *[46th BCS 2024-04-26]*  
     (a) a noun phrase  
     (b) an adjective phrase  
     (c) an adverbial phrase  
@@ -1098,7 +1319,7 @@
     </blockquote>
     </details>
 
-63. **His dream that he will be a B.C.S cadre finally came true. The underlined part (that he will be a B.C.S cadre) is ---** *[46th BCS 2024-04-26]*  
+76. **His dream that he will be a B.C.S cadre finally came true. The underlined part (that he will be a B.C.S cadre) is ---** *[46th BCS 2024-04-26]*  
     (a) a noun clause  
     (b) an adjective clause  
     (c) an independent clause  
@@ -1115,7 +1336,7 @@
     </blockquote>
     </details>
 
-64. **Which of the following is a correct simple sentence?** *[46th BCS 2024-04-26]*  
+77. **Which of the following is a correct simple sentence?** *[46th BCS 2024-04-26]*  
     (a) All that glitters is not gold  
     (b) All’s well that ends well  
     (c) Do or die  
@@ -1132,7 +1353,7 @@
     </blockquote>
     </details>
 
-65. **Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’** *[46th BCS 2024-04-26]*  
+78. **Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’** *[46th BCS 2024-04-26]*  
     (a) A man who is corrupt cannot respect others  
     (b) A man does not respect others who are corrupt.  
     (c) A man who is corrupt cannot win the respect of others.  
@@ -1149,7 +1370,7 @@
     </blockquote>
     </details>
 
-66. **Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’** *[46th BCS 2024-04-26]*  
+79. **Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’** *[46th BCS 2024-04-26]*  
     (a) Is there any other player in this team who is as good as Zaman?  
     (b) Who is the best player than Zaman in this team?  
     (c) Is there any other players in this team who is as good as Zaman?  
@@ -1166,7 +1387,7 @@
     </blockquote>
     </details>
 
-67. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
+80. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
     (a) There are trees on the both sides of the road.  
     (b) There are trees on both the sides of the road.  
     (c) There are trees, on the side of the road.  
@@ -1183,9 +1404,60 @@
     </blockquote>
     </details>
 
-## Idioms, Phrases & Proverbs (10)
+81. **Identify the correct sentence:** *[45th BCS 2023-05-19]*  
+    (a) She speaks English like English  
+    (b) She speaks the English like English  
+    (c) She speaks the English like the English  
+    (d) She speaks English like the English
 
-68. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
+    answer: d — She speaks English like the English  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) She speaks English like the English।** ভাষা হিসেবে English-এর আগে article বসে না (speaks English), কিন্তু জাতি বোঝাতে ‘the English’ (ইংরেজ জাতি) হয়— তাই সঠিক গঠন ‘English like the English’।
+
+    </blockquote>
+    </details>
+
+82. **Identify the imperative sentence:** *[45th BCS 2023-05-19]*  
+    (a) Shut up!  
+    (b) Shahin is playing football.  
+    (c) I shall cook dinner now.  
+    (d) What is your name?
+
+    answer: a — Shut up!  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Shut up!** আদেশ/অনুরোধ/নিষেধ প্রকাশকারী বাক্য imperative; ‘Shut up!’ একটি আদেশসূচক (imperative) বাক্য।
+
+    </blockquote>
+    </details>
+
+83. **‘Walk fast lest you should miss the train’. This is a––** *[45th BCS 2023-05-19]*  
+    (a) Simple sentence  
+    (b) Compound sentence  
+    (c) Complex sentence  
+    (d) Interrogative sentence
+
+    answer: c — Complex sentence  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Complex sentence।** ‘lest ... should’ একটি subordinate clause যুক্ত করে; প্রধান ও অধীন clause মিলে বাক্যটি complex sentence।
+
+    </blockquote>
+    </details>
+
+## Idioms, Phrases & Proverbs (13)
+
+84. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
     (a) bad weather is often replaced by good weather  
     (b) clouds often have shining surroundings  
     (c) every difficult situation has a more hopeful aspect though not apparent at the beginning  
@@ -1202,7 +1474,7 @@
     </blockquote>
     </details>
 
-69. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
+85. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
     (a) to open fire  
     (b) to take a photograph  
     (c) to make try  
@@ -1219,7 +1491,7 @@
     </blockquote>
     </details>
 
-70. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
+86. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
     (a) outside  
     (b) out of  
     (c) inside  
@@ -1236,7 +1508,7 @@
     </blockquote>
     </details>
 
-71. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
+87. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
     (a) a slice of the cake  
     (b) an attractive but unnecessary addition  
     (c) an attractive service  
@@ -1255,7 +1527,7 @@
     </blockquote>
     </details>
 
-72. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
+88. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
     (a) Leave on holidays  
     (b) Spending time in France  
     (c) Leave without permission  
@@ -1272,7 +1544,7 @@
     </blockquote>
     </details>
 
-73. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
+89. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
     (a) someone a task to do  
     (b) To praise someone for his task  
     (c) To rebuke someone  
@@ -1289,7 +1561,7 @@
     </blockquote>
     </details>
 
-74. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
+90. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
     (a) detect bad smell  
     (b) be in a bad mood  
     (c) suspect something wrong  
@@ -1306,7 +1578,7 @@
     </blockquote>
     </details>
 
-75. **Find out the meaning of the following phrase: By and large** *[46th BCS 2024-04-26]*  
+91. **Find out the meaning of the following phrase: By and large** *[46th BCS 2024-04-26]*  
     (a) very large  
     (b) on the whole  
     (c) far away  
@@ -1323,7 +1595,7 @@
     </blockquote>
     </details>
 
-76. **Choose the best alternative for the underlined. He went back on his promise of voting for me** *[46th BCS 2024-04-26]*  
+92. **Choose the best alternative for the underlined. He went back on his promise of voting for me** *[46th BCS 2024-04-26]*  
     (a) withdrew  
     (b) forgot  
     (c) reinforced  
@@ -1340,7 +1612,7 @@
     </blockquote>
     </details>
 
-77. **‘Let the cat out of the bag’ means ––** *[46th BCS 2024-04-26]*  
+93. **‘Let the cat out of the bag’ means ––** *[46th BCS 2024-04-26]*  
     (a) bring out a cat from a bag  
     (b) let a cat move at large  
     (c) reveal a secret carelessly  
@@ -1357,9 +1629,60 @@
     </blockquote>
     </details>
 
-## Preposition (8)
+94. **The phrase “Achilles’ heel” means––** *[45th BCS 2023-05-19]*  
+    (a) a strong point  
+    (b) a strong solution  
+    (c) a weak point  
+    (d) a permanent solution
 
-78. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
+    answer: c — a weak point  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) a weak point।** গ্রিক পুরাণে বীর অ্যাকিলিসের একমাত্র দুর্বল স্থান ছিল গোড়ালি; তাই ‘Achilles’ heel’ বাগধারাটির অর্থ কারও একমাত্র দুর্বলতা/দুর্বল দিক।
+
+    </blockquote>
+    </details>
+
+95. **When one makes a promise, one must not go ––– on it.** *[45th BCS 2023-05-19]*  
+    (a) forward  
+    (b) back  
+    (c) by  
+    (d) around
+
+    answer: b — back  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) back।** ‘go back on (a promise)’ অর্থ প্রতিশ্রুতি ভঙ্গ করা/কথা থেকে সরে যাওয়া।
+
+    </blockquote>
+    </details>
+
+96. **I can’t put up with him any more. Here “put up with” means:** *[45th BCS 2023-05-19]*  
+    (a) To protect  
+    (b) To terminate  
+    (c) To tolerate  
+    (d) To prevent
+
+    answer: c — To tolerate  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) To tolerate।** phrasal verb ‘put up with’ অর্থ সহ্য করা/মেনে নেওয়া (tolerate)।
+
+    </blockquote>
+    </details>
+
+## Preposition (12)
+
+97. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
     (a) at  
     (b) to  
     (c) in  
@@ -1376,7 +1699,7 @@
     </blockquote>
     </details>
 
-79. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
+98. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
     (a) adjective  
     (b) noun  
     (c) preposition  
@@ -1393,7 +1716,7 @@
     </blockquote>
     </details>
 
-80. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
+99. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
     (a) because  
     (b) since  
     (c) because of  
@@ -1410,299 +1733,418 @@
     </blockquote>
     </details>
 
-81. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
-    (a) of  
-    (b) for  
-    (c) about  
-    (d) to
+100. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
+     (a) of  
+     (b) for  
+     (c) about  
+     (d) to
 
-    answer: d — to  
+     answer: d — to  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (d) to।** কোনো সমস্যার সমাধান বোঝাতে ‘solution to’ preposition ব্যবহৃত হয়— যেমন: He found a solution to the problem।
+     **সঠিক উত্তর: (d) to।** কোনো সমস্যার সমাধান বোঝাতে ‘solution to’ preposition ব্যবহৃত হয়— যেমন: He found a solution to the problem।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-82. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
-    (a) noun  
-    (b) verb  
-    (c) adverb  
-    (d) preposition
+101. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
+     (a) noun  
+     (b) verb  
+     (c) adverb  
+     (d) preposition
 
-    answer: d — preposition  
+     answer: d — preposition  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (d) preposition।** এখানে ‘past’ noun ‘the village’-এর আগে বসে সম্পর্ক/অবস্থান বোঝাচ্ছে (গ্রাম পেরিয়ে), তাই preposition।
+     **সঠিক উত্তর: (d) preposition।** এখানে ‘past’ noun ‘the village’-এর আগে বসে সম্পর্ক/অবস্থান বোঝাচ্ছে (গ্রাম পেরিয়ে), তাই preposition।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-83. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
-    (a) with  
-    (b) to  
-    (c) of  
-    (d) off
+102. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
+     (a) with  
+     (b) to  
+     (c) of  
+     (d) off
 
-    answer: b — to  
+     answer: b — to  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (b) to।** কারও সঙ্গে বিবাহিত বোঝাতে ‘married to’ ব্যবহৃত হয়— She was married to a rich man।
+     **সঠিক উত্তর: (b) to।** কারও সঙ্গে বিবাহিত বোঝাতে ‘married to’ ব্যবহৃত হয়— She was married to a rich man।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-84. **The snow swirls _____ the valley.** *[46th BCS 2024-04-26]*  
-    (a) up  
-    (b) in  
-    (c) down  
-    (d) through
+103. **The snow swirls _____ the valley.** *[46th BCS 2024-04-26]*  
+     (a) up  
+     (b) in  
+     (c) down  
+     (d) through
 
-    answer: c — down  
+     answer: c — down  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (c) down।** উপত্যকায় তুষার ঘূর্ণি খেয়ে নিচের দিকে নামা বোঝাতে ‘swirls down the valley’ সবচেয়ে উপযুক্ত।
+     **সঠিক উত্তর: (c) down।** উপত্যকায় তুষার ঘূর্ণি খেয়ে নিচের দিকে নামা বোঝাতে ‘swirls down the valley’ সবচেয়ে উপযুক্ত।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-85. **There is a coffee shop ____ the street.** *[46th BCS 2024-04-26]*  
-    (a) at  
-    (b) on  
-    (c) before  
-    (d) across
+104. **There is a coffee shop ____ the street.** *[46th BCS 2024-04-26]*  
+     (a) at  
+     (b) on  
+     (c) before  
+     (d) across
 
-    answer: d — across  
+     answer: d — across  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (d) across।** রাস্তার ‘অপর পাশে’ বোঝাতে ‘across the street’ সঠিক preposition।
+     **সঠিক উত্তর: (d) across।** রাস্তার ‘অপর পাশে’ বোঝাতে ‘across the street’ সঠিক preposition।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-## Voice (7)
+105. **He does not adhere ––– any principle.** *[45th BCS 2023-05-19]*  
+     (a) by  
+     (b) in  
+     (c) at  
+     (d) to
 
-86. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
-    (a) He was believed to be an honest leader  
-    (b) He was believed to have been an honest leader  
-    (c) He has been believed to be an honest leader  
-    (d) He was believed he was an honest leader
+     answer: d — to  
 
-    answer: a — He was believed to be an honest leader  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (d) to।** ‘adhere to’ অর্থ কোনো নীতি/মত মেনে চলা বা আঁকড়ে থাকা— এটি নির্দিষ্ট preposition ‘to’ নেয়।
 
-    **সঠিক উত্তর: (a) He was believed to be an honest leader।** ‘believe/think/say + that-clause’-এর passive-এ গঠন হয়: *Subject + was believed + to + verb*। এখানে active ও reported অংশ একই কালের (past), তাই ‘to be’; ‘to have been’ লাগত যদি active-এ আগের কাল (had been) থাকত।
+     </blockquote>
+     </details>
 
-    </blockquote>
-    </details>
+106. **The train is running ––– forty miles an hour.** *[45th BCS 2023-05-19]*  
+     (a) on  
+     (b) to  
+     (c) at  
+     (d) for
 
-87. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
-    (a) The despot had been thought to be corrupt  
-    (b) It was thought that the despot was corrupt  
-    (c) The despot was thought to be corrupt  
-    (d) The despot is thought to be corrupt
+     answer: c — at  
 
-    answer: c — The despot was thought to be corrupt  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (c) at।** গতি/হার (speed/rate) বোঝাতে ‘at’ preposition ব্যবহৃত হয়— ‘running at forty miles an hour’।
 
-    **সঠিক উত্তর: (c) The despot was thought to be corrupt।** that-clause যুক্ত বাক্যকে দুইভাবে passive করা যায়— (১) Impersonal: It + was thought + that-clause → ‘It was thought that the despot was corrupt’; (২) Personal: subject সামনে এনে → ‘The despot was thought to be corrupt’। মূল verb ‘thought’ (past) থাকায় passive-ও past-এ হবে।
+     </blockquote>
+     </details>
 
-    **নোট (প্রশ্নটি কিছুটা ত্রুটিপূর্ণ):** (b) ‘It was thought that the despot was corrupt’-ও ব্যাকরণগতভাবে শুদ্ধ passive রূপ; তাই এখানে (b) ও (c) উভয়ই গ্রহণযোগ্য। (d) ভুল— কারণ এটি present (is thought); (a) ভুল— had been thought অতিরিক্ত perfect রূপ এখানে প্রযোজ্য নয়।
+107. **He divided the money ––– the two children.** *[45th BCS 2023-05-19]*  
+     (a) between  
+     (b) over  
+     (c) among  
+     (d) in between
 
-    </blockquote>
-    </details>
+     answer: a — between  
 
-88. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
-    (a) By whom the work was done?  
-    (b) Whom had the work done by?  
-    (c) By whom was the work done?  
-    (d) Who was the work done?
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    answer: c — By whom was the work done?  
+     **সঠিক উত্তর: (a) between।** দুইয়ের মধ্যে ভাগ বোঝাতে ‘between’ এবং দুইয়ের বেশি হলে ‘among’ বসে; এখানে ‘two children’ অর্থাৎ দুইজন— তাই ‘between’।
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     </blockquote>
+     </details>
 
-    **সঠিক উত্তর: (c) By whom was the work done?** Who দিয়ে শুরু interrogative active বাক্যকে passive করলে ‘By whom + auxiliary + subject(object) + past participle’ গঠন হয়। Active: Who did the work? → Passive: By whom was the work done?
+108. **Anger may be compared ––– fire.** *[45th BCS 2023-05-19]*  
+     (a) to  
+     (b) within  
+     (c) against  
+     (d) into
 
-    </blockquote>
-    </details>
+     answer: a — to  
 
-89. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
-    (a) She was heard sing by me.  
-    (b) She was heard to be sung by me.  
-    (c) She was heard sung by me.  
-    (d) She was heard to sing by me.
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    answer: d — She was heard to sing by me.  
+     **সঠিক উত্তর: (a) to।** দুটি ভিন্ন বস্তুর সাদৃশ্য/তুলনা বোঝাতে ‘compare to’ ব্যবহৃত হয়— ‘Anger may be compared to fire’।
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     </blockquote>
+     </details>
 
-    **সঠিক উত্তর: (d) She was heard to sing by me.** perception verb (hear/see)-এর পর bare infinitive (sing) থাকলে passive-এ তা ‘to + verb’ রূপ নেয়— She was heard to sing by me।
+## Voice (9)
 
-    </blockquote>
-    </details>
+109. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
+     (a) He was believed to be an honest leader  
+     (b) He was believed to have been an honest leader  
+     (c) He has been believed to be an honest leader  
+     (d) He was believed he was an honest leader
 
-90. **The submarine dipped to avoid ______ by the enemy plane.** *[46th BCS 2024-04-26]*  
-    (a) see  
-    (b) seeing  
-    (c) being seen  
-    (d) seen
+     answer: a — He was believed to be an honest leader  
 
-    answer: c — being seen  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (a) He was believed to be an honest leader।** ‘believe/think/say + that-clause’-এর passive-এ গঠন হয়: *Subject + was believed + to + verb*। এখানে active ও reported অংশ একই কালের (past), তাই ‘to be’; ‘to have been’ লাগত যদি active-এ আগের কাল (had been) থাকত।
 
-    **সঠিক উত্তর: (c) being seen।** ‘avoid’-এর পরে gerund বসে এবং অর্থ passive (দেখা পড়া এড়ানো) বলে ‘being seen’ শুদ্ধ।
+     </blockquote>
+     </details>
 
-    </blockquote>
-    </details>
+110. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
+     (a) The despot had been thought to be corrupt  
+     (b) It was thought that the despot was corrupt  
+     (c) The despot was thought to be corrupt  
+     (d) The despot is thought to be corrupt
 
-91. **In fear of _____ he escaped elsewhere.** *[46th BCS 2024-04-26]*  
-    (a) arresting  
-    (b) arrested  
-    (c) being arrested  
-    (d) having arrested
+     answer: c — The despot was thought to be corrupt  
 
-    answer: c — being arrested  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (c) The despot was thought to be corrupt।** that-clause যুক্ত বাক্যকে দুইভাবে passive করা যায়— (১) Impersonal: It + was thought + that-clause → ‘It was thought that the despot was corrupt’; (২) Personal: subject সামনে এনে → ‘The despot was thought to be corrupt’। মূল verb ‘thought’ (past) থাকায় passive-ও past-এ হবে।
 
-    **সঠিক উত্তর: (c) being arrested।** preposition ‘of’-এর পরে gerund এবং অর্থ passive (গ্রেপ্তার হওয়ার ভয়ে) বলে ‘being arrested’ সঠিক।
+     **নোট (প্রশ্নটি কিছুটা ত্রুটিপূর্ণ):** (b) ‘It was thought that the despot was corrupt’-ও ব্যাকরণগতভাবে শুদ্ধ passive রূপ; তাই এখানে (b) ও (c) উভয়ই গ্রহণযোগ্য। (d) ভুল— কারণ এটি present (is thought); (a) ভুল— had been thought অতিরিক্ত perfect রূপ এখানে প্রযোজ্য নয়।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-92. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
-    (a) The room was darkened by switching off all the lights.  
-    (b) The room was darkened switching off all the lights.  
-    (c) The room was darkened to switch off all the lights.  
-    (d) Switching off all the lights the room was darkened.
+111. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
+     (a) By whom the work was done?  
+     (b) Whom had the work done by?  
+     (c) By whom was the work done?  
+     (d) Who was the work done?
 
-    answer: a — The room was darkened by switching off all the lights.  
+     answer: c — By whom was the work done?  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (a) The room was darkened by switching off all the lights.** উপায়/মাধ্যম বোঝাতে ‘by + gerund’ (by switching off) গঠনটি সঠিক ও অর্থবহ।
+     **সঠিক উত্তর: (c) By whom was the work done?** Who দিয়ে শুরু interrogative active বাক্যকে passive করলে ‘By whom + auxiliary + subject(object) + past participle’ গঠন হয়। Active: Who did the work? → Passive: By whom was the work done?
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-## Tense ও Conditional (3)
+112. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
+     (a) She was heard sing by me.  
+     (b) She was heard to be sung by me.  
+     (c) She was heard sung by me.  
+     (d) She was heard to sing by me.
 
-93. **I didn’t follow who passed by me. It____ Shajib.** *[46th BCS 2024-04-26]*  
-    (a) were  
-    (b) must be  
-    (c) might be  
-    (d) was
+     answer: d — She was heard to sing by me.  
 
-    answer: c — might be  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (d) She was heard to sing by me.** perception verb (hear/see)-এর পর bare infinitive (sing) থাকলে passive-এ তা ‘to + verb’ রূপ নেয়— She was heard to sing by me।
 
-    **সঠিক উত্তর: (c) might be।** বক্তা নিশ্চিত নন (চিনতে পারেননি), তাই সম্ভাবনা বোঝাতে ‘might be’ (হতে পারে) সবচেয়ে উপযুক্ত।
+     </blockquote>
+     </details>
 
-    </blockquote>
-    </details>
+113. **The submarine dipped to avoid ______ by the enemy plane.** *[46th BCS 2024-04-26]*  
+     (a) see  
+     (b) seeing  
+     (c) being seen  
+     (d) seen
 
-94. **Samin is my colleague. I ___ him for ten years.** *[46th BCS 2024-04-26]*  
-    (a) know  
-    (b) knew  
-    (c) have known  
-    (d) have been known
+     answer: c — being seen  
 
-    answer: c — have known  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (c) being seen।** ‘avoid’-এর পরে gerund বসে এবং অর্থ passive (দেখা পড়া এড়ানো) বলে ‘being seen’ শুদ্ধ।
 
-    **সঠিক উত্তর: (c) have known।** ‘for ten years’ ধরে অতীত থেকে এখনো চলমান পরিচয় বোঝাতে present perfect ‘have known’ ব্যবহৃত হয়।
+     </blockquote>
+     </details>
 
-    </blockquote>
-    </details>
+114. **In fear of _____ he escaped elsewhere.** *[46th BCS 2024-04-26]*  
+     (a) arresting  
+     (b) arrested  
+     (c) being arrested  
+     (d) having arrested
 
-95. **Identify the correct sentence (conditional):** *[46th BCS 2024-04-26]*  
-    (a) Had you been there on time, you could have had the information.  
-    (b) If you had been there on time, you could have the information.  
-    (c) If you have been there on time, you might get the information.  
-    (d) Had been you there, you could have got the information.
+     answer: c — being arrested  
 
-    answer: a — Had you been there on time, you could have had the information.  
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     **সঠিক উত্তর: (c) being arrested।** preposition ‘of’-এর পরে gerund এবং অর্থ passive (গ্রেপ্তার হওয়ার ভয়ে) বলে ‘being arrested’ সঠিক।
 
-    **সঠিক উত্তর: (a) Had you been there on time, you could have had the information.** এটি third conditional-এর inverted রূপ (If you had been → Had you been) এবং মূল অংশে ‘could have had’— ব্যাকরণসম্মত।
+     </blockquote>
+     </details>
 
-    </blockquote>
-    </details>
+115. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
+     (a) The room was darkened by switching off all the lights.  
+     (b) The room was darkened switching off all the lights.  
+     (c) The room was darkened to switch off all the lights.  
+     (d) Switching off all the lights the room was darkened.
+
+     answer: a — The room was darkened by switching off all the lights.  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) The room was darkened by switching off all the lights.** উপায়/মাধ্যম বোঝাতে ‘by + gerund’ (by switching off) গঠনটি সঠিক ও অর্থবহ।
+
+     </blockquote>
+     </details>
+
+116. **Identify the passive form of the following sentence : Who has broken this jug?** *[45th BCS 2023-05-19]*  
+     (a) By whom has this jug been broken?  
+     (b) By whom has this jug broken?  
+     (c) By whom this jug has been broken?  
+     (d) Whom has this gug been broken?
+
+     answer: a — By whom has this jug been broken?  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) By whom has this jug been broken?** ‘Who’ দিয়ে প্রশ্নের passive-এ ‘By whom’ হয় এবং present perfect-এ গঠন হয় ‘has + been + past participle’— তাই ‘By whom has this jug been broken?’।
+
+     </blockquote>
+     </details>
+
+117. **She played on the flute. Passive form is –––** *[45th BCS 2023-05-19]*  
+     (a) The flute was played by ger.  
+     (b) The flute was played on by her.  
+     (c) The flute was played to her.  
+     (d) The flute was being played by her.
+
+     answer: b — The flute was played on by her.  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) The flute was played on by her.** মূল বাক্যে ‘played on’ (prepositional verb) থাকায় passive-এ preposition ‘on’ রাখতে হয়— তাই ‘was played on by her’।
+
+     </blockquote>
+     </details>
+
+## Tense ও Conditional (4)
+
+118. **I didn’t follow who passed by me. It____ Shajib.** *[46th BCS 2024-04-26]*  
+     (a) were  
+     (b) must be  
+     (c) might be  
+     (d) was
+
+     answer: c — might be  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) might be।** বক্তা নিশ্চিত নন (চিনতে পারেননি), তাই সম্ভাবনা বোঝাতে ‘might be’ (হতে পারে) সবচেয়ে উপযুক্ত।
+
+     </blockquote>
+     </details>
+
+119. **Samin is my colleague. I ___ him for ten years.** *[46th BCS 2024-04-26]*  
+     (a) know  
+     (b) knew  
+     (c) have known  
+     (d) have been known
+
+     answer: c — have known  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) have known।** ‘for ten years’ ধরে অতীত থেকে এখনো চলমান পরিচয় বোঝাতে present perfect ‘have known’ ব্যবহৃত হয়।
+
+     </blockquote>
+     </details>
+
+120. **Identify the correct sentence (conditional):** *[46th BCS 2024-04-26]*  
+     (a) Had you been there on time, you could have had the information.  
+     (b) If you had been there on time, you could have the information.  
+     (c) If you have been there on time, you might get the information.  
+     (d) Had been you there, you could have got the information.
+
+     answer: a — Had you been there on time, you could have had the information.  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Had you been there on time, you could have had the information.** এটি third conditional-এর inverted রূপ (If you had been → Had you been) এবং মূল অংশে ‘could have had’— ব্যাকরণসম্মত।
+
+     </blockquote>
+     </details>
+
+121. **This could have worked if I ____ been more far- sighted.** *[45th BCS 2023-05-19]*  
+     (a) have  
+     (b) had  
+     (c) might  
+     (d) would
+
+     answer: b — had  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) had।** এটি third conditional— ‘if + past perfect (had been), ... could have + past participle’; তাই blank-এ ‘had’।
+
+     </blockquote>
+     </details>
 
 ## Narration (2)
 
-96. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
-    (a) Helena said that she took the laptop home with her  
-    (b) Helena said that she had taken the laptop home with her  
-    (c) Helena confirmed that she has taken the laptop home with her  
-    (d) Helena told that she had the laptop taken home with her
+122. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
+     (a) Helena said that she took the laptop home with her  
+     (b) Helena said that she had taken the laptop home with her  
+     (c) Helena confirmed that she has taken the laptop home with her  
+     (d) Helena told that she had the laptop taken home with her
 
-    answer: b — Helena said that she had taken the laptop home with her  
+     answer: b — Helena said that she had taken the laptop home with her  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (b)।** Indirect speech-এ reporting verb ‘said’ → ‘said that’, এবং tense shift: ‘took’ (past simple) → ‘had taken’ (past perfect); pronoun ‘I/me’ → ‘she/her’। তাই (b) সঠিক।
+     **সঠিক উত্তর: (b)।** Indirect speech-এ reporting verb ‘said’ → ‘said that’, এবং tense shift: ‘took’ (past simple) → ‘had taken’ (past perfect); pronoun ‘I/me’ → ‘she/her’। তাই (b) সঠিক।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-97. **Identify the correct sentence (reported speech):** *[46th BCS 2024-04-26]*  
-    (a) He has said to me that I will go but you will stay there in Dhaka.  
-    (b) He has told me that he will go but I will stay here in Dhaka.  
-    (c) He has told me that I would go but you would stay here in Dhaka.  
-    (d) He has told me that he would go but I would stay here in Dhaka.
+123. **Identify the correct sentence (reported speech):** *[46th BCS 2024-04-26]*  
+     (a) He has said to me that I will go but you will stay there in Dhaka.  
+     (b) He has told me that he will go but I will stay here in Dhaka.  
+     (c) He has told me that I would go but you would stay here in Dhaka.  
+     (d) He has told me that he would go but I would stay here in Dhaka.
 
-    answer: b — He has told me that he will go but I will stay here in Dhaka.  
+     answer: b — He has told me that he will go but I will stay here in Dhaka.  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (b) He has told me that he will go but I will stay here in Dhaka.** reporting verb ‘has told’ (present perfect) থাকায় reported অংশের tense পরিবর্তন হয় না; সর্বনাম ও স্থানবাচক শব্দ (here) সঠিকভাবে বসেছে।
+     **সঠিক উত্তর: (b) He has told me that he will go but I will stay here in Dhaka.** reporting verb ‘has told’ (present perfect) থাকায় reported অংশের tense পরিবর্তন হয় না; সর্বনাম ও স্থানবাচক শব্দ (here) সঠিকভাবে বসেছে।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
