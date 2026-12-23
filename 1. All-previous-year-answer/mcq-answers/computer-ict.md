@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 30 questions
+**Table of Contents** — 7 subtopics · 45 questions
 
-- [হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (9)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-9)
-- [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (6)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-6)
-- [নেটওয়ার্ক ও ইন্টারনেট (5)](#নেটওয়ার্ক-ও-ইন্টারনেট-5)
-- [ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (3)](#ডিজিটাল-লজিক-ও-সংখ্যা-পদ্ধতি-3)
-- [ডেটাবেস ও ক্লাউড (3)](#ডেটাবেস-ও-ক্লাউড-3)
+- [হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (11)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-11)
+- [নেটওয়ার্ক ও ইন্টারনেট (11)](#নেটওয়ার্ক-ও-ইন্টারনেট-11)
+- [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (10)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-10)
+- [ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (4)](#ডিজিটাল-লজিক-ও-সংখ্যা-পদ্ধতি-4)
+- [ডেটাবেস ও ক্লাউড (4)](#ডেটাবেস-ও-ক্লাউড-4)
+- [আধুনিক প্রযুক্তি (3)](#আধুনিক-প্রযুক্তি-3)
 - [ই-কমার্স (2)](#ই-কমার্স-2)
-- [আধুনিক প্রযুক্তি (2)](#আধুনিক-প্রযুক্তি-2)
 
 <!-- TOC END -->
 
 ---
 
-## হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (9)
+## হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (11)
 
 1. **OCR ____ থেকে ____ এ রূপান্তরের জন্য ব্যবহার করা হয়।** *[50th BCS 2026-01-30]*  
    (a) অডিও হতে টেক্সট  
@@ -168,113 +168,43 @@
    </blockquote>
    </details>
 
-## সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (6)
+10. **নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম?** *[46th BCS 2024-04-26]*  
+    (a) RAM  
+    (b) Hard Disk  
+    (c) ROM  
+    (d) Register
 
-10. **আপনার পারসোনাল কম্পিউটার (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?** *[50th BCS 2026-01-30]*  
-    (a) প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster  
-    (b) পিসির Configuration উন্নত করা  
-    (c) খুব দ্রুত গতির I/O devices লাগানো  
-    (d) খ ও গ উভয়েই
-
-    answer: a — প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster  
+    answer: d — Register  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a)।** হার্ডওয়্যার আপগ্রেড গতি কিছুটা বাড়ায়, কিন্তু ইনপুট বড় হলে অদক্ষ অ্যালগরিদম উন্নত পিসিতেও ধীর। asymptotically faster (ভালো টাইম-কমপ্লেক্সিটির) অ্যালগরিদমই দীর্ঘমেয়াদে সর্বোত্তম ও টেকসই সমাধান।
+    **সঠিক উত্তর: (d) Register।** রেজিস্টার CPU-র ভেতরে থাকা ক্ষুদ্রতম ও দ্রুততম মেমোরি; প্রসেসিংয়ের সময় তাৎক্ষণিক ডেটা এতে রাখা হয়। গতির ক্রম: Register > Cache > RAM > Hard Disk।
 
     </blockquote>
     </details>
 
-11. **কম্পিউটার সায়েন্সে Trojan Horse একটি-** *[50th BCS 2026-01-30]*  
-    (a) ছবি এডিট করার সফটওয়্যার  
-    (b) অপারেটিং সিস্টেম  
-    (c) প্রোগ্রামিং ল্যাঙ্গুয়েজ  
-    (d) ম্যালওয়্যার
+11. **নিচের কোনটি কম্পিউটার সিস্টেমের কার্মক্ষমতায় কোনো ভূমিকা রাখে না?** *[46th BCS 2024-04-26]*  
+    (a) Size of RAM  
+    (b) Size of ROM  
+    (c) Size of Cache Memory  
+    (d) Size of Register
 
-    answer: d — ম্যালওয়্যার  
+    answer: b — Size of ROM  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) ম্যালওয়্যার।** Trojan Horse এক ধরনের ম্যালওয়্যার — বৈধ সফটওয়্যারের ছদ্মবেশে ঢুকে ক্ষতি করে বা গোপন তথ্য চুরি করে।
+    **সঠিক উত্তর: (b) Size of ROM।** RAM, Cache ও Register-এর আকার কর্মক্ষমতায় সরাসরি প্রভাব ফেলে। ROM-এ স্থায়ী ফার্মওয়্যার থাকে; এর আকার সাধারণ প্রসেসিং-গতিতে ভূমিকা রাখে না।
 
     </blockquote>
     </details>
 
-12. **অপারেটিং সিস্টেমে ভার্চুয়াল মেমোরি ব্যবহার করা হয়-** *[47th BCS 2025-09-19]*  
-    (a) অনেক বেশি ডেটা সংরক্ষণের জন্য  
-    (b) ক্লাউডে ডেটা সংরক্ষণের জন্য  
-    (c) সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে  
-    (d) এক্সটারনাল মেমোরি সংযোগের জন্য
+## নেটওয়ার্ক ও ইন্টারনেট (11)
 
-    answer: c — সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে।** ভার্চুয়াল মেমোরি কৌশলে হার্ডডিস্ক/SSD-এর একটি অংশকে (page/swap) অস্থায়ী RAM হিসেবে ব্যবহার করে কার্যকর মেমোরি বাড়ানো হয়, ফলে RAM-এর চেয়ে বড় প্রোগ্রামও চালানো যায়।
-
-    </blockquote>
-    </details>
-
-13. **কম্পিউটার সিস্টেমের বেঞ্চমার্কিং করা হয় কী পরিমাপের জন্য?** *[47th BCS 2025-09-19]*  
-    (a) সিস্টেমের দাম  
-    (b) সিস্টেমের কর্ম ক্ষমতা (Performance)  
-    (c) শুধু বিদ্যুৎ শক্তি খরচের পরিমাণ  
-    (d) স্টোরেজের ধারণ ক্ষমতা
-
-    answer: b — সিস্টেমের কর্ম ক্ষমতা (Performance)  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) সিস্টেমের কর্মক্ষমতা (Performance)।** বেঞ্চমার্কিং হলো মানসম্মত পরীক্ষার মাধ্যমে একটি কম্পিউটার/যন্ত্রাংশের কর্মক্ষমতা পরিমাপ ও তুলনা করা।
-
-    </blockquote>
-    </details>
-
-14. **কম্পিউটার টার্ন অন এর সময় সঠিক অর্ডার নিচের কোনটি?** *[47th BCS 2025-09-19]*  
-    (a) POST → Kernel → Bootloadeer  
-    (b) Kernel → POST → Bootloadeer  
-    (c) Kernel → Bootloadeer → POST  
-    (d) POST → Bootloadeer → Kernel
-
-    answer: d — POST → Bootloadeer → Kernel  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) POST → Bootloader → Kernel।** কম্পিউটার চালু হলে প্রথমে POST (Power-On Self Test) হার্ডওয়্যার পরীক্ষা করে, এরপর Bootloader লোড হয়, যা শেষে অপারেটিং সিস্টেমের Kernel মেমোরিতে লোড করে চালু করে।
-
-    </blockquote>
-    </details>
-
-15. **ধরা যাক Algorithm A এর running time O(n²) এবং Algorithm B এর running time O(n)। তাহলে নিচের কোনটি সবচেয়ে সঠিক?** *[47th BCS 2025-09-19]*  
-    (a) Algorithm A, Algorithm B এর চেয়ে ধীর গতির  
-    (b) Algorithm A, Algorithm B এর চেয়ে দ্রুত গতির  
-    (c) Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির  
-    (d) Algorithm B সর্বদা Algorithm A এর চেয়ে দ্রুত চলে
-
-    answer: c — Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির।** বড় n-এর জন্য O(n²) > O(n), তাই A asymptotically ধীর। তবে ছোট n-এ A দ্রুতও হতে পারে, তাই ‘সর্বদা’ (option d) বলা ভুল— ‘asymptotically ধীর’ বলাই সবচেয়ে সঠিক।
-
-    </blockquote>
-    </details>
-
-## নেটওয়ার্ক ও ইন্টারনেট (5)
-
-16. **মোবাইল ফোন অপারেটররা কোন অ্যালগরিদম ব্যবহার করে লোকেশন ট্র্যাক করে?** *[50th BCS 2026-01-30]*  
+12. **মোবাইল ফোন অপারেটররা কোন অ্যালগরিদম ব্যবহার করে লোকেশন ট্র্যাক করে?** *[50th BCS 2026-01-30]*  
     (a) Shortest Path  
     (b) Triangulation  
     (c) Nearest-neighbour  
@@ -291,7 +221,7 @@
     </blockquote>
     </details>
 
-17. **HTTPS কোন বৈশিষ্ট্য HTTP-এর সাথে যোগ করে?** *[50th BCS 2026-01-30]*  
+13. **HTTPS কোন বৈশিষ্ট্য HTTP-এর সাথে যোগ করে?** *[50th BCS 2026-01-30]*  
     (a) Security  
     (b) Standardization  
     (c) Software  
@@ -308,7 +238,7 @@
     </blockquote>
     </details>
 
-18. **Transmission Control Protocol (TCP) OSI রেফারেন্স মডেলের কোন লেয়ারের প্রোটোকল?** *[50th BCS 2026-01-30]*  
+14. **Transmission Control Protocol (TCP) OSI রেফারেন্স মডেলের কোন লেয়ারের প্রোটোকল?** *[50th BCS 2026-01-30]*  
     (a) অ্যাপ্লিকেশন লেয়ার  
     (b) নেটওয়ার্ক লেয়ার  
     (c) ট্রান্সপোর্ট লেয়ার  
@@ -325,7 +255,7 @@
     </blockquote>
     </details>
 
-19. **কে প্রথম ‘গ্লোবাল ভিলেজ’ ধারাটির উপস্থাপন করেন?** *[48th BCS 2025-07-18]*  
+15. **কে প্রথম ‘গ্লোবাল ভিলেজ’ ধারাটির উপস্থাপন করেন?** *[48th BCS 2025-07-18]*  
     (a) হার্বট মার্শাল ম্যাকলুহান  
     (b) রবার্ট কিংসলে  
     (c) হেনরি জি. ম্যাকমিলান  
@@ -342,7 +272,7 @@
     </blockquote>
     </details>
 
-20. **বিভিন্ন নেটওয়ার্কের মধ্যে যোগাযোগ স্থাপনের জন্য নিচের কোন ডিভাইসটি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+16. **বিভিন্ন নেটওয়ার্কের মধ্যে যোগাযোগ স্থাপনের জন্য নিচের কোন ডিভাইসটি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
     (a) রাউটার  
     (b) সুইচ  
     (c) ব্রিজ  
@@ -359,9 +289,283 @@
     </blockquote>
     </details>
 
-## ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (3)
+17. **নিচের কোনটি সোস্যাল মিডিয়া প্ল্যাটফর্ম নয়?** *[46th BCS 2024-04-26]*  
+    (a) Facebook  
+    (b) Twitter  
+    (c) Instagram  
+    (d) Google
 
-21. **একটা 4-bit বাইনারি সিস্টেমে শূণ্য এর 2's complement এর ডেসিম্যাল মান কত হবে?** *[50th BCS 2026-01-30]*  
+    answer: d — Google  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Google।** Facebook, Twitter (X) ও Instagram সামাজিক যোগাযোগমাধ্যম; Google মূলত একটি সার্চ ইঞ্জিন ও প্রযুক্তি কোম্পানি (সোশ্যাল মিডিয়া প্ল্যাটফর্ম নয়)।
+
+    </blockquote>
+    </details>
+
+18. **Cellular Data Network এর ক্ষেত্রে GPRS বলতে কী বুঝায়?** *[46th BCS 2024-04-26]*  
+    (a) Global Positioning Radio Service  
+    (b) General Positioning Radio Service  
+    (c) Global Packet Radio Service  
+    (d) General Packet Radio Service
+
+    answer: d — General Packet Radio Service  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) General Packet Radio Service।** GPRS হলো 2G মোবাইল নেটওয়ার্কে প্যাকেট-ভিত্তিক ডেটা সঞ্চালন প্রযুক্তি, যা মোবাইলে ইন্টারনেট সেবার সূচনা ঘটায়।
+
+    </blockquote>
+    </details>
+
+19. **নিচের কোনটি সার্চ ইঞ্চিন নয়?** *[46th BCS 2024-04-26]*  
+    (a) Bing  
+    (b) Google  
+    (c) Yahoo  
+    (d) Safari
+
+    answer: d — Safari  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Safari।** Bing, Google ও Yahoo সার্চ ইঞ্জিন; Safari হলো অ্যাপলের ওয়েব ব্রাউজার (সার্চ ইঞ্জিন নয়)।
+
+    </blockquote>
+    </details>
+
+20. **ইন্টারনেট জগতে hyper-linked document গুলোর কালেকশানকে কী বলে?** *[46th BCS 2024-04-26]*  
+    (a) HTML  
+    (b) Email  
+    (c) WWW  
+    (d) DWS
+
+    answer: c — WWW  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) WWW।** ইন্টারনেটে পরস্পর হাইপারলিংকে যুক্ত ডকুমেন্ট/ওয়েবপেজের বিশাল সংগ্রহকে World Wide Web (WWW) বলে। (HTML ওয়েবপেজ তৈরির ভাষা।)
+
+    </blockquote>
+    </details>
+
+21. **নিচের কোন নেটওয়ার্কটি সবচেয়ে বেশি জায়গা ব্যাপ্তি হয়?** *[46th BCS 2024-04-26]*  
+    (a) LAN  
+    (b) WAN  
+    (c) MAN  
+    (d) PAN
+
+    answer: b — WAN  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) WAN।** Wide Area Network (WAN) বিশাল ভৌগোলিক এলাকা (দেশ/মহাদেশ) জুড়ে বিস্তৃত— ইন্টারনেট এর উদাহরণ। ব্যাপ্তির ক্রম: PAN < LAN < MAN < WAN।
+
+    </blockquote>
+    </details>
+
+22. **নেটওয়ার্ক ট্রান্সমিশন রেট বোঝাতে ব্যবহৃত ‘MbPS’ এর পূর্ণরূপ কী?** *[46th BCS 2024-04-26]*  
+    (a) Megabytes per second  
+    (b) Megabits per second  
+    (c) Milibits per second  
+    (d) কোনোটিই নয়
+
+    answer: b — Megabits per second  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Megabits per second।** নেটওয়ার্ক ডেটা-ট্রান্সমিশন রেট সাধারণত Mbps (Megabits per second)-এ মাপা হয়। (ছোট ‘b’ = bit; বড় ‘B’ = Byte, যা ৮ বিট।)
+
+    </blockquote>
+    </details>
+
+## সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (10)
+
+23. **আপনার পারসোনাল কম্পিউটার (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?** *[50th BCS 2026-01-30]*  
+    (a) প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster  
+    (b) পিসির Configuration উন্নত করা  
+    (c) খুব দ্রুত গতির I/O devices লাগানো  
+    (d) খ ও গ উভয়েই
+
+    answer: a — প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a)।** হার্ডওয়্যার আপগ্রেড গতি কিছুটা বাড়ায়, কিন্তু ইনপুট বড় হলে অদক্ষ অ্যালগরিদম উন্নত পিসিতেও ধীর। asymptotically faster (ভালো টাইম-কমপ্লেক্সিটির) অ্যালগরিদমই দীর্ঘমেয়াদে সর্বোত্তম ও টেকসই সমাধান।
+
+    </blockquote>
+    </details>
+
+24. **কম্পিউটার সায়েন্সে Trojan Horse একটি-** *[50th BCS 2026-01-30]*  
+    (a) ছবি এডিট করার সফটওয়্যার  
+    (b) অপারেটিং সিস্টেম  
+    (c) প্রোগ্রামিং ল্যাঙ্গুয়েজ  
+    (d) ম্যালওয়্যার
+
+    answer: d — ম্যালওয়্যার  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) ম্যালওয়্যার।** Trojan Horse এক ধরনের ম্যালওয়্যার — বৈধ সফটওয়্যারের ছদ্মবেশে ঢুকে ক্ষতি করে বা গোপন তথ্য চুরি করে।
+
+    </blockquote>
+    </details>
+
+25. **অপারেটিং সিস্টেমে ভার্চুয়াল মেমোরি ব্যবহার করা হয়-** *[47th BCS 2025-09-19]*  
+    (a) অনেক বেশি ডেটা সংরক্ষণের জন্য  
+    (b) ক্লাউডে ডেটা সংরক্ষণের জন্য  
+    (c) সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে  
+    (d) এক্সটারনাল মেমোরি সংযোগের জন্য
+
+    answer: c — সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে।** ভার্চুয়াল মেমোরি কৌশলে হার্ডডিস্ক/SSD-এর একটি অংশকে (page/swap) অস্থায়ী RAM হিসেবে ব্যবহার করে কার্যকর মেমোরি বাড়ানো হয়, ফলে RAM-এর চেয়ে বড় প্রোগ্রামও চালানো যায়।
+
+    </blockquote>
+    </details>
+
+26. **কম্পিউটার সিস্টেমের বেঞ্চমার্কিং করা হয় কী পরিমাপের জন্য?** *[47th BCS 2025-09-19]*  
+    (a) সিস্টেমের দাম  
+    (b) সিস্টেমের কর্ম ক্ষমতা (Performance)  
+    (c) শুধু বিদ্যুৎ শক্তি খরচের পরিমাণ  
+    (d) স্টোরেজের ধারণ ক্ষমতা
+
+    answer: b — সিস্টেমের কর্ম ক্ষমতা (Performance)  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) সিস্টেমের কর্মক্ষমতা (Performance)।** বেঞ্চমার্কিং হলো মানসম্মত পরীক্ষার মাধ্যমে একটি কম্পিউটার/যন্ত্রাংশের কর্মক্ষমতা পরিমাপ ও তুলনা করা।
+
+    </blockquote>
+    </details>
+
+27. **কম্পিউটার টার্ন অন এর সময় সঠিক অর্ডার নিচের কোনটি?** *[47th BCS 2025-09-19]*  
+    (a) POST → Kernel → Bootloadeer  
+    (b) Kernel → POST → Bootloadeer  
+    (c) Kernel → Bootloadeer → POST  
+    (d) POST → Bootloadeer → Kernel
+
+    answer: d — POST → Bootloadeer → Kernel  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) POST → Bootloader → Kernel।** কম্পিউটার চালু হলে প্রথমে POST (Power-On Self Test) হার্ডওয়্যার পরীক্ষা করে, এরপর Bootloader লোড হয়, যা শেষে অপারেটিং সিস্টেমের Kernel মেমোরিতে লোড করে চালু করে।
+
+    </blockquote>
+    </details>
+
+28. **ধরা যাক Algorithm A এর running time O(n²) এবং Algorithm B এর running time O(n)। তাহলে নিচের কোনটি সবচেয়ে সঠিক?** *[47th BCS 2025-09-19]*  
+    (a) Algorithm A, Algorithm B এর চেয়ে ধীর গতির  
+    (b) Algorithm A, Algorithm B এর চেয়ে দ্রুত গতির  
+    (c) Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির  
+    (d) Algorithm B সর্বদা Algorithm A এর চেয়ে দ্রুত চলে
+
+    answer: c — Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির।** বড় n-এর জন্য O(n²) > O(n), তাই A asymptotically ধীর। তবে ছোট n-এ A দ্রুতও হতে পারে, তাই ‘সর্বদা’ (option d) বলা ভুল— ‘asymptotically ধীর’ বলাই সবচেয়ে সঠিক।
+
+    </blockquote>
+    </details>
+
+29. **Windows অপারেটিং সিস্টেম সম্পর্কিত নিম্নের কোন তথ্যটি সঠিক?** *[46th BCS 2024-04-26]*  
+    (a) এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম  
+    (b) এটি Open source অপারেটিং সিস্টেম  
+    (c) ক এবং খ উভয়ই সত্য  
+    (d) কোনোটিই সত্য নয়
+
+    answer: a — এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম।** Windows একসঙ্গে একাধিক কাজ/প্রোগ্রাম চালাতে পারে (multitasking)। তবে এটি Open source নয়— এটি মাইক্রোসফটের মালিকানাধীন (proprietary)।
+
+    </blockquote>
+    </details>
+
+30. **একটি অপারেটিং সিস্টেম একজন ব্যক্তিকে বিভিন্ন symbols, icon অথবা visual metaphor এর মাধ্যমে কম্পিউটারের সাথে সংযোগ স্থাপনে ভূমিকা পালন করে। নিচের কোনটি এ শ্রেণির কাজকে নির্দেশ করে?** *[46th BCS 2024-04-26]*  
+    (a) Command-Line Interface  
+    (b) Graphical User Interface  
+    (c) Block User Interface  
+    (d) Tap User Interface
+
+    answer: b — Graphical User Interface  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Graphical User Interface।** আইকন, প্রতীক ও চিত্রভিত্তিক উপাদানের মাধ্যমে ব্যবহারকারী যখন কম্পিউটারের সঙ্গে সংযোগ স্থাপন করে, তাকে GUI বলে (যেমন Windows, macOS)। CLI-তে কমান্ড টাইপ করতে হয়।
+
+    </blockquote>
+    </details>
+
+31. **নিচের কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক?** *[46th BCS 2024-04-26]*  
+    (a) এটি Interpreter-এর চেয়ে অনুবাদ করতে বেশি সময় লাগে  
+    (b) এটি প্রতি লাইন প্রোগ্রাম পড়ে এবং অনুবাদ করে  
+    (c) এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে  
+    (d) এটি মেশিন প্রোগ্রামকে সোর্স প্রোগ্রামে রূপান্তর করে?
+
+    answer: c — এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে।** কম্পাইলার সম্পূর্ণ সোর্স কোড একবারে মেশিন কোডে অনুবাদ করে। (ইন্টারপ্রেটার লাইন-বাই-লাইন অনুবাদ করে ও চালায়।)
+
+    </blockquote>
+    </details>
+
+32. **বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে নিচের কোনটি ব্যবহৃত হয়?** *[46th BCS 2024-04-26]*  
+    (a) Antivirus  
+    (b) Digital Signature  
+    (c) Encryption  
+    (d) Firewall
+
+    answer: d — Firewall  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Firewall।** ফায়ারওয়াল একটি নিরাপত্তা ব্যবস্থা যা নেটওয়ার্কে প্রবেশ ও বের হওয়া ট্রাফিক নিয়ন্ত্রণ করে বাইরের অননুমোদিত আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষা করে।
+
+    </blockquote>
+    </details>
+
+## ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (4)
+
+33. **একটা 4-bit বাইনারি সিস্টেমে শূণ্য এর 2's complement এর ডেসিম্যাল মান কত হবে?** *[50th BCS 2026-01-30]*  
     (a) ১৬  
     (b) ০  
     (c) ১৫  
@@ -378,7 +582,7 @@
     </blockquote>
     </details>
 
-22. **কোনটি কম্বিনেশনাল লজিক সার্কিট নয়?** *[50th BCS 2026-01-30]*  
+34. **কোনটি কম্বিনেশনাল লজিক সার্কিট নয়?** *[50th BCS 2026-01-30]*  
     (a) রেজিস্টার  
     (b) ডিকোডার  
     (c) মাল্টিপ্লেক্সার  
@@ -395,7 +599,7 @@
     </blockquote>
     </details>
 
-23. **একটি কম্পিউটার সিস্টেমে 11001011 বাইনারি সংখ্যাটির মান ডেসিমেল এ কত হবে?** *[47th BCS 2025-09-19]*  
+35. **একটি কম্পিউটার সিস্টেমে 11001011 বাইনারি সংখ্যাটির মান ডেসিমেল এ কত হবে?** *[47th BCS 2025-09-19]*  
     (a) 52  
     (b) 53  
     (c) 203  
@@ -412,9 +616,26 @@
     </blockquote>
     </details>
 
-## ডেটাবেস ও ক্লাউড (3)
+36. **নিচের কোনটি অক্টাল সংখ্যা (২৪)₈ এর সঠিক বাইনারি রূপ?** *[46th BCS 2024-04-26]*  
+    (a) (111 101)₂  
+    (b) (010 100)₂  
+    (c) (111 100)₂  
+    (d) (101 010)₂
 
-24. **ডেটাবেস হলো-** *[50th BCS 2026-01-30]*  
+    answer: b — (010 100)₂  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) (010 100)₂।** অক্টালের প্রতিটি অঙ্ককে ৩-বিট বাইনারিতে লিখতে হয়— 2 = 010, 4 = 100। তাই (24)₈ = (010 100)₂।
+
+    </blockquote>
+    </details>
+
+## ডেটাবেস ও ক্লাউড (4)
+
+37. **ডেটাবেস হলো-** *[50th BCS 2026-01-30]*  
     (a) তথ্য রাখার হার্ডওয়্যারসমূহ  
     (b) তথ্য রাখার প্রোগ্রামসমুহ  
     (c) তথ্যসমূহের সুসঙ্গঠিত রূপ  
@@ -431,7 +652,7 @@
     </blockquote>
     </details>
 
-25. **ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?** *[50th BCS 2026-01-30]*  
+38. **ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?** *[50th BCS 2026-01-30]*  
     (a) শুধুমাত্র লোকাল স্টোরেজ  
     (b) ভার্চুয়াল কম্পিউটিং রিসোর্সেস  
     (c) শুধুমাত্র ভার্চুয়াল স্টোরেজ  
@@ -448,7 +669,7 @@
     </blockquote>
     </details>
 
-26. **ক্লাউড কম্পিউটিং এর কোন মডেলটি অ্যাপ্লিকেশন তৈরি করার জন্য প্রোগ্রামারদেরকে প্লাটফর্ম সরবরাহ করে?** *[47th BCS 2025-09-19]*  
+39. **ক্লাউড কম্পিউটিং এর কোন মডেলটি অ্যাপ্লিকেশন তৈরি করার জন্য প্রোগ্রামারদেরকে প্লাটফর্ম সরবরাহ করে?** *[47th BCS 2025-09-19]*  
     (a) laaS  
     (b) SaaS  
     (c) PaaS  
@@ -465,45 +686,26 @@
     </blockquote>
     </details>
 
-## ই-কমার্স (2)
+40. **গ্রাহকের চাহিদা অনুযায়ী, ইউটিলিটি-ভিত্তিক কম্পিউটিং পরিষেবা প্রদানের জন্য কোন প্রযুক্তিটি Distributed Computing এর একটি দৃষ্টান্ত?** *[46th BCS 2024-04-26]*  
+    (a) Remote Sensing  
+    (b) Cloud Computing  
+    (c) Remote Invocation  
+    (d) Private Computing
 
-27. **কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?** *[50th BCS 2026-01-30]*  
-    (a) Facebook  
-    (b) Amazon  
-    (c) YouTube  
-    (d) All of the above
-
-    answer: d — All of the above  
+    answer: b — Cloud Computing  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) All of the above।** Amazon পূর্ণাঙ্গ ই-কমার্স; Facebook (মার্কেটপ্লেস/পেজ) ও YouTube (প্রচার ও লিংকে বিক্রি) — তিনটিই ই-কমার্স প্লাটফর্ম হিসেবে কাজ করতে পারে।
+    **সঠিক উত্তর: (b) Cloud Computing।** ক্লাউড কম্পিউটিং চাহিদামাফিক (on-demand) ইউটিলিটি-ভিত্তিক কম্পিউটিং সেবা (স্টোরেজ, সার্ভার, সফটওয়্যার) ইন্টারনেটে সরবরাহ করে— এটি ডিস্ট্রিবিউটেড কম্পিউটিংয়ের উদাহরণ।
 
     </blockquote>
     </details>
 
-28. **ই-কমার্সে সুরক্ষিত অনলাইন লেনদেনে প্রধানত কোন প্রটোকল ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
-    (a) DHCP  
-    (b) SMTP  
-    (c) HTTPS  
-    (d) ARP
+## আধুনিক প্রযুক্তি (3)
 
-    answer: c — HTTPS  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) HTTPS।** HTTPS (HTTP over SSL/TLS) তথ্য এনক্রিপ্ট করে পাঠায়, তাই ই-কমার্সে অনলাইন লেনদেন সুরক্ষিত রাখতে এটি ব্যবহৃত হয়। (SMTP=ইমেইল, DHCP=আইপি বরাদ্দ, ARP=ঠিকানা রেজলিউশন।)
-
-    </blockquote>
-    </details>
-
-## আধুনিক প্রযুক্তি (2)
-
-29. **Precision Agriculture এ সাধারণত নিচের কোন প্রযুক্তি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+41. **Precision Agriculture এ সাধারণত নিচের কোন প্রযুক্তি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
     (a) ইনফ্রা রেড ইমেজিং  
     (b) আই.ও.টি (IoT), সেন্সর  
     (c) তার মাধ্যম সম্পন্ন নেটওয়ার্ক  
@@ -520,7 +722,7 @@
     </blockquote>
     </details>
 
-30. **Quantum Computing এর জনক কাকে মনে করা হয়?** *[47th BCS 2025-09-19]*  
+42. **Quantum Computing এর জনক কাকে মনে করা হয়?** *[47th BCS 2025-09-19]*  
     (a) David Deutsch  
     (b) Richard Feynman  
     (c) Paul Benloff  
@@ -533,6 +735,59 @@
     <blockquote>
 
     **সঠিক উত্তর: (a) David Deutsch।** ডেভিড ডয়েচ ১৯৮৫ সালে ‘ইউনিভার্সাল কোয়ান্টাম কম্পিউটার’-এর তাত্ত্বিক কাঠামো দেন, তাই তাঁকে প্রায়ই কোয়ান্টাম কম্পিউটিংয়ের জনক বলা হয়। *(নোট: রিচার্ড ফাইনম্যান ধারণাটির প্রস্তাবক এবং পল বেনিওফ প্রথম কোয়ান্টাম মডেল দেন— তাই কৃতিত্ব আংশিকভাবে ভাগ করা।)*
+
+    </blockquote>
+    </details>
+
+43. **নিচের কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়?** *[46th BCS 2024-04-26]*  
+    (a) Applied AI  
+    (b) Applied IoT  
+    (c) Virtual Reality  
+    (d) কোনোটিই নয়
+
+    answer: a — Applied AI  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Applied AI।** মুখ শনাক্তকরণ (Face Recognition) মূলত কৃত্রিম বুদ্ধিমত্তা ও মেশিন লার্নিং (প্যাটার্ন রিকগনিশন)-ভিত্তিক প্রযুক্তি, অর্থাৎ Applied AI।
+
+    </blockquote>
+    </details>
+
+## ই-কমার্স (2)
+
+44. **কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?** *[50th BCS 2026-01-30]*  
+    (a) Facebook  
+    (b) Amazon  
+    (c) YouTube  
+    (d) All of the above
+
+    answer: d — All of the above  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) All of the above।** Amazon পূর্ণাঙ্গ ই-কমার্স; Facebook (মার্কেটপ্লেস/পেজ) ও YouTube (প্রচার ও লিংকে বিক্রি) — তিনটিই ই-কমার্স প্লাটফর্ম হিসেবে কাজ করতে পারে।
+
+    </blockquote>
+    </details>
+
+45. **ই-কমার্সে সুরক্ষিত অনলাইন লেনদেনে প্রধানত কোন প্রটোকল ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+    (a) DHCP  
+    (b) SMTP  
+    (c) HTTPS  
+    (d) ARP
+
+    answer: c — HTTPS  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) HTTPS।** HTTPS (HTTP over SSL/TLS) তথ্য এনক্রিপ্ট করে পাঠায়, তাই ই-কমার্সে অনলাইন লেনদেন সুরক্ষিত রাখতে এটি ব্যবহৃত হয়। (SMTP=ইমেইল, DHCP=আইপি বরাদ্দ, ARP=ঠিকানা রেজলিউশন।)
 
     </blockquote>
     </details>
