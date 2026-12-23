@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 225 |
-| english-language | 179 |
-| international-affairs | 177 |
-| bangla-bhasha | 138 |
-| math | 137 |
-| bangla-sahitya | 129 |
-| computer-ict | 94 |
-| general-science | 90 |
-| english-literature | 90 |
-| mental-ability | 89 |
-| geography-environment | 70 |
-| ethics-governance | 64 |
+| bangladesh-affairs | 256 |
+| english-language | 200 |
+| international-affairs | 197 |
+| math | 156 |
+| bangla-bhasha | 153 |
+| bangla-sahitya | 149 |
+| computer-ict | 109 |
+| general-science | 105 |
+| english-literature | 105 |
+| mental-ability | 98 |
+| geography-environment | 80 |
+| ethics-governance | 74 |
 
-**Total: 1482**
+**Total: 1682**
 
 ---
 
@@ -32,8 +32,9 @@
 | 44th BCS (2022-05-27) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড হেমন্ত), ২০০ প্রশ্ন |
 | 43rd BCS (2021-10-29) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড নীলকণ্ঠ), ২০০ প্রশ্ন |
 | 42nd BCS (2021-02-26) | ✅ সম্পূর্ণ — স্পেশাল (হেলথ) General Part, কোড সুরমা, ১০০ প্রশ্ন |
+| 41st BCS (2021-03-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড হাসনাহেনা), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 41st BCS → 40th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 40th BCS → 39th BCS → ... → 10th BCS (একই লুপে)।
 
 ### ৪২তমে নোট
 - স্পেশাল (স্বাস্থ্য) বিসিএসের General Part (১০০ নম্বর); কোনো পৃথক নৈতিকতা/ICT/সাধারণ বিজ্ঞান সেকশন ছিল না— প্রশ্ন বিষয়ভিত্তিকভাবে বণ্টন করা।
@@ -71,6 +72,11 @@
 - **science Q139** (ইথার মিথ্যা): কাল্পনিক ইথার রাসায়নিক তরল নয় → (a); modern physics-এ (c)-ও মিথ্যা, তাই বিতর্কিত।
 - **ICT Q146** (clock cycle 4GHz): সঠিক ০.২৫ ns— অপশনে নেই (a সম্ভবত টাইপো) → flawed।
 - চিত্রনির্ভর কয়েকটি (mental Q178/179/180/188/190, math Q28/Q84 আগের সেটে): চিত্র ছাড়া উত্তর+ব্যাখ্যা দেওয়া।
+
+### ৪১তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **bangladesh Q186** (বাণিজ্য ভারসাম্য/রেমিট্যান্স খাত): সঠিক উত্তর রেমিট্যান্স/প্রবাসী আয় (C); উৎসে (B) ভুল → override, explanation-এ ব্যাখ্যা।
+- **international Q171** (জুলিও কুরি পদক—বঙ্গবন্ধু): তারিখ ২৩ মে সঠিক; সাল হওয়া উচিত ১৯৭৩ (১৯৭২ নয়)— নোটসহ ব্যাখ্যায় সংশোধন।
+- চিত্রনির্ভর (math Q87, mental Q87/Q88 মিরর ইমেজ): চিত্র/বিকল্প উৎসে ছবি আকারে— কেবল উৎসনির্ধারিত উত্তর+ব্যাখ্যা দেওয়া।
 
 ### আগের সেটে চিহ্নিত (৪৯তম/৪৮তম)
 - ৪৯তম: math Q85 (override→C), international Q69 (IWT সঠিক ১৯৬০ অপশনে নেই), bangladesh Q90 (দ্বি-জাতি→RSS override)।
