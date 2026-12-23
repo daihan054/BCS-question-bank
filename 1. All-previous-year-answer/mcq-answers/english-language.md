@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 34 questions
+**Table of Contents** — 7 subtopics · 50 questions
 
-- [Parts of Speech (12)](#parts-of-speech-12)
-- [Vocabulary (synonym, antonym, spelling, meaning) (9)](#vocabulary-synonym-antonym-spelling-meaning-9)
-- [Clause & Sentence Types (4)](#clause--sentence-types-4)
-- [Idioms, Phrases & Proverbs (4)](#idioms-phrases--proverbs-4)
-- [Preposition (2)](#preposition-2)
-- [Voice (2)](#voice-2)
+- [Parts of Speech (19)](#parts-of-speech-19)
+- [Vocabulary (synonym, antonym, spelling, meaning) (12)](#vocabulary-synonym-antonym-spelling-meaning-12)
+- [Idioms, Phrases & Proverbs (6)](#idioms-phrases--proverbs-6)
+- [Clause & Sentence Types (5)](#clause--sentence-types-5)
+- [Preposition (4)](#preposition-4)
+- [Voice (3)](#voice-3)
 - [Narration (1)](#narration-1)
 
 <!-- TOC END -->
 
 ---
 
-## Parts of Speech (12)
+## Parts of Speech (19)
 
 1. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
    (a) sleep  
@@ -233,9 +233,128 @@
     </blockquote>
     </details>
 
-## Vocabulary (synonym, antonym, spelling, meaning) (9)
+13. **Choose the correct sentence.** *[48th BCS 2025-07-18]*  
+    (a) He resembles like his father.  
+    (b) He resembles with his father.  
+    (c) He resembles his father.  
+    (d) He resembles similar to his father.
 
-13. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
+    answer: c — He resembles his father.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) He resembles his father।** ‘resemble’ একটি transitive verb, এটি সরাসরি object নেয়— এর পরে কোনো preposition (like/with/to) বসে না। গঠন: Subject + resemble + object।
+
+    </blockquote>
+    </details>
+
+14. **She works hard. What part of speech is the underlined word?** *[48th BCS 2025-07-18]*  
+    (a) Adjective  
+    (b) Adverb  
+    (c) Verb  
+    (d) Noun
+
+    answer: b — Adverb  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Adverb।** এখানে ‘hard’ verb ‘works’-কে বিশেষিত করছে (কীভাবে কাজ করে?— কঠোরভাবে)। verb-কে বিশেষিত করায় এটি adverb। (লক্ষণীয়: hard একই রূপে adjective-ও হয়, তবে এখানে verb বিশেষিত করায় adverb।)
+
+    </blockquote>
+    </details>
+
+15. **He as well as his parents ____ spending vacation abroad.** *[48th BCS 2025-07-18]*  
+    (a) are  
+    (b) is  
+    (c) will  
+    (d) can
+
+    answer: b — is  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) is।** ‘as well as’ দিয়ে যুক্ত দুই subject-এর ক্ষেত্রে verb বসে প্রথম subject অনুযায়ী। এখানে প্রথম subject ‘He’ (singular), তাই verb ‘is’— He as well as his parents is spending…
+
+    </blockquote>
+    </details>
+
+16. **These books ___ me.** *[48th BCS 2025-07-18]*  
+    (a) belongs to  
+    (b) belong to  
+    (c) are belonged by  
+    (d) belongs by
+
+    answer: b — belong to  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) belong to।** subject ‘These books’ plural, তাই plural verb ‘belong’ বসবে; আর মালিকানা বোঝাতে phrasal verb ‘belong to’ ব্যবহৃত হয় (এটি passive-এ বসে না)। অর্থ— এই বইগুলো আমার।
+
+    </blockquote>
+    </details>
+
+17. **_____ others is a great deed.** *[48th BCS 2025-07-18]*  
+    (a) To help  
+    (b) Help  
+    (c) To helping  
+    (d) To have helped
+
+    answer: a — To help  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) To help।** কোনো বাক্যের subject হিসেবে verb ব্যবহার করলে তা infinitive (to + base verb) বা gerund (verb+ing) রূপে বসে। এখানে ‘To help others is a great deed’ শুদ্ধ (‘Helping others…’-ও শুদ্ধ হতো)। ‘To helping’ ভুল গঠন।
+
+    </blockquote>
+    </details>
+
+18. **I love reading books and ___ football.** *[48th BCS 2025-07-18]*  
+    (a) to play  
+    (b) play  
+    (c) playing  
+    (d) to have played
+
+    answer: c — playing  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) playing।** ‘love’-এর পরে সাধারণত gerund (verb+ing) বসে এবং সমান্তরাল গঠন রক্ষায় ‘reading’-এর সঙ্গে মিলিয়ে ‘playing’ বসবে— I love reading books and playing football।
+
+    </blockquote>
+    </details>
+
+19. **Choose the correct sentecnce.** *[48th BCS 2025-07-18]*  
+    (a) Where have you born?  
+    (b) Where are you born?  
+    (c) Where were you born  
+    (d) Where did you born?
+
+    answer: c — Where were you born  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Where were you born।** ‘born’ সাধারণত passive গঠনে ‘be born’ হিসেবে ব্যবহৃত হয় এবং জন্ম অতীতের ঘটনা বলে past-এ ‘were born’ বসে— Where were you born? (‘did you born’, ‘are you born’ ভুল)।
+
+    </blockquote>
+    </details>
+
+## Vocabulary (synonym, antonym, spelling, meaning) (12)
+
+20. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
     (a) shrewdness  
     (b) dullness  
     (c) discerning  
@@ -252,7 +371,7 @@
     </blockquote>
     </details>
 
-14. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
+21. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
     (a) diletante  
     (b) homonym  
     (c) cromulent  
@@ -269,7 +388,7 @@
     </blockquote>
     </details>
 
-15. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
+22. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
     (a) terminal  
     (b) aerodrome  
     (c) hanger  
@@ -286,7 +405,7 @@
     </blockquote>
     </details>
 
-16. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
+23. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
     (a) nocturnal  
     (b) diurnal  
     (c) cathemeral  
@@ -303,7 +422,7 @@
     </blockquote>
     </details>
 
-17. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
+24. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
     (a) Gazete  
     (b) Gazzete  
     (c) Gaggete  
@@ -320,7 +439,7 @@
     </blockquote>
     </details>
 
-18. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
+25. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
     (a) masculine  
     (b) feminine  
     (c) neuter  
@@ -337,7 +456,7 @@
     </blockquote>
     </details>
 
-19. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
+26. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
     (a) Conscintious  
     (b) Consientious  
     (c) concientious  
@@ -356,7 +475,7 @@
     </blockquote>
     </details>
 
-20. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
+27. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
     (a) immigrant  
     (b) expatriate  
     (c) emigrant  
@@ -375,7 +494,7 @@
     </blockquote>
     </details>
 
-21. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
+28. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
     (a) placidity  
     (b) composure  
     (c) apprehension  
@@ -394,83 +513,60 @@
     </blockquote>
     </details>
 
-## Clause & Sentence Types (4)
+29. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
+    (a) ugly  
+    (b) spacious  
+    (c) spatial  
+    (d) breathtaking
 
-22. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
-    (a) relative clause  
-    (b) noun clause  
-    (c) adverbial clause  
-    (d) independent clause
-
-    answer: a — relative clause  
+    answer: d — breathtaking  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) relative clause।** ‘that she recommended’ clause-টি relative pronoun ‘that’ দিয়ে শুরু হয়ে ‘the book’ (noun)-কে modify করছে, তাই এটি relative (adjective) clause।
+    **সঠিক উত্তর: (d) breathtaking।** ‘spectacular’ অর্থ চমকপ্রদ/অত্যন্ত দর্শনীয়; এর synonym ‘breathtaking’ (নিঃশ্বাস কেড়ে নেওয়ার মতো সুন্দর)। ugly=কুৎসিত, spacious=প্রশস্ত, spatial=স্থান-সংক্রান্ত।
 
     </blockquote>
     </details>
 
-23. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
-    (a) transition sentence  
-    (b) topic sentence  
-    (c) supporting sentence  
-    (d) concluding sentence
+30. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
+    (a) Pneumonia  
+    (b) Dyspepsia  
+    (c) Gastitris  
+    (d) Diarrhoea
 
-    answer: a — transition sentence  
+    answer: c — Gastitris  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) transition sentence।** প্যারাগ্রাফে ভাবনাগুলোকে সাবলীলভাবে সেতুবন্ধ করে যে বাক্য, তা transition sentence। topic sentence = মূল ভাব, supporting = সমর্থন, concluding = সমাপ্তি।
+    **সঠিক উত্তর: (c) Gastitris।** এটি অশুদ্ধ বানান; শুদ্ধ রূপ ‘Gastritis’ (পাকস্থলীর প্রদাহ)। বাকি তিনটি— Pneumonia, Dyspepsia, Diarrhoea— শুদ্ধ বানান।
 
     </blockquote>
     </details>
 
-24. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
-    (a) Eigher you do it or you will be fined  
-    (b) Unless you do it, you will be fined  
-    (c) Do it or I shall fine you  
-    (d) You have to do it, otherwise I will fine you
+31. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
+    (a) Repeatition  
+    (b) Repeatation  
+    (c) Repetition  
+    (d) Ripitetion
 
-    answer: a — Eigher you do it or you will be fined  
+    answer: c — Repetition  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) Eigher you do it or you will be fined।** Compound sentence-এ দুই বা ততোধিক principal clause coordinating conjunction দিয়ে যুক্ত থাকে; (a)-তে ‘Either…or’ দিয়ে দুটি principal clause যুক্ত।
-
-    **টীকা (ত্রুটিপূর্ণ প্রশ্ন):** বাস্তবে (c) ‘Do it or I shall fine you’ (or) এবং (d) ‘…otherwise I will fine you’-ও compound হিসেবে গণ্য করা যায়; তাই এই প্রশ্নে একাধিক সঠিক উত্তর আছে। (b) কেবল subordinate conjunction ‘Unless’ থাকায় complex sentence।
+    **সঠিক উত্তর: (c) Repetition।** শুদ্ধ বানান ‘Repetition’ (অর্থ: পুনরাবৃত্তি); লক্ষণীয় যে ‘repeat’ থেকে এলেও বানানে ‘repe-ti-tion’ হয়, ‘repeati-’ নয়। বাকি তিনটি ভুল।
 
     </blockquote>
     </details>
 
-25. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
-    (a) noun clause  
-    (b) adverbial clause  
-    (c) adjective clause  
-    (d) principal clause
+## Idioms, Phrases & Proverbs (6)
 
-    answer: a — noun clause  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) noun clause।** আন্ডারলাইন করা অংশ ‘that the earth is a planet’ মূল verb ‘know’-এর object হিসেবে বসেছে এবং একটি noun-এর কাজ করছে (আমরা কী জানি?— ‘that the earth is a planet’)। noun-এর মতো কাজ করা clause-ই noun clause।
-
-    মনে রাখুন: that দিয়ে শুরু হয়ে verb-এর object হলে সাধারণত তা noun clause।
-
-    </blockquote>
-    </details>
-
-## Idioms, Phrases & Proverbs (4)
-
-26. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
+32. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
     (a) bad weather is often replaced by good weather  
     (b) clouds often have shining surroundings  
     (c) every difficult situation has a more hopeful aspect though not apparent at the beginning  
@@ -487,7 +583,7 @@
     </blockquote>
     </details>
 
-27. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
+33. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
     (a) to open fire  
     (b) to take a photograph  
     (c) to make try  
@@ -504,7 +600,7 @@
     </blockquote>
     </details>
 
-28. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
+34. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
     (a) outside  
     (b) out of  
     (c) inside  
@@ -521,7 +617,7 @@
     </blockquote>
     </details>
 
-29. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
+35. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
     (a) a slice of the cake  
     (b) an attractive but unnecessary addition  
     (c) an attractive service  
@@ -540,9 +636,134 @@
     </blockquote>
     </details>
 
-## Preposition (2)
+36. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
+    (a) Leave on holidays  
+    (b) Spending time in France  
+    (c) Leave without permission  
+    (d) Emergency leave
 
-30. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
+    answer: c — Leave without permission  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Leave without permission।** ‘French leave’ বাগধারার অর্থ— অনুমতি না নিয়ে ছুটি নেওয়া বা চুপিসারে চলে যাওয়া।
+
+    </blockquote>
+    </details>
+
+37. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
+    (a) someone a task to do  
+    (b) To praise someone for his task  
+    (c) To rebuke someone  
+    (d) To appoint someone
+
+    answer: c — To rebuke someone  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) To rebuke someone।** ‘take someone to task’ বাগধারার অর্থ— কাউকে কঠোরভাবে দোষারোপ বা তিরস্কার করা।
+
+    </blockquote>
+    </details>
+
+## Clause & Sentence Types (5)
+
+38. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
+    (a) relative clause  
+    (b) noun clause  
+    (c) adverbial clause  
+    (d) independent clause
+
+    answer: a — relative clause  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) relative clause।** ‘that she recommended’ clause-টি relative pronoun ‘that’ দিয়ে শুরু হয়ে ‘the book’ (noun)-কে modify করছে, তাই এটি relative (adjective) clause।
+
+    </blockquote>
+    </details>
+
+39. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
+    (a) transition sentence  
+    (b) topic sentence  
+    (c) supporting sentence  
+    (d) concluding sentence
+
+    answer: a — transition sentence  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) transition sentence।** প্যারাগ্রাফে ভাবনাগুলোকে সাবলীলভাবে সেতুবন্ধ করে যে বাক্য, তা transition sentence। topic sentence = মূল ভাব, supporting = সমর্থন, concluding = সমাপ্তি।
+
+    </blockquote>
+    </details>
+
+40. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
+    (a) Eigher you do it or you will be fined  
+    (b) Unless you do it, you will be fined  
+    (c) Do it or I shall fine you  
+    (d) You have to do it, otherwise I will fine you
+
+    answer: a — Eigher you do it or you will be fined  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Eigher you do it or you will be fined।** Compound sentence-এ দুই বা ততোধিক principal clause coordinating conjunction দিয়ে যুক্ত থাকে; (a)-তে ‘Either…or’ দিয়ে দুটি principal clause যুক্ত।
+
+    **টীকা (ত্রুটিপূর্ণ প্রশ্ন):** বাস্তবে (c) ‘Do it or I shall fine you’ (or) এবং (d) ‘…otherwise I will fine you’-ও compound হিসেবে গণ্য করা যায়; তাই এই প্রশ্নে একাধিক সঠিক উত্তর আছে। (b) কেবল subordinate conjunction ‘Unless’ থাকায় complex sentence।
+
+    </blockquote>
+    </details>
+
+41. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
+    (a) noun clause  
+    (b) adverbial clause  
+    (c) adjective clause  
+    (d) principal clause
+
+    answer: a — noun clause  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) noun clause।** আন্ডারলাইন করা অংশ ‘that the earth is a planet’ মূল verb ‘know’-এর object হিসেবে বসেছে এবং একটি noun-এর কাজ করছে (আমরা কী জানি?— ‘that the earth is a planet’)। noun-এর মতো কাজ করা clause-ই noun clause।
+
+    মনে রাখুন: that দিয়ে শুরু হয়ে verb-এর object হলে সাধারণত তা noun clause।
+
+    </blockquote>
+    </details>
+
+42. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
+    (a) Complex  
+    (b) Simple  
+    (c) Compound  
+    (d) Exclamatory
+
+    answer: c — Compound  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Compound।** Compound sentence-এ দুই বা ততোধিক independent clause coordinating conjunction (and/or/but) দিয়ে যুক্ত থাকে। ‘Do or die’-এ দুটি আদেশসূচক clause (Do, Die) ‘or’ দিয়ে যুক্ত, তাই এটি compound sentence।
+
+    </blockquote>
+    </details>
+
+## Preposition (4)
+
+43. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
     (a) at  
     (b) to  
     (c) in  
@@ -559,7 +780,7 @@
     </blockquote>
     </details>
 
-31. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
+44. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
     (a) adjective  
     (b) noun  
     (c) preposition  
@@ -576,9 +797,43 @@
     </blockquote>
     </details>
 
-## Voice (2)
+45. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
+    (a) because  
+    (b) since  
+    (c) because of  
+    (d) as
 
-32. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
+    answer: c — because of  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) because of।** ‘because of’ একটি preposition, এর পরে noun/noun phrase বসে; এখানে ‘her good work’ noun phrase, তাই ‘because of’ শুদ্ধ। because/since/as হলো conjunction— এদের পরে subject + verb বসে।
+
+    </blockquote>
+    </details>
+
+46. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
+    (a) of  
+    (b) for  
+    (c) about  
+    (d) to
+
+    answer: d — to  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) to।** কোনো সমস্যার সমাধান বোঝাতে ‘solution to’ preposition ব্যবহৃত হয়— যেমন: He found a solution to the problem।
+
+    </blockquote>
+    </details>
+
+## Voice (3)
+
+47. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
     (a) He was believed to be an honest leader  
     (b) He was believed to have been an honest leader  
     (c) He has been believed to be an honest leader  
@@ -595,7 +850,7 @@
     </blockquote>
     </details>
 
-33. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
+48. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
     (a) The despot had been thought to be corrupt  
     (b) It was thought that the despot was corrupt  
     (c) The despot was thought to be corrupt  
@@ -614,9 +869,26 @@
     </blockquote>
     </details>
 
+49. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
+    (a) By whom the work was done?  
+    (b) Whom had the work done by?  
+    (c) By whom was the work done?  
+    (d) Who was the work done?
+
+    answer: c — By whom was the work done?  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) By whom was the work done?** Who দিয়ে শুরু interrogative active বাক্যকে passive করলে ‘By whom + auxiliary + subject(object) + past participle’ গঠন হয়। Active: Who did the work? → Passive: By whom was the work done?
+
+    </blockquote>
+    </details>
+
 ## Narration (1)
 
-34. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
+50. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
     (a) Helena said that she took the laptop home with her  
     (b) Helena said that she had taken the laptop home with her  
     (c) Helena confirmed that she has taken the laptop home with her  
