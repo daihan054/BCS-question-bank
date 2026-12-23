@@ -1,414 +1,174 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 60 questions
+**Table of Contents** — 7 subtopics · 75 questions
 
-- [হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (14)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-14)
-- [নেটওয়ার্ক ও ইন্টারনেট (14)](#নেটওয়ার্ক-ও-ইন্টারনেট-14)
-- [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (13)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-13)
-- [ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (7)](#ডিজিটাল-লজিক-ও-সংখ্যা-পদ্ধতি-7)
-- [ডেটাবেস ও ক্লাউড (6)](#ডেটাবেস-ও-ক্লাউড-6)
-- [আধুনিক প্রযুক্তি (4)](#আধুনিক-প্রযুক্তি-4)
+- [নেটওয়ার্ক ও ইন্টারনেট (18)](#নেটওয়ার্ক-ও-ইন্টারনেট-18)
+- [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (17)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-17)
+- [হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (16)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-16)
+- [ডেটাবেস ও ক্লাউড (9)](#ডেটাবেস-ও-ক্লাউড-9)
+- [ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (8)](#ডিজিটাল-লজিক-ও-সংখ্যা-পদ্ধতি-8)
+- [আধুনিক প্রযুক্তি (5)](#আধুনিক-প্রযুক্তি-5)
 - [ই-কমার্স (2)](#ই-কমার্স-2)
 
 <!-- TOC END -->
 
 ---
 
-## হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (14)
+## নেটওয়ার্ক ও ইন্টারনেট (18)
 
-1. **OCR ____ থেকে ____ এ রূপান্তরের জন্য ব্যবহার করা হয়।** *[50th BCS 2026-01-30]*  
-   (a) অডিও হতে টেক্সট  
-   (b) ইমেজ হতে টেক্সট  
-   (c) ভিডিও হতে টেক্সট  
-   (d) বাইনারি হতে ডেসিমেল
+1. **মোবাইল ফোন অপারেটররা কোন অ্যালগরিদম ব্যবহার করে লোকেশন ট্র্যাক করে?** *[50th BCS 2026-01-30]*  
+   (a) Shortest Path  
+   (b) Triangulation  
+   (c) Nearest-neighbour  
+   (d) Encryption
 
-   answer: b — ইমেজ হতে টেক্সট  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (b) ইমেজ হতে টেক্সট।** OCR (Optical Character Recognition) স্ক্যান করা ছবি/ডকুমেন্টে থাকা লেখাকে সম্পাদনাযোগ্য টেক্সটে রূপান্তর করে।
-
-   </blockquote>
-   </details>
-
-2. **কোনটি মাইক্রোওয়েভ ওভেনের কার্যনীতিকে সর্বোত্তমভাবে বর্ণনা করতে পারে?** *[50th BCS 2026-01-30]*  
-   (a) উচ্চ তাপ বিকিরণ এবং খাদ্য কণাগুলিতে পরিবহন  
-   (b) খাদ্য কণাগুলিতে ইনফ্রা-রেড বিকিরণ এবং শোষণ  
-   (c) পানির অণুগুলির ইন্ডাকশন হিটিং  
-   (d) ঘূর্ণনের কারণে ডাই-ইলেকট্রিক হিটিং
-
-   answer: d — ঘূর্ণনের কারণে ডাই-ইলেকট্রিক হিটিং  
+   answer: b — Triangulation  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d)।** মাইক্রোওয়েভ দ্রুত পরিবর্তনশীল বৈদ্যুতিক ক্ষেত্র তৈরি করে, যাতে খাবারের পোলার পানির অণুগুলো দ্রুত দিক পরিবর্তন করে ঘোরে ও ঘর্ষণে তাপ তৈরি হয় — একে বলে ডাই-ইলেকট্রিক হিটিং।
+   **সঠিক উত্তর: (b) Triangulation।** একাধিক সেল টাওয়ারের সিগন্যাল-শক্তি ও সময়-পার্থক্য বিশ্লেষণ করে ত্রিভুজায়ন (triangulation) পদ্ধতিতে ফোনের অবস্থান নির্ণয় করা হয়।
 
    </blockquote>
    </details>
 
-3. **‘Pixel’ দ্বারা কী বুঝায়?** *[50th BCS 2026-01-30]*  
-   (a) Pixie land  
-   (b) Person length  
-   (c) Pixure length  
-   (d) Picture element
+2. **HTTPS কোন বৈশিষ্ট্য HTTP-এর সাথে যোগ করে?** *[50th BCS 2026-01-30]*  
+   (a) Security  
+   (b) Standardization  
+   (c) Software  
+   (d) Sense
 
-   answer: d — Picture element  
+   answer: a — Security  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) Picture element।** Pixel = ‘Picture Element’-এর সংক্ষিপ্ত রূপ — ডিসপ্লেতে ছবি প্রদর্শনের ক্ষুদ্রতম একক।
+   **সঠিক উত্তর: (a) Security।** HTTPS = HyperText Transfer Protocol **Secure** — HTTP-এর সঙ্গে SSL/TLS এনক্রিপশন যোগ করে ব্রাউজার ও সার্ভারের মধ্যে নিরাপদ যোগাযোগ নিশ্চিত করে।
 
    </blockquote>
    </details>
 
-4. **স্মার্টফোনে GPS ব্যবহারের জন্য কোনটি প্রয়োজন?** *[50th BCS 2026-01-30]*  
-   (a) DHCP  
-   (b) Accelerometer  
-   (c) Gyroscope  
-   (d) Satellite Signal
+3. **Transmission Control Protocol (TCP) OSI রেফারেন্স মডেলের কোন লেয়ারের প্রোটোকল?** *[50th BCS 2026-01-30]*  
+   (a) অ্যাপ্লিকেশন লেয়ার  
+   (b) নেটওয়ার্ক লেয়ার  
+   (c) ট্রান্সপোর্ট লেয়ার  
+   (d) ডেটালিঙ্ক লেয়ার
 
-   answer: d — Satellite Signal  
+   answer: c — ট্রান্সপোর্ট লেয়ার  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) Satellite Signal।** GPS রিসিভার মহাকাশের স্যাটেলাইট থেকে সিগন্যাল নিয়ে অবস্থান (অক্ষাংশ-দ্রাঘিমাংশ) নির্ণয় করে। Accelerometer/Gyroscope গতি/দিক মাপে, কিন্তু অবস্থান নির্ণয়ে স্যাটেলাইট সিগন্যালই অপরিহার্য।
+   **সঠিক উত্তর: (c) ট্রান্সপোর্ট লেয়ার।** TCP ও UDP OSI মডেলের ট্রান্সপোর্ট লেয়ারের (৪র্থ স্তর) প্রোটোকল — নির্ভরযোগ্য end-to-end ডেটা ট্রান্সফার নিশ্চিত করে। (IP → নেটওয়ার্ক লেয়ার।)
 
    </blockquote>
    </details>
 
-5. **একটি কম্পিউটারের প্রোসেসর ক্লক স্পিড ৪.০০ গিগা হার্জ হলে এর ক্লক মাইকেল টাইম কত?** *[47th BCS 2025-09-19]*  
-   (a) ২.৫ ন্যানো সেকেন্ড (ns)  
-   (b) ২.৫ মাইক্রো সেকেন্ড (ms)  
-   (c) ৪(ms)  
-   (d) ৪(ns)
+4. **কে প্রথম ‘গ্লোবাল ভিলেজ’ ধারাটির উপস্থাপন করেন?** *[48th BCS 2025-07-18]*  
+   (a) হার্বট মার্শাল ম্যাকলুহান  
+   (b) রবার্ট কিংসলে  
+   (c) হেনরি জি. ম্যাকমিলান  
+   (d) ডব্লিউ জি. পেরি
 
-   answer: প্রশ্নে সঠিক উত্তর নেই — ক্লক সাইকেল টাইম = ০.২৫ ন্যানো সেকেন্ড (অপশনে নেই)  
+   answer: a — হার্বট মার্শাল ম্যাকলুহান  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: কোনো অপশনই নির্ভুল নয় (প্রশ্ন/অপশনে ত্রুটি)।** ক্লক সাইকেল টাইম = 1 ÷ ক্লক স্পিড = 1 ÷ (4 × 10⁹ Hz) = 0.25 × 10⁻⁹ সেকেন্ড = **০.২৫ ন্যানো সেকেন্ড**। প্রদত্ত অপশনে ০.২৫ ns নেই; অপশন (a) ‘২.৫ ns’ সম্ভবত ‘০.২৫ ns’-এর ছাপার ভুল। (উৎস সাইটেও কোনো উত্তর হাইলাইট করা ছিল না।)
+   **সঠিক উত্তর: (a) হার্বার্ট মার্শাল ম্যাকলুহান।** কানাডীয় দার্শনিক ও যোগাযোগতত্ত্ববিদ মার্শাল ম্যাকলুহান ‘গ্লোবাল ভিলেজ’ (বিশ্বগ্রাম) ধারণার প্রবর্তক। তিনি তাঁর ‘The Gutenberg Galaxy’ (১৯৬২) ও ‘Understanding Media’ (১৯৬৪) গ্রন্থে বলেন— যোগাযোগপ্রযুক্তির অগ্রগতিতে সারা পৃথিবী একটি ছোট গ্রামের মতো পরস্পর-সংযুক্ত হয়ে পড়েছে।
 
    </blockquote>
    </details>
 
-6. **নিচের কোন ডিভাইসটি প্রধানত এম্বেডেড সিস্টেম ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+5. **বিভিন্ন নেটওয়ার্কের মধ্যে যোগাযোগ স্থাপনের জন্য নিচের কোন ডিভাইসটি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
    (a) রাউটার  
-   (b) সুপার কম্পিউটার  
-   (c) হাই-অ্যান্ড সার্ভার  
-   (d) মাইক্রোকন্ট্রোলার
+   (b) সুইচ  
+   (c) ব্রিজ  
+   (d) হাব
 
-   answer: d — মাইক্রোকন্ট্রোলার  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) মাইক্রোকন্ট্রোলার।** মাইক্রোকন্ট্রোলার একটি ছোট চিপ যাতে প্রসেসর, মেমোরি ও ইনপুট/আউটপুট একসঙ্গে থাকে; এটিই এম্বেডেড সিস্টেমের (ওয়াশিং মেশিন, গাড়ি, আইওটি ডিভাইস) মূল নিয়ন্ত্রক।
-
-   </blockquote>
-   </details>
-
-7. **কোন CPU আর্কিটেকচার স্মার্টফোনে বেশি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
-   (a) X86  
-   (b) X64  
-   (c) Qualcomm  
-   (d) RISC
-
-   answer: d — RISC  
+   answer: a — রাউটার  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) RISC।** স্মার্টফোনে প্রধানত ARM-ভিত্তিক প্রসেসর ব্যবহৃত হয়, যা RISC (Reduced Instruction Set Computing) আর্কিটেকচারের; এটি কম বিদ্যুৎ খরচ করে ও ব্যাটারিসাশ্রয়ী। (X86/X64 হলো CISC, মূলত পিসি/সার্ভারে।)
+   **সঠিক উত্তর: (a) রাউটার।** রাউটার দুই বা ততোধিক ভিন্ন নেটওয়ার্কের (যেমন LAN ও ইন্টারনেট) মধ্যে ডেটা প্যাকেট রুট/পরিচালনা করে যোগাযোগ স্থাপন করে। (সুইচ/হাব একই নেটওয়ার্কের ভেতরে কাজ করে।)
 
    </blockquote>
    </details>
 
-8. **কোন ধরনের Storage Device সবচেয়ে দ্রুত গতি সম্পন্ন?** *[47th BCS 2025-09-19]*  
-   (a) HDD  
-   (b) Floppy Disk  
-   (c) SSD  
-   (d) SSHD
+6. **নিচের কোনটি সোস্যাল মিডিয়া প্ল্যাটফর্ম নয়?** *[46th BCS 2024-04-26]*  
+   (a) Facebook  
+   (b) Twitter  
+   (c) Instagram  
+   (d) Google
 
-   answer: c — SSD  
+   answer: d — Google  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (c) SSD।** SSD (Solid State Drive) কোনো যান্ত্রিক অংশ ছাড়া ফ্ল্যাশ মেমোরিতে ডেটা পড়ে/লেখে, তাই HDD, SSHD বা ফ্লপির চেয়ে অনেক দ্রুত।
+   **সঠিক উত্তর: (d) Google।** Facebook, Twitter (X) ও Instagram সামাজিক যোগাযোগমাধ্যম; Google মূলত একটি সার্চ ইঞ্জিন ও প্রযুক্তি কোম্পানি (সোশ্যাল মিডিয়া প্ল্যাটফর্ম নয়)।
 
    </blockquote>
    </details>
 
-9. **LLM চালানোর জন্য নিম্নোক্ত কম্পিউটারের কোন যন্ত্রাংশ সবচেয়ে বেশি গুরুত্বপূর্ণ?** *[47th BCS 2025-09-19]*  
-   (a) RAM  
-   (b) Processor  
-   (c) Graphics Card  
-   (d) Storage Device
+7. **Cellular Data Network এর ক্ষেত্রে GPRS বলতে কী বুঝায়?** *[46th BCS 2024-04-26]*  
+   (a) Global Positioning Radio Service  
+   (b) General Positioning Radio Service  
+   (c) Global Packet Radio Service  
+   (d) General Packet Radio Service
 
-   answer: c — Graphics Card  
+   answer: d — General Packet Radio Service  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (c) Graphics Card।** বড় ভাষা মডেল (LLM) চালাতে বিপুল সমান্তরাল ম্যাট্রিক্স গণনা দরকার, যা GPU (গ্রাফিক্স কার্ড) অত্যন্ত দক্ষভাবে করে; তাই LLM-এর জন্য GPU সবচেয়ে গুরুত্বপূর্ণ।
+   **সঠিক উত্তর: (d) General Packet Radio Service।** GPRS হলো 2G মোবাইল নেটওয়ার্কে প্যাকেট-ভিত্তিক ডেটা সঞ্চালন প্রযুক্তি, যা মোবাইলে ইন্টারনেট সেবার সূচনা ঘটায়।
 
    </blockquote>
    </details>
 
-10. **নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম?** *[46th BCS 2024-04-26]*  
-    (a) RAM  
-    (b) Hard Disk  
-    (c) ROM  
-    (d) Register
+8. **নিচের কোনটি সার্চ ইঞ্চিন নয়?** *[46th BCS 2024-04-26]*  
+   (a) Bing  
+   (b) Google  
+   (c) Yahoo  
+   (d) Safari
 
-    answer: d — Register  
+   answer: d — Safari  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
 
-    **সঠিক উত্তর: (d) Register।** রেজিস্টার CPU-র ভেতরে থাকা ক্ষুদ্রতম ও দ্রুততম মেমোরি; প্রসেসিংয়ের সময় তাৎক্ষণিক ডেটা এতে রাখা হয়। গতির ক্রম: Register > Cache > RAM > Hard Disk।
+   **সঠিক উত্তর: (d) Safari।** Bing, Google ও Yahoo সার্চ ইঞ্জিন; Safari হলো অ্যাপলের ওয়েব ব্রাউজার (সার্চ ইঞ্জিন নয়)।
 
-    </blockquote>
-    </details>
+   </blockquote>
+   </details>
 
-11. **নিচের কোনটি কম্পিউটার সিস্টেমের কার্মক্ষমতায় কোনো ভূমিকা রাখে না?** *[46th BCS 2024-04-26]*  
-    (a) Size of RAM  
-    (b) Size of ROM  
-    (c) Size of Cache Memory  
-    (d) Size of Register
+9. **ইন্টারনেট জগতে hyper-linked document গুলোর কালেকশানকে কী বলে?** *[46th BCS 2024-04-26]*  
+   (a) HTML  
+   (b) Email  
+   (c) WWW  
+   (d) DWS
 
-    answer: b — Size of ROM  
+   answer: c — WWW  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
 
-    **সঠিক উত্তর: (b) Size of ROM।** RAM, Cache ও Register-এর আকার কর্মক্ষমতায় সরাসরি প্রভাব ফেলে। ROM-এ স্থায়ী ফার্মওয়্যার থাকে; এর আকার সাধারণ প্রসেসিং-গতিতে ভূমিকা রাখে না।
+   **সঠিক উত্তর: (c) WWW।** ইন্টারনেটে পরস্পর হাইপারলিংকে যুক্ত ডকুমেন্ট/ওয়েবপেজের বিশাল সংগ্রহকে World Wide Web (WWW) বলে। (HTML ওয়েবপেজ তৈরির ভাষা।)
 
-    </blockquote>
-    </details>
+   </blockquote>
+   </details>
 
-12. **GPU -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
-    (a) Graph Processing Unit  
-    (b) Graphic Processing Unit  
-    (c) Graphics Processing Unit  
-    (d) Geographical Processing Unit
-
-    answer: c — Graphics Processing Unit  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Graphics Processing Unit।** GPU (গ্রাফিক্স প্রসেসিং ইউনিট) গ্রাফিক্স/ছবি রেন্ডারিং ও সমান্তরাল গণনার জন্য বিশেষায়িত প্রসেসর।
-
-    </blockquote>
-    </details>
-
-13. **নিচের কোনটি ALU -এর আউটপুট রাখার জন্য ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
-    (a) Register  
-    (b) ROM  
-    (c) Flags  
-    (d) Output Unit
-
-    answer: a — Register  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Register।** ALU-তে গণনার ফলাফল সাময়িকভাবে রাখা হয় রেজিস্টারে (বিশেষত অ্যাকিউমুলেটর রেজিস্টার)।
-
-    </blockquote>
-    </details>
-
-14. **এমবেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
-    (a) RAM  
-    (b) হার্ডডিস্ক ড্রাইভ  
-    (c) ফ্লাশ মেমোরি  
-    (d) অপটিক্যাল ডিস্ক ড্রাইভ
-
-    answer: a — RAM  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) RAM।** *উৎসের নির্ধারিত উত্তর (a)।* এমবেডেড সিস্টেমে চলমান কাজের জন্য দ্রুতগতির অস্থায়ী মেমোরি RAM ব্যবহৃত হয়। (প্রোগ্রাম স্থায়ীভাবে রাখতে ফ্লাশ মেমোরিও বহুল ব্যবহৃত।)
-
-    </blockquote>
-    </details>
-
-## নেটওয়ার্ক ও ইন্টারনেট (14)
-
-15. **মোবাইল ফোন অপারেটররা কোন অ্যালগরিদম ব্যবহার করে লোকেশন ট্র্যাক করে?** *[50th BCS 2026-01-30]*  
-    (a) Shortest Path  
-    (b) Triangulation  
-    (c) Nearest-neighbour  
-    (d) Encryption
-
-    answer: b — Triangulation  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Triangulation।** একাধিক সেল টাওয়ারের সিগন্যাল-শক্তি ও সময়-পার্থক্য বিশ্লেষণ করে ত্রিভুজায়ন (triangulation) পদ্ধতিতে ফোনের অবস্থান নির্ণয় করা হয়।
-
-    </blockquote>
-    </details>
-
-16. **HTTPS কোন বৈশিষ্ট্য HTTP-এর সাথে যোগ করে?** *[50th BCS 2026-01-30]*  
-    (a) Security  
-    (b) Standardization  
-    (c) Software  
-    (d) Sense
-
-    answer: a — Security  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Security।** HTTPS = HyperText Transfer Protocol **Secure** — HTTP-এর সঙ্গে SSL/TLS এনক্রিপশন যোগ করে ব্রাউজার ও সার্ভারের মধ্যে নিরাপদ যোগাযোগ নিশ্চিত করে।
-
-    </blockquote>
-    </details>
-
-17. **Transmission Control Protocol (TCP) OSI রেফারেন্স মডেলের কোন লেয়ারের প্রোটোকল?** *[50th BCS 2026-01-30]*  
-    (a) অ্যাপ্লিকেশন লেয়ার  
-    (b) নেটওয়ার্ক লেয়ার  
-    (c) ট্রান্সপোর্ট লেয়ার  
-    (d) ডেটালিঙ্ক লেয়ার
-
-    answer: c — ট্রান্সপোর্ট লেয়ার  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) ট্রান্সপোর্ট লেয়ার।** TCP ও UDP OSI মডেলের ট্রান্সপোর্ট লেয়ারের (৪র্থ স্তর) প্রোটোকল — নির্ভরযোগ্য end-to-end ডেটা ট্রান্সফার নিশ্চিত করে। (IP → নেটওয়ার্ক লেয়ার।)
-
-    </blockquote>
-    </details>
-
-18. **কে প্রথম ‘গ্লোবাল ভিলেজ’ ধারাটির উপস্থাপন করেন?** *[48th BCS 2025-07-18]*  
-    (a) হার্বট মার্শাল ম্যাকলুহান  
-    (b) রবার্ট কিংসলে  
-    (c) হেনরি জি. ম্যাকমিলান  
-    (d) ডব্লিউ জি. পেরি
-
-    answer: a — হার্বট মার্শাল ম্যাকলুহান  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) হার্বার্ট মার্শাল ম্যাকলুহান।** কানাডীয় দার্শনিক ও যোগাযোগতত্ত্ববিদ মার্শাল ম্যাকলুহান ‘গ্লোবাল ভিলেজ’ (বিশ্বগ্রাম) ধারণার প্রবর্তক। তিনি তাঁর ‘The Gutenberg Galaxy’ (১৯৬২) ও ‘Understanding Media’ (১৯৬৪) গ্রন্থে বলেন— যোগাযোগপ্রযুক্তির অগ্রগতিতে সারা পৃথিবী একটি ছোট গ্রামের মতো পরস্পর-সংযুক্ত হয়ে পড়েছে।
-
-    </blockquote>
-    </details>
-
-19. **বিভিন্ন নেটওয়ার্কের মধ্যে যোগাযোগ স্থাপনের জন্য নিচের কোন ডিভাইসটি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
-    (a) রাউটার  
-    (b) সুইচ  
-    (c) ব্রিজ  
-    (d) হাব
-
-    answer: a — রাউটার  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) রাউটার।** রাউটার দুই বা ততোধিক ভিন্ন নেটওয়ার্কের (যেমন LAN ও ইন্টারনেট) মধ্যে ডেটা প্যাকেট রুট/পরিচালনা করে যোগাযোগ স্থাপন করে। (সুইচ/হাব একই নেটওয়ার্কের ভেতরে কাজ করে।)
-
-    </blockquote>
-    </details>
-
-20. **নিচের কোনটি সোস্যাল মিডিয়া প্ল্যাটফর্ম নয়?** *[46th BCS 2024-04-26]*  
-    (a) Facebook  
-    (b) Twitter  
-    (c) Instagram  
-    (d) Google
-
-    answer: d — Google  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Google।** Facebook, Twitter (X) ও Instagram সামাজিক যোগাযোগমাধ্যম; Google মূলত একটি সার্চ ইঞ্জিন ও প্রযুক্তি কোম্পানি (সোশ্যাল মিডিয়া প্ল্যাটফর্ম নয়)।
-
-    </blockquote>
-    </details>
-
-21. **Cellular Data Network এর ক্ষেত্রে GPRS বলতে কী বুঝায়?** *[46th BCS 2024-04-26]*  
-    (a) Global Positioning Radio Service  
-    (b) General Positioning Radio Service  
-    (c) Global Packet Radio Service  
-    (d) General Packet Radio Service
-
-    answer: d — General Packet Radio Service  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) General Packet Radio Service।** GPRS হলো 2G মোবাইল নেটওয়ার্কে প্যাকেট-ভিত্তিক ডেটা সঞ্চালন প্রযুক্তি, যা মোবাইলে ইন্টারনেট সেবার সূচনা ঘটায়।
-
-    </blockquote>
-    </details>
-
-22. **নিচের কোনটি সার্চ ইঞ্চিন নয়?** *[46th BCS 2024-04-26]*  
-    (a) Bing  
-    (b) Google  
-    (c) Yahoo  
-    (d) Safari
-
-    answer: d — Safari  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Safari।** Bing, Google ও Yahoo সার্চ ইঞ্জিন; Safari হলো অ্যাপলের ওয়েব ব্রাউজার (সার্চ ইঞ্জিন নয়)।
-
-    </blockquote>
-    </details>
-
-23. **ইন্টারনেট জগতে hyper-linked document গুলোর কালেকশানকে কী বলে?** *[46th BCS 2024-04-26]*  
-    (a) HTML  
-    (b) Email  
-    (c) WWW  
-    (d) DWS
-
-    answer: c — WWW  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) WWW।** ইন্টারনেটে পরস্পর হাইপারলিংকে যুক্ত ডকুমেন্ট/ওয়েবপেজের বিশাল সংগ্রহকে World Wide Web (WWW) বলে। (HTML ওয়েবপেজ তৈরির ভাষা।)
-
-    </blockquote>
-    </details>
-
-24. **নিচের কোন নেটওয়ার্কটি সবচেয়ে বেশি জায়গা ব্যাপ্তি হয়?** *[46th BCS 2024-04-26]*  
+10. **নিচের কোন নেটওয়ার্কটি সবচেয়ে বেশি জায়গা ব্যাপ্তি হয়?** *[46th BCS 2024-04-26]*  
     (a) LAN  
     (b) WAN  
     (c) MAN  
@@ -425,7 +185,7 @@
     </blockquote>
     </details>
 
-25. **নেটওয়ার্ক ট্রান্সমিশন রেট বোঝাতে ব্যবহৃত ‘MbPS’ এর পূর্ণরূপ কী?** *[46th BCS 2024-04-26]*  
+11. **নেটওয়ার্ক ট্রান্সমিশন রেট বোঝাতে ব্যবহৃত ‘MbPS’ এর পূর্ণরূপ কী?** *[46th BCS 2024-04-26]*  
     (a) Megabytes per second  
     (b) Megabits per second  
     (c) Milibits per second  
@@ -442,7 +202,7 @@
     </blockquote>
     </details>
 
-26. **IPv4 -এ নিচের কোনটি Google DNS Server এর IP Adders?** *[45th BCS 2023-05-19]*  
+12. **IPv4 -এ নিচের কোনটি Google DNS Server এর IP Adders?** *[45th BCS 2023-05-19]*  
     (a) 8.8.7.6  
     (b) 8.7.8.6  
     (c) 8.8.8.6  
@@ -459,7 +219,7 @@
     </blockquote>
     </details>
 
-27. **ইন্টারনেটের মাধ্যমে তথ্য আদান-প্রদানের জন্য সর্বাধিক ব্যবহৃত প্রোটোকল কী?** *[45th BCS 2023-05-19]*  
+13. **ইন্টারনেটের মাধ্যমে তথ্য আদান-প্রদানের জন্য সর্বাধিক ব্যবহৃত প্রোটোকল কী?** *[45th BCS 2023-05-19]*  
     (a) HTTP  
     (b) FTP  
     (c) DNS  
@@ -476,7 +236,7 @@
     </blockquote>
     </details>
 
-28. **একটি কম্পিউটার নেটওয়ার্কে একটি LAN -এর একাধিক ডিভাইসকে একটি WAN -এর সাথে সংযুক্ত করে এমন ডিভাইস কোনটি?** *[45th BCS 2023-05-19]*  
+14. **একটি কম্পিউটার নেটওয়ার্কে একটি LAN -এর একাধিক ডিভাইসকে একটি WAN -এর সাথে সংযুক্ত করে এমন ডিভাইস কোনটি?** *[45th BCS 2023-05-19]*  
     (a) রাউটার  
     (b) ওয়েব সার্ভার  
     (c) ব্রীজ  
@@ -493,9 +253,77 @@
     </blockquote>
     </details>
 
-## সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (13)
+15. **ইন্টারনেট যোগাযোগ ব্যবস্থায় Hostname কে IP Address এ অনুবাদ করে-** *[44th BCS 2022-05-27]*  
+    (a) PTP Server  
+    (b) Firewall  
+    (c) DNS Server  
+    (d) Gateway
 
-29. **আপনার পারসোনাল কম্পিউটার (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?** *[50th BCS 2026-01-30]*  
+    answer: c — DNS Server  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) DNS Server।** DNS (Domain Name System) সার্ভার মানুষের পাঠযোগ্য হোস্টনেম (যেমন example.com)-কে সংশ্লিষ্ট IP ঠিকানায় অনুবাদ করে।
+
+    </blockquote>
+    </details>
+
+16. **নিচের কোন Protocol টি ইন্টারনেট তথ্য আদান-প্রদানের নিরাপত্তা নিশ্চিত করে থাকে?** *[44th BCS 2022-05-27]*  
+    (a) FTP  
+    (b) HTTPS  
+    (c) TCP  
+    (d) DNS
+
+    answer: b — HTTPS  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) HTTPS।** HTTPS (HTTP Secure) SSL/TLS এনক্রিপশন ব্যবহার করে ওয়েবে তথ্য আদান-প্রদানের নিরাপত্তা নিশ্চিত করে।
+
+    </blockquote>
+    </details>
+
+17. **Piconet কী?** *[44th BCS 2022-05-27]*  
+    (a) Wifi network  
+    (b) Wide Area network  
+    (c) Bluetooth Network  
+    (d) 5G Network
+
+    answer: c — Bluetooth Network  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Bluetooth Network।** ব্লুটুথ প্রযুক্তিতে কয়েকটি ডিভাইস নিয়ে গঠিত ছোট নেটওয়ার্ককে Piconet বলে।
+
+    </blockquote>
+    </details>
+
+18. **এক মেশিন থেকে অন্য মেশিনে ই-মেইল মেসেজ স্থানান্তর করতে কোন TCP/IP প্রটোকল ব্যবহার করা হয়?** *[44th BCS 2022-05-27]*  
+    (a) FTP  
+    (b) RPC  
+    (c) SNMP  
+    (d) SMTP
+
+    answer: d — SMTP  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) SMTP।** SMTP (Simple Mail Transfer Protocol) এক মেইল সার্ভার থেকে অন্য সার্ভারে ই-মেইল পাঠাতে/স্থানান্তর করতে ব্যবহৃত হয়।
+
+    </blockquote>
+    </details>
+
+## সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (17)
+
+19. **আপনার পারসোনাল কম্পিউটার (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?** *[50th BCS 2026-01-30]*  
     (a) প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster  
     (b) পিসির Configuration উন্নত করা  
     (c) খুব দ্রুত গতির I/O devices লাগানো  
@@ -512,7 +340,7 @@
     </blockquote>
     </details>
 
-30. **কম্পিউটার সায়েন্সে Trojan Horse একটি-** *[50th BCS 2026-01-30]*  
+20. **কম্পিউটার সায়েন্সে Trojan Horse একটি-** *[50th BCS 2026-01-30]*  
     (a) ছবি এডিট করার সফটওয়্যার  
     (b) অপারেটিং সিস্টেম  
     (c) প্রোগ্রামিং ল্যাঙ্গুয়েজ  
@@ -529,7 +357,7 @@
     </blockquote>
     </details>
 
-31. **অপারেটিং সিস্টেমে ভার্চুয়াল মেমোরি ব্যবহার করা হয়-** *[47th BCS 2025-09-19]*  
+21. **অপারেটিং সিস্টেমে ভার্চুয়াল মেমোরি ব্যবহার করা হয়-** *[47th BCS 2025-09-19]*  
     (a) অনেক বেশি ডেটা সংরক্ষণের জন্য  
     (b) ক্লাউডে ডেটা সংরক্ষণের জন্য  
     (c) সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে  
@@ -546,7 +374,7 @@
     </blockquote>
     </details>
 
-32. **কম্পিউটার সিস্টেমের বেঞ্চমার্কিং করা হয় কী পরিমাপের জন্য?** *[47th BCS 2025-09-19]*  
+22. **কম্পিউটার সিস্টেমের বেঞ্চমার্কিং করা হয় কী পরিমাপের জন্য?** *[47th BCS 2025-09-19]*  
     (a) সিস্টেমের দাম  
     (b) সিস্টেমের কর্ম ক্ষমতা (Performance)  
     (c) শুধু বিদ্যুৎ শক্তি খরচের পরিমাণ  
@@ -563,7 +391,7 @@
     </blockquote>
     </details>
 
-33. **কম্পিউটার টার্ন অন এর সময় সঠিক অর্ডার নিচের কোনটি?** *[47th BCS 2025-09-19]*  
+23. **কম্পিউটার টার্ন অন এর সময় সঠিক অর্ডার নিচের কোনটি?** *[47th BCS 2025-09-19]*  
     (a) POST → Kernel → Bootloadeer  
     (b) Kernel → POST → Bootloadeer  
     (c) Kernel → Bootloadeer → POST  
@@ -580,7 +408,7 @@
     </blockquote>
     </details>
 
-34. **ধরা যাক Algorithm A এর running time O(n²) এবং Algorithm B এর running time O(n)। তাহলে নিচের কোনটি সবচেয়ে সঠিক?** *[47th BCS 2025-09-19]*  
+24. **ধরা যাক Algorithm A এর running time O(n²) এবং Algorithm B এর running time O(n)। তাহলে নিচের কোনটি সবচেয়ে সঠিক?** *[47th BCS 2025-09-19]*  
     (a) Algorithm A, Algorithm B এর চেয়ে ধীর গতির  
     (b) Algorithm A, Algorithm B এর চেয়ে দ্রুত গতির  
     (c) Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির  
@@ -597,7 +425,7 @@
     </blockquote>
     </details>
 
-35. **Windows অপারেটিং সিস্টেম সম্পর্কিত নিম্নের কোন তথ্যটি সঠিক?** *[46th BCS 2024-04-26]*  
+25. **Windows অপারেটিং সিস্টেম সম্পর্কিত নিম্নের কোন তথ্যটি সঠিক?** *[46th BCS 2024-04-26]*  
     (a) এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম  
     (b) এটি Open source অপারেটিং সিস্টেম  
     (c) ক এবং খ উভয়ই সত্য  
@@ -614,7 +442,7 @@
     </blockquote>
     </details>
 
-36. **একটি অপারেটিং সিস্টেম একজন ব্যক্তিকে বিভিন্ন symbols, icon অথবা visual metaphor এর মাধ্যমে কম্পিউটারের সাথে সংযোগ স্থাপনে ভূমিকা পালন করে। নিচের কোনটি এ শ্রেণির কাজকে নির্দেশ করে?** *[46th BCS 2024-04-26]*  
+26. **একটি অপারেটিং সিস্টেম একজন ব্যক্তিকে বিভিন্ন symbols, icon অথবা visual metaphor এর মাধ্যমে কম্পিউটারের সাথে সংযোগ স্থাপনে ভূমিকা পালন করে। নিচের কোনটি এ শ্রেণির কাজকে নির্দেশ করে?** *[46th BCS 2024-04-26]*  
     (a) Command-Line Interface  
     (b) Graphical User Interface  
     (c) Block User Interface  
@@ -631,7 +459,7 @@
     </blockquote>
     </details>
 
-37. **নিচের কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক?** *[46th BCS 2024-04-26]*  
+27. **নিচের কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক?** *[46th BCS 2024-04-26]*  
     (a) এটি Interpreter-এর চেয়ে অনুবাদ করতে বেশি সময় লাগে  
     (b) এটি প্রতি লাইন প্রোগ্রাম পড়ে এবং অনুবাদ করে  
     (c) এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে  
@@ -648,7 +476,7 @@
     </blockquote>
     </details>
 
-38. **বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে নিচের কোনটি ব্যবহৃত হয়?** *[46th BCS 2024-04-26]*  
+28. **বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে নিচের কোনটি ব্যবহৃত হয়?** *[46th BCS 2024-04-26]*  
     (a) Antivirus  
     (b) Digital Signature  
     (c) Encryption  
@@ -665,7 +493,7 @@
     </blockquote>
     </details>
 
-39. **নিচের কোনটি Spyware এর উদাহরণ?** *[45th BCS 2023-05-19]*  
+29. **নিচের কোনটি Spyware এর উদাহরণ?** *[45th BCS 2023-05-19]*  
     (a) Key loggers  
     (b) Avast  
     (c) Norton  
@@ -682,7 +510,7 @@
     </blockquote>
     </details>
 
-40. **ফায়ারওয়ালের প্রাথমিক কাজ কী?** *[45th BCS 2023-05-19]*  
+30. **ফায়ারওয়ালের প্রাথমিক কাজ কী?** *[45th BCS 2023-05-19]*  
     (a) সমস্ত আগত ট্রাফিক নেটওয়ার্কে ঢুকতে না দেওয়া।  
     (b) সমস্ত আগত ট্রাফিক নেটওয়ার্কে ঢুকার অনুমতি দেওয়া।  
     (c) আগত এবং বহির্গত নেটওয়ার্ক ট্রাফিক নিরীক্ষা এবং নিয়ন্ত্রণ করা।  
@@ -699,7 +527,7 @@
     </blockquote>
     </details>
 
-41. **প্রতারণামূলকভাবে সংবেদনশীল তথ্য যেমন পাসওয়ার্ড ও ক্রেডিট কার্ড নম্বর অর্জন করার জন্য ইন্টারনেট ব্যবহার করার অনুশীলনকে কী বলা হয়?** *[45th BCS 2023-05-19]*  
+31. **প্রতারণামূলকভাবে সংবেদনশীল তথ্য যেমন পাসওয়ার্ড ও ক্রেডিট কার্ড নম্বর অর্জন করার জন্য ইন্টারনেট ব্যবহার করার অনুশীলনকে কী বলা হয়?** *[45th BCS 2023-05-19]*  
     (a) Phishing  
     (b) Spamming  
     (c) Ransom ware  
@@ -716,130 +544,351 @@
     </blockquote>
     </details>
 
-## ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (7)
+32. **নিচের কোন সাইবার আক্রমণ সংঘটিত হলে গ্রাহক নিজ Computer System ব্যবহার করতে পারেন না এবং Computer System কে ব্যবহার-উপযোগী করতে অর্থ দাবি করা হয়?** *[44th BCS 2022-05-27]*  
+    (a) Phishing  
+    (b) Denial of Service  
+    (c) Ransomware  
+    (d) Man-in-The-Middle
 
-42. **একটা 4-bit বাইনারি সিস্টেমে শূণ্য এর 2's complement এর ডেসিম্যাল মান কত হবে?** *[50th BCS 2026-01-30]*  
-    (a) ১৬  
-    (b) ০  
-    (c) ১৫  
-    (d) কোনটিই নয়
-
-    answer: b — ০  
+    answer: c — Ransomware  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) ০।** 0 = 0000; 1's complement = 1111; +1 = 10000। ৪-বিট সিস্টেমে বাম পাশের বাড়তি ৫ম বিট (carry out) বাদ গিয়ে থাকে 0000, অর্থাৎ ডেসিম্যাল ০।
+    **সঠিক উত্তর: (c) Ransomware।** র‍্যানসমওয়্যার ফাইল/সিস্টেম এনক্রিপ্ট করে অকেজো করে দেয় এবং তা ফিরিয়ে দিতে মুক্তিপণ (অর্থ) দাবি করে।
 
     </blockquote>
     </details>
 
-43. **কোনটি কম্বিনেশনাল লজিক সার্কিট নয়?** *[50th BCS 2026-01-30]*  
-    (a) রেজিস্টার  
-    (b) ডিকোডার  
-    (c) মাল্টিপ্লেক্সার  
-    (d) NAND গেট
+33. **নিচের কোনটি System Software নয়?** *[44th BCS 2022-05-27]*  
+    (a) Linux  
+    (b) Andriod  
+    (c) Mozila Firefox  
+    (d) Apple iOS
 
-    answer: a — রেজিস্টার  
+    answer: c — Mozila Firefox  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) রেজিস্টার।** রেজিস্টার একটি সিকোয়েন্সিয়াল সার্কিট (ফ্লিপ-ফ্লপ দিয়ে গঠিত, পূর্বাবস্থা মনে রাখে)। ডিকোডার, মাল্টিপ্লেক্সার ও NAND গেটের আউটপুট কেবল বর্তমান ইনপুটের ওপর নির্ভর করে — তাই এগুলো কম্বিনেশনাল।
+    **সঠিক উত্তর: (c) Mozila Firefox।** Linux, Android ও iOS অপারেটিং সিস্টেম (সিস্টেম সফটওয়্যার)। Mozilla Firefox একটি অ্যাপ্লিকেশন সফটওয়্যার (ওয়েব ব্রাউজার)।
 
     </blockquote>
     </details>
 
-44. **একটি কম্পিউটার সিস্টেমে 11001011 বাইনারি সংখ্যাটির মান ডেসিমেল এ কত হবে?** *[47th BCS 2025-09-19]*  
-    (a) 52  
-    (b) 53  
-    (c) 203  
-    (d) উপরের সবকটি হতে পারে
+34. **যে কম্পিউটার প্রোগ্রাম নিজে নিজেই অন্য কম্পিউটারে ইন্টারনেটের মাধ্যমে কপি হয় তাকে ______ বলে।** *[44th BCS 2022-05-27]*  
+    (a) Program Virus  
+    (b) Worms  
+    (c) Trojan Horse  
+    (d) Boot Virus
 
-    answer: c — 203  
+    answer: b — Worms  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) 203।** 11001011₂ = (1×128)+(1×64)+(0×32)+(0×16)+(1×8)+(0×4)+(1×2)+(1×1) = 128+64+8+2+1 = 203।
+    **সঠিক উত্তর: (b) Worms।** ওয়ার্ম এমন ক্ষতিকর প্রোগ্রাম যা নিজে নিজেই নেটওয়ার্ক/ইন্টারনেটের মাধ্যমে এক কম্পিউটার থেকে অন্য কম্পিউটারে ছড়িয়ে পড়ে (ভাইরাসের মতো হোস্ট ফাইল লাগে না)।
 
     </blockquote>
     </details>
 
-45. **নিচের কোনটি অক্টাল সংখ্যা (২৪)₈ এর সঠিক বাইনারি রূপ?** *[46th BCS 2024-04-26]*  
-    (a) (111 101)₂  
-    (b) (010 100)₂  
-    (c) (111 100)₂  
-    (d) (101 010)₂
+35. **নিচের কোনটি Open-Source Software?** *[44th BCS 2022-05-27]*  
+    (a) Google Chrome  
+    (b) Microsoft Windows  
+    (c) Zoom  
+    (d) Adobe Photoshop
 
-    answer: b — (010 100)₂  
+    answer: a — Google Chrome  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) (010 100)₂।** অক্টালের প্রতিটি অঙ্ককে ৩-বিট বাইনারিতে লিখতে হয়— 2 = 010, 4 = 100। তাই (24)₈ = (010 100)₂।
+    **সঠিক উত্তর: (a) Google Chrome।** *উৎসের নির্ধারিত উত্তর (a)।* Google Chrome মুক্ত-সোর্স Chromium প্রকল্পের ওপর ভিত্তি করে তৈরি। Windows, Zoom ও Photoshop স্বত্বাধিকারী (proprietary) সফটওয়্যার।
 
     </blockquote>
     </details>
 
-46. **2 কিলোবাইট মেমোরি address করার জন্য কতটি address লাইন দরকার?** *[45th BCS 2023-05-19]*  
-    (a) 10  
-    (b) 11  
-    (c) 12  
-    (d) 14
+## হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (16)
 
-    answer: b — 11  
+36. **OCR ____ থেকে ____ এ রূপান্তরের জন্য ব্যবহার করা হয়।** *[50th BCS 2026-01-30]*  
+    (a) অডিও হতে টেক্সট  
+    (b) ইমেজ হতে টেক্সট  
+    (c) ভিডিও হতে টেক্সট  
+    (d) বাইনারি হতে ডেসিমেল
+
+    answer: b — ইমেজ হতে টেক্সট  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) 11।** 2 KB = 2048 = 2¹¹ বাইট; প্রতিটি অবস্থান address করতে log₂(2048) = 11টি address লাইন প্রয়োজন।
+    **সঠিক উত্তর: (b) ইমেজ হতে টেক্সট।** OCR (Optical Character Recognition) স্ক্যান করা ছবি/ডকুমেন্টে থাকা লেখাকে সম্পাদনাযোগ্য টেক্সটে রূপান্তর করে।
 
     </blockquote>
     </details>
 
-47. **(2FA)₁₆ এই হেক্সাডেসিমেল সংখ্যাটিকে অক্টালে রূপান্তর করুন:** *[45th BCS 2023-05-19]*  
-    (a) (762)₈  
-    (b) (1372)₈  
-    (c) (228)₈  
-    (d) (1482)₈
+37. **কোনটি মাইক্রোওয়েভ ওভেনের কার্যনীতিকে সর্বোত্তমভাবে বর্ণনা করতে পারে?** *[50th BCS 2026-01-30]*  
+    (a) উচ্চ তাপ বিকিরণ এবং খাদ্য কণাগুলিতে পরিবহন  
+    (b) খাদ্য কণাগুলিতে ইনফ্রা-রেড বিকিরণ এবং শোষণ  
+    (c) পানির অণুগুলির ইন্ডাকশন হিটিং  
+    (d) ঘূর্ণনের কারণে ডাই-ইলেকট্রিক হিটিং
 
-    answer: b — (1372)₈  
+    answer: d — ঘূর্ণনের কারণে ডাই-ইলেকট্রিক হিটিং  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) (1372)₈।** (2FA)₁₆ = 2×256 + 15×16 + 10 = 762 (দশমিক)। 762-কে ৮ দিয়ে ভাগ করে পাই (1372)₈। (762 দশমিক মান— ভুল ফাঁদ।)
+    **সঠিক উত্তর: (d)।** মাইক্রোওয়েভ দ্রুত পরিবর্তনশীল বৈদ্যুতিক ক্ষেত্র তৈরি করে, যাতে খাবারের পোলার পানির অণুগুলো দ্রুত দিক পরিবর্তন করে ঘোরে ও ঘর্ষণে তাপ তৈরি হয় — একে বলে ডাই-ইলেকট্রিক হিটিং।
 
     </blockquote>
     </details>
 
-48. **নিচের কোনটি সার্বজনীন ডিজিটাল লজিক গেইট?** *[45th BCS 2023-05-19]*  
-    (a) XOR  
-    (b) AND  
-    (c) NOR  
-    (d) OR
+38. **‘Pixel’ দ্বারা কী বুঝায়?** *[50th BCS 2026-01-30]*  
+    (a) Pixie land  
+    (b) Person length  
+    (c) Pixure length  
+    (d) Picture element
 
-    answer: c — NOR  
+    answer: d — Picture element  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) NOR।** NAND ও NOR হলো সার্বজনীন (universal) গেইট— এদের দিয়ে অন্য সব গেইট তৈরি করা যায়। দেওয়া অপশনে NOR সার্বজনীন গেইট।
+    **সঠিক উত্তর: (d) Picture element।** Pixel = ‘Picture Element’-এর সংক্ষিপ্ত রূপ — ডিসপ্লেতে ছবি প্রদর্শনের ক্ষুদ্রতম একক।
 
     </blockquote>
     </details>
 
-## ডেটাবেস ও ক্লাউড (6)
+39. **স্মার্টফোনে GPS ব্যবহারের জন্য কোনটি প্রয়োজন?** *[50th BCS 2026-01-30]*  
+    (a) DHCP  
+    (b) Accelerometer  
+    (c) Gyroscope  
+    (d) Satellite Signal
 
-49. **ডেটাবেস হলো-** *[50th BCS 2026-01-30]*  
+    answer: d — Satellite Signal  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Satellite Signal।** GPS রিসিভার মহাকাশের স্যাটেলাইট থেকে সিগন্যাল নিয়ে অবস্থান (অক্ষাংশ-দ্রাঘিমাংশ) নির্ণয় করে। Accelerometer/Gyroscope গতি/দিক মাপে, কিন্তু অবস্থান নির্ণয়ে স্যাটেলাইট সিগন্যালই অপরিহার্য।
+
+    </blockquote>
+    </details>
+
+40. **একটি কম্পিউটারের প্রোসেসর ক্লক স্পিড ৪.০০ গিগা হার্জ হলে এর ক্লক মাইকেল টাইম কত?** *[47th BCS 2025-09-19]*  
+    (a) ২.৫ ন্যানো সেকেন্ড (ns)  
+    (b) ২.৫ মাইক্রো সেকেন্ড (ms)  
+    (c) ৪(ms)  
+    (d) ৪(ns)
+
+    answer: প্রশ্নে সঠিক উত্তর নেই — ক্লক সাইকেল টাইম = ০.২৫ ন্যানো সেকেন্ড (অপশনে নেই)  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: কোনো অপশনই নির্ভুল নয় (প্রশ্ন/অপশনে ত্রুটি)।** ক্লক সাইকেল টাইম = 1 ÷ ক্লক স্পিড = 1 ÷ (4 × 10⁹ Hz) = 0.25 × 10⁻⁹ সেকেন্ড = **০.২৫ ন্যানো সেকেন্ড**। প্রদত্ত অপশনে ০.২৫ ns নেই; অপশন (a) ‘২.৫ ns’ সম্ভবত ‘০.২৫ ns’-এর ছাপার ভুল। (উৎস সাইটেও কোনো উত্তর হাইলাইট করা ছিল না।)
+
+    </blockquote>
+    </details>
+
+41. **নিচের কোন ডিভাইসটি প্রধানত এম্বেডেড সিস্টেম ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+    (a) রাউটার  
+    (b) সুপার কম্পিউটার  
+    (c) হাই-অ্যান্ড সার্ভার  
+    (d) মাইক্রোকন্ট্রোলার
+
+    answer: d — মাইক্রোকন্ট্রোলার  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) মাইক্রোকন্ট্রোলার।** মাইক্রোকন্ট্রোলার একটি ছোট চিপ যাতে প্রসেসর, মেমোরি ও ইনপুট/আউটপুট একসঙ্গে থাকে; এটিই এম্বেডেড সিস্টেমের (ওয়াশিং মেশিন, গাড়ি, আইওটি ডিভাইস) মূল নিয়ন্ত্রক।
+
+    </blockquote>
+    </details>
+
+42. **কোন CPU আর্কিটেকচার স্মার্টফোনে বেশি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+    (a) X86  
+    (b) X64  
+    (c) Qualcomm  
+    (d) RISC
+
+    answer: d — RISC  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) RISC।** স্মার্টফোনে প্রধানত ARM-ভিত্তিক প্রসেসর ব্যবহৃত হয়, যা RISC (Reduced Instruction Set Computing) আর্কিটেকচারের; এটি কম বিদ্যুৎ খরচ করে ও ব্যাটারিসাশ্রয়ী। (X86/X64 হলো CISC, মূলত পিসি/সার্ভারে।)
+
+    </blockquote>
+    </details>
+
+43. **কোন ধরনের Storage Device সবচেয়ে দ্রুত গতি সম্পন্ন?** *[47th BCS 2025-09-19]*  
+    (a) HDD  
+    (b) Floppy Disk  
+    (c) SSD  
+    (d) SSHD
+
+    answer: c — SSD  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) SSD।** SSD (Solid State Drive) কোনো যান্ত্রিক অংশ ছাড়া ফ্ল্যাশ মেমোরিতে ডেটা পড়ে/লেখে, তাই HDD, SSHD বা ফ্লপির চেয়ে অনেক দ্রুত।
+
+    </blockquote>
+    </details>
+
+44. **LLM চালানোর জন্য নিম্নোক্ত কম্পিউটারের কোন যন্ত্রাংশ সবচেয়ে বেশি গুরুত্বপূর্ণ?** *[47th BCS 2025-09-19]*  
+    (a) RAM  
+    (b) Processor  
+    (c) Graphics Card  
+    (d) Storage Device
+
+    answer: c — Graphics Card  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Graphics Card।** বড় ভাষা মডেল (LLM) চালাতে বিপুল সমান্তরাল ম্যাট্রিক্স গণনা দরকার, যা GPU (গ্রাফিক্স কার্ড) অত্যন্ত দক্ষভাবে করে; তাই LLM-এর জন্য GPU সবচেয়ে গুরুত্বপূর্ণ।
+
+    </blockquote>
+    </details>
+
+45. **নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম?** *[46th BCS 2024-04-26]*  
+    (a) RAM  
+    (b) Hard Disk  
+    (c) ROM  
+    (d) Register
+
+    answer: d — Register  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Register।** রেজিস্টার CPU-র ভেতরে থাকা ক্ষুদ্রতম ও দ্রুততম মেমোরি; প্রসেসিংয়ের সময় তাৎক্ষণিক ডেটা এতে রাখা হয়। গতির ক্রম: Register > Cache > RAM > Hard Disk।
+
+    </blockquote>
+    </details>
+
+46. **নিচের কোনটি কম্পিউটার সিস্টেমের কার্মক্ষমতায় কোনো ভূমিকা রাখে না?** *[46th BCS 2024-04-26]*  
+    (a) Size of RAM  
+    (b) Size of ROM  
+    (c) Size of Cache Memory  
+    (d) Size of Register
+
+    answer: b — Size of ROM  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Size of ROM।** RAM, Cache ও Register-এর আকার কর্মক্ষমতায় সরাসরি প্রভাব ফেলে। ROM-এ স্থায়ী ফার্মওয়্যার থাকে; এর আকার সাধারণ প্রসেসিং-গতিতে ভূমিকা রাখে না।
+
+    </blockquote>
+    </details>
+
+47. **GPU -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
+    (a) Graph Processing Unit  
+    (b) Graphic Processing Unit  
+    (c) Graphics Processing Unit  
+    (d) Geographical Processing Unit
+
+    answer: c — Graphics Processing Unit  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Graphics Processing Unit।** GPU (গ্রাফিক্স প্রসেসিং ইউনিট) গ্রাফিক্স/ছবি রেন্ডারিং ও সমান্তরাল গণনার জন্য বিশেষায়িত প্রসেসর।
+
+    </blockquote>
+    </details>
+
+48. **নিচের কোনটি ALU -এর আউটপুট রাখার জন্য ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
+    (a) Register  
+    (b) ROM  
+    (c) Flags  
+    (d) Output Unit
+
+    answer: a — Register  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Register।** ALU-তে গণনার ফলাফল সাময়িকভাবে রাখা হয় রেজিস্টারে (বিশেষত অ্যাকিউমুলেটর রেজিস্টার)।
+
+    </blockquote>
+    </details>
+
+49. **এমবেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
+    (a) RAM  
+    (b) হার্ডডিস্ক ড্রাইভ  
+    (c) ফ্লাশ মেমোরি  
+    (d) অপটিক্যাল ডিস্ক ড্রাইভ
+
+    answer: a — RAM  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) RAM।** *উৎসের নির্ধারিত উত্তর (a)।* এমবেডেড সিস্টেমে চলমান কাজের জন্য দ্রুতগতির অস্থায়ী মেমোরি RAM ব্যবহৃত হয়। (প্রোগ্রাম স্থায়ীভাবে রাখতে ফ্লাশ মেমোরিও বহুল ব্যবহৃত।)
+
+    </blockquote>
+    </details>
+
+50. **SCSI এর পূর্ণরূপ কী?** *[44th BCS 2022-05-27]*  
+    (a) Small Computer System Interface  
+    (b) Small Computer Software Interface  
+    (c) Small Computer Storage Interface  
+    (d) Small Computer Standard Interface
+
+    answer: a — Small Computer System Interface  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Small Computer System Interface।** SCSI হলো কম্পিউটারের সঙ্গে হার্ডডিস্ক, স্ক্যানার প্রভৃতি পেরিফেরাল যুক্ত করার একটি মানসম্মত ইন্টারফেস।
+
+    </blockquote>
+    </details>
+
+51. **নিচের কোন ডিভাইসটি ইনপুট ও আউটপুট ডিভাইস হিসেবে কাজ করে?** *[44th BCS 2022-05-27]*  
+    (a) Scanner  
+    (b) Mouse  
+    (c) Touch Screen  
+    (d) Projector
+
+    answer: c — Touch Screen  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Touch Screen।** টাচস্ক্রিন একই সঙ্গে তথ্য প্রদর্শন করে (আউটপুট) এবং স্পর্শের মাধ্যমে নির্দেশ গ্রহণ করে (ইনপুট)— তাই এটি ইনপুট-আউটপুট উভয় ডিভাইস।
+
+    </blockquote>
+    </details>
+
+## ডেটাবেস ও ক্লাউড (9)
+
+52. **ডেটাবেস হলো-** *[50th BCS 2026-01-30]*  
     (a) তথ্য রাখার হার্ডওয়্যারসমূহ  
     (b) তথ্য রাখার প্রোগ্রামসমুহ  
     (c) তথ্যসমূহের সুসঙ্গঠিত রূপ  
@@ -856,7 +905,7 @@
     </blockquote>
     </details>
 
-50. **ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?** *[50th BCS 2026-01-30]*  
+53. **ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?** *[50th BCS 2026-01-30]*  
     (a) শুধুমাত্র লোকাল স্টোরেজ  
     (b) ভার্চুয়াল কম্পিউটিং রিসোর্সেস  
     (c) শুধুমাত্র ভার্চুয়াল স্টোরেজ  
@@ -873,7 +922,7 @@
     </blockquote>
     </details>
 
-51. **ক্লাউড কম্পিউটিং এর কোন মডেলটি অ্যাপ্লিকেশন তৈরি করার জন্য প্রোগ্রামারদেরকে প্লাটফর্ম সরবরাহ করে?** *[47th BCS 2025-09-19]*  
+54. **ক্লাউড কম্পিউটিং এর কোন মডেলটি অ্যাপ্লিকেশন তৈরি করার জন্য প্রোগ্রামারদেরকে প্লাটফর্ম সরবরাহ করে?** *[47th BCS 2025-09-19]*  
     (a) laaS  
     (b) SaaS  
     (c) PaaS  
@@ -890,7 +939,7 @@
     </blockquote>
     </details>
 
-52. **গ্রাহকের চাহিদা অনুযায়ী, ইউটিলিটি-ভিত্তিক কম্পিউটিং পরিষেবা প্রদানের জন্য কোন প্রযুক্তিটি Distributed Computing এর একটি দৃষ্টান্ত?** *[46th BCS 2024-04-26]*  
+55. **গ্রাহকের চাহিদা অনুযায়ী, ইউটিলিটি-ভিত্তিক কম্পিউটিং পরিষেবা প্রদানের জন্য কোন প্রযুক্তিটি Distributed Computing এর একটি দৃষ্টান্ত?** *[46th BCS 2024-04-26]*  
     (a) Remote Sensing  
     (b) Cloud Computing  
     (c) Remote Invocation  
@@ -907,7 +956,7 @@
     </blockquote>
     </details>
 
-53. **DBMS -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
+56. **DBMS -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
     (a) Data Backup Management System  
     (b) Database Management Service  
     (c) Database Management System  
@@ -924,7 +973,7 @@
     </blockquote>
     </details>
 
-54. **নিচের কোনটি ক্লাউড কম্পিউটিং এর বৈশিষ্ট্য নয়?** *[45th BCS 2023-05-19]*  
+57. **নিচের কোনটি ক্লাউড কম্পিউটিং এর বৈশিষ্ট্য নয়?** *[45th BCS 2023-05-19]*  
     (a) On-demand self service  
     (b) Broad network access  
     (c) Limited customization  
@@ -941,9 +990,198 @@
     </blockquote>
     </details>
 
-## আধুনিক প্রযুক্তি (4)
+58. **নিচের কোনটি Structured Query Language নয়?** *[44th BCS 2022-05-27]*  
+    (a) Java  
+    (b) MySQL  
+    (c) Oracle  
+    (d) উপরের সবগুলো
 
-55. **Precision Agriculture এ সাধারণত নিচের কোন প্রযুক্তি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+    answer: d — উপরের সবগুলো  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) উপরের সবগুলো।** SQL নিজে একটি ডেটাবেস কোয়েরি ভাষা; Java একটি প্রোগ্রামিং ভাষা এবং MySQL ও Oracle হলো ডেটাবেস ব্যবস্থাপনা সফটওয়্যার (DBMS)— অর্থাৎ এদের কোনোটিই ‘SQL’ নয়।
+
+    </blockquote>
+    </details>
+
+59. **নিচের কোন মডেলটি Cloud Computing সেবা প্রদানকারীগণ ব্যবহার করে না?** *[44th BCS 2022-05-27]*  
+    (a) CaaS  
+    (b) IaaS  
+    (c) PaaS  
+    (d) SaaS
+
+    answer: a — CaaS  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) CaaS।** ক্লাউড সেবার প্রধান তিনটি মডেল— IaaS, PaaS ও SaaS। ‘CaaS’ এই আদর্শ শ্রেণির অন্তর্ভুক্ত নয়— উৎস অনুযায়ী সঠিক উত্তর।
+
+    </blockquote>
+    </details>
+
+60. **অ্যামাজন এর ক্লাউড প্লাটফর্ম কোনটি?** *[44th BCS 2022-05-27]*  
+    (a) Azure  
+    (b) AWS  
+    (c) Cloudera  
+    (d) উপরের সবগুলো
+
+    answer: b — AWS  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) AWS।** অ্যামাজনের ক্লাউড প্ল্যাটফর্ম Amazon Web Services (AWS)। (Azure— মাইক্রোসফট।)
+
+    </blockquote>
+    </details>
+
+## ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (8)
+
+61. **একটা 4-bit বাইনারি সিস্টেমে শূণ্য এর 2's complement এর ডেসিম্যাল মান কত হবে?** *[50th BCS 2026-01-30]*  
+    (a) ১৬  
+    (b) ০  
+    (c) ১৫  
+    (d) কোনটিই নয়
+
+    answer: b — ০  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) ০।** 0 = 0000; 1's complement = 1111; +1 = 10000। ৪-বিট সিস্টেমে বাম পাশের বাড়তি ৫ম বিট (carry out) বাদ গিয়ে থাকে 0000, অর্থাৎ ডেসিম্যাল ০।
+
+    </blockquote>
+    </details>
+
+62. **কোনটি কম্বিনেশনাল লজিক সার্কিট নয়?** *[50th BCS 2026-01-30]*  
+    (a) রেজিস্টার  
+    (b) ডিকোডার  
+    (c) মাল্টিপ্লেক্সার  
+    (d) NAND গেট
+
+    answer: a — রেজিস্টার  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) রেজিস্টার।** রেজিস্টার একটি সিকোয়েন্সিয়াল সার্কিট (ফ্লিপ-ফ্লপ দিয়ে গঠিত, পূর্বাবস্থা মনে রাখে)। ডিকোডার, মাল্টিপ্লেক্সার ও NAND গেটের আউটপুট কেবল বর্তমান ইনপুটের ওপর নির্ভর করে — তাই এগুলো কম্বিনেশনাল।
+
+    </blockquote>
+    </details>
+
+63. **একটি কম্পিউটার সিস্টেমে 11001011 বাইনারি সংখ্যাটির মান ডেসিমেল এ কত হবে?** *[47th BCS 2025-09-19]*  
+    (a) 52  
+    (b) 53  
+    (c) 203  
+    (d) উপরের সবকটি হতে পারে
+
+    answer: c — 203  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) 203।** 11001011₂ = (1×128)+(1×64)+(0×32)+(0×16)+(1×8)+(0×4)+(1×2)+(1×1) = 128+64+8+2+1 = 203।
+
+    </blockquote>
+    </details>
+
+64. **নিচের কোনটি অক্টাল সংখ্যা (২৪)₈ এর সঠিক বাইনারি রূপ?** *[46th BCS 2024-04-26]*  
+    (a) (111 101)₂  
+    (b) (010 100)₂  
+    (c) (111 100)₂  
+    (d) (101 010)₂
+
+    answer: b — (010 100)₂  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) (010 100)₂।** অক্টালের প্রতিটি অঙ্ককে ৩-বিট বাইনারিতে লিখতে হয়— 2 = 010, 4 = 100। তাই (24)₈ = (010 100)₂।
+
+    </blockquote>
+    </details>
+
+65. **2 কিলোবাইট মেমোরি address করার জন্য কতটি address লাইন দরকার?** *[45th BCS 2023-05-19]*  
+    (a) 10  
+    (b) 11  
+    (c) 12  
+    (d) 14
+
+    answer: b — 11  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) 11।** 2 KB = 2048 = 2¹¹ বাইট; প্রতিটি অবস্থান address করতে log₂(2048) = 11টি address লাইন প্রয়োজন।
+
+    </blockquote>
+    </details>
+
+66. **(2FA)₁₆ এই হেক্সাডেসিমেল সংখ্যাটিকে অক্টালে রূপান্তর করুন:** *[45th BCS 2023-05-19]*  
+    (a) (762)₈  
+    (b) (1372)₈  
+    (c) (228)₈  
+    (d) (1482)₈
+
+    answer: b — (1372)₈  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) (1372)₈।** (2FA)₁₆ = 2×256 + 15×16 + 10 = 762 (দশমিক)। 762-কে ৮ দিয়ে ভাগ করে পাই (1372)₈। (762 দশমিক মান— ভুল ফাঁদ।)
+
+    </blockquote>
+    </details>
+
+67. **নিচের কোনটি সার্বজনীন ডিজিটাল লজিক গেইট?** *[45th BCS 2023-05-19]*  
+    (a) XOR  
+    (b) AND  
+    (c) NOR  
+    (d) OR
+
+    answer: c — NOR  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) NOR।** NAND ও NOR হলো সার্বজনীন (universal) গেইট— এদের দিয়ে অন্য সব গেইট তৈরি করা যায়। দেওয়া অপশনে NOR সার্বজনীন গেইট।
+
+    </blockquote>
+    </details>
+
+68. **নিচের কোন Octal সংখ্যাটি Decimal সংখ্যা ৫৫ এর সমতুল্য?** *[44th BCS 2022-05-27]*  
+    (a) ৫৫  
+    (b) ৭৭  
+    (c) ৬৭  
+    (d) ৮৭
+
+    answer: c — ৬৭  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) ৬৭।** ৫৫ কে ৮ দিয়ে ভাগ করলে ভাগফল ৬, ভাগশেষ ৭; তাই (৫৫)₁₀ = (৬৭)₈ (৬×৮+৭ = ৫৫)।
+
+    </blockquote>
+    </details>
+
+## আধুনিক প্রযুক্তি (5)
+
+69. **Precision Agriculture এ সাধারণত নিচের কোন প্রযুক্তি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
     (a) ইনফ্রা রেড ইমেজিং  
     (b) আই.ও.টি (IoT), সেন্সর  
     (c) তার মাধ্যম সম্পন্ন নেটওয়ার্ক  
@@ -960,7 +1198,7 @@
     </blockquote>
     </details>
 
-56. **Quantum Computing এর জনক কাকে মনে করা হয়?** *[47th BCS 2025-09-19]*  
+70. **Quantum Computing এর জনক কাকে মনে করা হয়?** *[47th BCS 2025-09-19]*  
     (a) David Deutsch  
     (b) Richard Feynman  
     (c) Paul Benloff  
@@ -977,7 +1215,7 @@
     </blockquote>
     </details>
 
-57. **নিচের কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়?** *[46th BCS 2024-04-26]*  
+71. **নিচের কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়?** *[46th BCS 2024-04-26]*  
     (a) Applied AI  
     (b) Applied IoT  
     (c) Virtual Reality  
@@ -994,7 +1232,7 @@
     </blockquote>
     </details>
 
-58. **চিকিৎসা ক্ষেত্রে কম্পিউটার এর কাজ কোনটি?** *[45th BCS 2023-05-19]*  
+72. **চিকিৎসা ক্ষেত্রে কম্পিউটার এর কাজ কোনটি?** *[45th BCS 2023-05-19]*  
     (a) তথ্য সংরক্ষণ  
     (b) ইমেজ বিশ্লেষণ  
     (c) রোগী পর্যবেক্ষণ  
@@ -1011,9 +1249,26 @@
     </blockquote>
     </details>
 
+73. **নিচের কোন প্রতিষ্ঠানটি 4G Standard প্রস্তুতকরণে সম্পৃক্ত?** *[44th BCS 2022-05-27]*  
+    (a) ISO  
+    (b) ITU  
+    (c) 3GPP  
+    (d) ETSI
+
+    answer: b — ITU  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) ITU।** আন্তর্জাতিক টেলিযোগাযোগ ইউনিয়ন (ITU) 4G তথা IMT-Advanced মানদণ্ড নির্ধারণ করে। (3GPP প্রযুক্তিগত স্পেসিফিকেশন তৈরি করে।)
+
+    </blockquote>
+    </details>
+
 ## ই-কমার্স (2)
 
-59. **কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?** *[50th BCS 2026-01-30]*  
+74. **কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?** *[50th BCS 2026-01-30]*  
     (a) Facebook  
     (b) Amazon  
     (c) YouTube  
@@ -1030,7 +1285,7 @@
     </blockquote>
     </details>
 
-60. **ই-কমার্সে সুরক্ষিত অনলাইন লেনদেনে প্রধানত কোন প্রটোকল ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+75. **ই-কমার্সে সুরক্ষিত অনলাইন লেনদেনে প্রধানত কোন প্রটোকল ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
     (a) DHCP  
     (b) SMTP  
     (c) HTTPS  
