@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 146 |
-| english-language | 123 |
-| international-affairs | 119 |
-| math | 91 |
-| bangla-bhasha | 91 |
-| bangla-sahitya | 84 |
-| general-science | 65 |
-| computer-ict | 60 |
-| mental-ability | 58 |
-| english-literature | 55 |
-| geography-environment | 46 |
-| ethics-governance | 44 |
+| bangladesh-affairs | 176 |
+| english-language | 143 |
+| international-affairs | 139 |
+| math | 106 |
+| bangla-sahitya | 105 |
+| bangla-bhasha | 105 |
+| general-science | 80 |
+| computer-ict | 75 |
+| mental-ability | 73 |
+| english-literature | 70 |
+| geography-environment | 56 |
+| ethics-governance | 54 |
 
-**Total: 982**
+**Total: 1182**
 
 ---
 
@@ -29,8 +29,15 @@
 | 47th BCS (2025-09-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General), ২০০ প্রশ্ন |
 | 46th BCS (2024-04-26) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড কপোতাক্ষ), ২০০ প্রশ্ন |
 | 45th BCS (2023-05-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড মনপুরা), ২০০ প্রশ্ন |
+| 44th BCS (2022-05-27) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড হেমন্ত), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 44th BCS → 43rd BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 43rd BCS → 42nd BCS → ... → 10th BCS (একই লুপে)।
+
+### ৪৪তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **উৎসে উত্তর-কি অনুপস্থিত** (Q11, Q156): international Q11 (UNGA অধিবেশন শুরুর দিন— প্রকৃত উত্তর ‘সেপ্টেম্বরের তৃতীয় মঙ্গলবার’ অপশনে নেই→flawed); bangladesh Q156 (ক্ষুদ্র নৃগোষ্ঠী সংখ্যা সময়সাপেক্ষ— গেজেটে ৫০ পর্যন্ত, নিকটতম ৪৮→B)।
+- **english Q75** ('Sitting happily' underlined): প্রকৃতপক্ষে participial phrase; অপশনে 'phrase' নেই→উৎসের উত্তর subordinate clause (বিতর্কিত)।
+- **bangladesh Q166** (২০২০-২১ GDP প্রবৃদ্ধি): উৎসের উত্তর ৫.৬৮%; প্রাথমিক/সংশোধিত হিসাবভেদে ভিন্ন (পরে ~৬.৯৪%)।
+- চিত্রনির্ভর কয়েকটি (mental Q186/190/191/194/195): চিত্র/বিকল্প উৎসে ছবি আকারে— কেবল উৎসনির্ধারিত উত্তর+ব্যাখ্যা দেওয়া।
 
 ### ৪৫তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
 - **উৎসে উত্তর-কি অনুপস্থিত** (Q186, Q197): bangladesh— Q186 (সর্ববৃহৎ সৌরকেন্দ্র; জাতীয়ভাবে বৃহত্তম তিস্তা/গাইবান্ধা অপশনে নেই→নিকটতম ময়মনসিংহ); Q197 (GI পণ্য সংখ্যা সময়সাপেক্ষ, পরীক্ষার সময় ~১০-১১→C) → flawed/noted।
