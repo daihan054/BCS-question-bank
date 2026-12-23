@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 397 |
-| english-language | 301 |
-| international-affairs | 297 |
-| bangla-sahitya | 241 |
-| math | 230 |
-| bangla-bhasha | 222 |
-| computer-ict | 169 |
-| general-science | 166 |
-| english-literature | 166 |
-| mental-ability | 162 |
-| geography-environment | 117 |
-| ethics-governance | 114 |
+| bangladesh-affairs | 427 |
+| english-language | 324 |
+| international-affairs | 317 |
+| bangla-sahitya | 261 |
+| math | 245 |
+| bangla-bhasha | 237 |
+| computer-ict | 184 |
+| general-science | 181 |
+| english-literature | 178 |
+| mental-ability | 177 |
+| geography-environment | 127 |
+| ethics-governance | 124 |
 
-**Total: 2582**
+**Total: 2782**
 
 ---
 
@@ -38,8 +38,9 @@
 | 38th BCS (2017-12-29) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General), ২০০ প্রশ্ন |
 | 37th BCS (2016-09-30) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড চিত্রা), ২০০ প্রশ্ন |
 | 36th BCS (2016-01-08) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড দোলনচাঁপা), ২০০ প্রশ্ন |
+| 35th BCS (2015-03-06) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড চামেলি), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 35th BCS → 34th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 34th BCS → 33rd BCS → ... → 10th BCS (একই লুপে)।
 
 ### ৪২তমে নোট
 - স্পেশাল (স্বাস্থ্য) বিসিএসের General Part (১০০ নম্বর); কোনো পৃথক নৈতিকতা/ICT/সাধারণ বিজ্ঞান সেকশন ছিল না— প্রশ্ন বিষয়ভিত্তিকভাবে বণ্টন করা।
@@ -77,6 +78,12 @@
 - **science Q139** (ইথার মিথ্যা): কাল্পনিক ইথার রাসায়নিক তরল নয় → (a); modern physics-এ (c)-ও মিথ্যা, তাই বিতর্কিত।
 - **ICT Q146** (clock cycle 4GHz): সঠিক ০.২৫ ns— অপশনে নেই (a সম্ভবত টাইপো) → flawed।
 - চিত্রনির্ভর কয়েকটি (mental Q178/179/180/188/190, math Q28/Q84 আগের সেটে): চিত্র ছাড়া উত্তর+ব্যাখ্যা দেওয়া।
+
+### ৩৫তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **override (উৎসের উত্তর ভুল)**: english Q70 (odd-man-out— The Bluest Eye/Sula/A Mercy সবই টনি মরিসনের, As I Lay Dying ফকনারের; উৎসে ভুলভাবে The Bluest Eye দেওয়া → সংশোধন করে As I Lay Dying, C)।
+- **উৎসে উত্তর-কি অনুপস্থিত** (Q10, Q23, Q74, Q78, Q86, Q161): নোটসহ পূরণ। Q74/Q78/Q86/Q87 (সময়সাপেক্ষ পরিসংখ্যান); Q161 (কলার দাম— পূর্বমূল্য ১.৫০, বর্তমান ১.২০ অপশনে নেই→অসংগতি)।
+- **bd Q88** (মুক্তিযুদ্ধের সর্বাধিনায়ক): উৎসে বঙ্গবন্ধু (Supreme Commander); ওসমানী ছিলেন প্রধান সেনাপতি (C-in-C)— পার্থক্য নোটে।
+- চিত্রনির্ভর (mental Q178/179/183/184/185): চিত্র উৎসে ছবি আকারে— উৎসনির্ধারিত উত্তর+ব্যাখ্যা।
 
 ### ৩৬তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
 - **উৎসে উত্তর-কি অনুপস্থিত** (Q36, Q79, Q90, Q113, Q120, Q147, Q182, Q186): নোটসহ পূরণ।
