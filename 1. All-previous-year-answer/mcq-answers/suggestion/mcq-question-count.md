@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 630 |
-| english-language | 588 |
-| international-affairs | 532 |
-| bangla-sahitya | 442 |
-| math | 421 |
-| general-science | 385 |
-| bangla-bhasha | 338 |
+| bangladesh-affairs | 652 |
+| english-language | 608 |
+| international-affairs | 549 |
+| bangla-sahitya | 459 |
+| math | 431 |
+| general-science | 393 |
+| bangla-bhasha | 341 |
 | computer-ict | 195 |
 | mental-ability | 194 |
 | english-literature | 186 |
-| geography-environment | 146 |
+| geography-environment | 149 |
 | ethics-governance | 125 |
 
-**Total: 4182**
+**Total: 4282**
 
 ---
 
@@ -52,8 +52,17 @@
 | 24th BCS (2003-08-08) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম; পুনরায় অনুষ্ঠিত), ১০০ প্রশ্ন (২টি ত্রুটিপূর্ণ + কয়েকটি সময়সাপেক্ষসহ) |
 | 24th BCS (Cancelled) (2003-02-28) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড দোয়েল; বাতিলকৃত মূল পরীক্ষা), ১০০ প্রশ্ন (১টি override + Q17-20 ছবি থেকে পড়া) |
 | 23rd BCS (2001-03-23) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (Q15 ছবি-স্টেম সংশোধন + কয়েকটি সময়সাপেক্ষ/বিতর্কিতসহ) |
+| 22nd BCS (2001-02-02) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী), ১০০ প্রশ্ন (৭টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + ২টি ত্রুটিপূর্ণ + ছবি-স্টেম ও RC প্যাসেজসহ) |
 
-**পরবর্তী:** 22nd BCS → 21st BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 21st BCS → 20th BCS → ... → 10th BCS (একই লুপে)।
+
+### ২২তমে নোট
+- **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** bangladesh-affairs 22, english-language 20, bangla-sahitya 17, international-affairs 17, math 10, general-science 8, bangla-bhasha 3, geography-environment 3।
+- **৭টি সময়সাপেক্ষ ব্ল্যাঙ্ক (উৎসে active উত্তর নেই, বর্তমান তথ্য দেওয়া):** Q18 UN সদস্য → ১৮৯ (তখন; এখন ১৯৩), Q33 ঢাকা বিভাগ → ১৭টি (তখন; এখন ১৩), Q36 NAM → ১১৪ (তখন; এখন ১২০), Q24 TI দুর্নীতি → নাইজেরিয়া (CPI 2000; বাংলাদেশ ২০০১-০৫), Q25 নারী নির্যাতন → পাপুয়া নিউগিনি (UNFPA 2000, ৬৭%)।
+- **২টি ত্রুটিপূর্ণ:** Q14 (NAM পরবর্তী সম্মেলন— ১৩তম কুয়ালালামপুর ২০০৩, অপশনে নেই), Q23 (কুরস্ক ওজন— উৎসে ২৪০০০ টন, অপশনে নেই)।
+- **ছবি-স্টেম (৯টি):** Q61-64 analogy (word-pair), Q65/70/73 instruction header, Q81/85/87 গণিত ছবি— সব ছবি দেখে হুবহু ট্রান্সক্রাইব করা।
+- **RC প্যাসেজ (Q76-80):** টেলিস্কোপ ও ডেটাবেস বিষয়ক কপিরাইটেড ইংরেজি প্যাসেজ হুবহু তোলা হয়নি; প্রশ্ন+অপশন+উত্তর রাখা, ব্যাখ্যা নিজের ভাষায়। english-language-এ নতুন subtopic ‘Reading Comprehension’।
+- answer-key DOM-এর active লেবেল থেকে যাচাই (২২তমে stray-B প্যাটার্ন নেই)।
 
 ### ২৩তমে নোট
 - **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** general-science 24, international-affairs 21, english-language 20, bangla-bhasha 13, math 10, bangla-sahitya 7, bangladesh-affairs 4, computer-ict 1।
