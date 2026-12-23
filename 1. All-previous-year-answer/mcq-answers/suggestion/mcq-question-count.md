@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 206 |
-| english-language | 162 |
-| international-affairs | 159 |
-| bangla-sahitya | 124 |
-| math | 123 |
-| bangla-bhasha | 121 |
+| bangladesh-affairs | 225 |
+| english-language | 179 |
+| international-affairs | 177 |
+| bangla-bhasha | 138 |
+| math | 137 |
+| bangla-sahitya | 129 |
 | computer-ict | 94 |
 | general-science | 90 |
-| mental-ability | 86 |
-| english-literature | 86 |
-| geography-environment | 67 |
+| english-literature | 90 |
+| mental-ability | 89 |
+| geography-environment | 70 |
 | ethics-governance | 64 |
 
-**Total: 1382**
+**Total: 1482**
 
 ---
 
@@ -31,8 +31,14 @@
 | 45th BCS (2023-05-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড মনপুরা), ২০০ প্রশ্ন |
 | 44th BCS (2022-05-27) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড হেমন্ত), ২০০ প্রশ্ন |
 | 43rd BCS (2021-10-29) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড নীলকণ্ঠ), ২০০ প্রশ্ন |
+| 42nd BCS (2021-02-26) | ✅ সম্পূর্ণ — স্পেশাল (হেলথ) General Part, কোড সুরমা, ১০০ প্রশ্ন |
 
-**পরবর্তী:** 42nd BCS → 41st BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 41st BCS → 40th BCS → ... → 10th BCS (একই লুপে)।
+
+### ৪২তমে নোট
+- স্পেশাল (স্বাস্থ্য) বিসিএসের General Part (১০০ নম্বর); কোনো পৃথক নৈতিকতা/ICT/সাধারণ বিজ্ঞান সেকশন ছিল না— প্রশ্ন বিষয়ভিত্তিকভাবে বণ্টন করা।
+- **english Q77** ("For God's sake, hold your tongue..."): মূলত জন ডানের কবিতা; প্রশ্নে 'novel by' বলায় বিভ্রান্তিকর— উৎসের উত্তর (রবীন্দ্রনাথ) রাখা হয়েছে।
+- চিত্রনির্ভর Q85 (mental): উৎসনির্ধারিত উত্তর (খ) নোটসহ।
 
 ### ৪৩তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
 - **উৎসে উত্তর-কি অনুপস্থিত** (Q68): math— গুণোত্তর ধারা, S∞ = 3/20 (B) গণনা করে দেওয়া।
