@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 120 questions
+**Table of Contents** — 5 subtopics · 122 questions
 
 - [Poetry (44)](#poetry-44)
-- [Novel & Fiction (33)](#novel--fiction-33)
-- [Drama (31)](#drama-31)
+- [Novel & Fiction (34)](#novel--fiction-34)
+- [Drama (32)](#drama-32)
 - [Prose (6)](#prose-6)
 - [Literary Movement & Criticism (6)](#literary-movement--criticism-6)
 
@@ -763,7 +763,7 @@
     </blockquote>
     </details>
 
-## Novel & Fiction (33)
+## Novel & Fiction (34)
 
 45. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
     (a) pride  
@@ -1330,9 +1330,26 @@
     </blockquote>
     </details>
 
-## Drama (31)
+78. **‘A Christmas Carol’ is a ___ by Charles Dickens.** *[39th BCS 2018-08-03]*  
+    (a) ballad  
+    (b) sketch story  
+    (c) historical novel  
+    (d) short novel
 
-78. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+    answer: d — short novel  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) short novel।** চার্লস ডিকেন্সের ‘A Christmas Carol’ (১৮৪৩) একটি ছোট উপন্যাস/নভেলা।
+
+    </blockquote>
+    </details>
+
+## Drama (32)
+
+79. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
     (a) Pygmalion  
     (b) The Skin Game  
     (c) Waiting for Godot  
@@ -1349,7 +1366,7 @@
     </blockquote>
     </details>
 
-79. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+80. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
     (a) Oliver  
     (b) Orlando  
     (c) Jaques  
@@ -1366,7 +1383,7 @@
     </blockquote>
     </details>
 
-80. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+81. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
     (a) Christopher Marlowe  
     (b) Thomas Kyd  
     (c) William Haughton  
@@ -1385,7 +1402,7 @@
     </blockquote>
     </details>
 
-81. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
+82. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
     (a) a comedy  
     (b) a tragedy  
     (c) a historical novel  
@@ -1402,7 +1419,7 @@
     </blockquote>
     </details>
 
-82. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
+83. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
     (a) G. B. Shaw  
     (b) Oscar Wilde  
     (c) J. M. Synge  
@@ -1419,7 +1436,7 @@
     </blockquote>
     </details>
 
-83. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
+84. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
     (a) Macbeth  
     (b) King Lear  
     (c) Measure for Measure  
@@ -1436,7 +1453,7 @@
     </blockquote>
     </details>
 
-84. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
+85. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
     (a) Julius Caesar  
     (b) Romeo and Juliet  
     (c) The Tempest  
@@ -1453,7 +1470,7 @@
     </blockquote>
     </details>
 
-85. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
+86. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
     (a) Christopher Marlowe  
     (b) Henrick Ibsen  
     (c) John Milton  
@@ -1470,7 +1487,7 @@
     </blockquote>
     </details>
 
-86. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
+87. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
     (a) Jean Genet  
     (b) Samuel Beckett  
     (c) Harold Pinter  
@@ -1487,7 +1504,7 @@
     </blockquote>
     </details>
 
-87. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
+88. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
     (a) Hamlet  
     (b) Macbeth  
     (c) Othello  
@@ -1504,7 +1521,7 @@
     </blockquote>
     </details>
 
-88. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
+89. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
     (a) Horatio  
     (b) Hamlet  
     (c) King Lear  
@@ -1521,7 +1538,7 @@
     </blockquote>
     </details>
 
-89. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
+90. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
     (a) Macbeth  
     (b) Othello  
     (c) Hamlet  
@@ -1538,7 +1555,7 @@
     </blockquote>
     </details>
 
-90. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
+91. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
     (a) Julias Caesar  
     (b) Macbeth  
     (c) Comedy of Errors  
@@ -1555,7 +1572,7 @@
     </blockquote>
     </details>
 
-91. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
+92. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
     (a) Lady Macbeth  
     (b) Banquo  
     (c) Duncan  
@@ -1572,7 +1589,7 @@
     </blockquote>
     </details>
 
-92. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
+93. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
     (a) Harold Pinter  
     (b) G.B. Shaw  
     (c) T.S. Eliot  
@@ -1589,7 +1606,7 @@
     </blockquote>
     </details>
 
-93. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
+94. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
     (a) John Dryden  
     (b) William Congreve  
     (c) John Bunyan  
@@ -1606,7 +1623,7 @@
     </blockquote>
     </details>
 
-94. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
+95. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
     (a) The Tempest  
     (b) Hamlet  
     (c) Macbeth  
@@ -1623,7 +1640,7 @@
     </blockquote>
     </details>
 
-95. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
+96. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
     (a) a tragedy by William Shakespeare  
     (b) a poem by Lord Byron  
     (c) a play by Bernard Shaw  
@@ -1640,7 +1657,7 @@
     </blockquote>
     </details>
 
-96. **Who wrote the play ‘The Way of the World’?** *[43rd BCS 2021-10-29]*  
+97. **Who wrote the play ‘The Way of the World’?** *[43rd BCS 2021-10-29]*  
     (a) William Shakespeare  
     (b) William Congreve  
     (c) Ben Jonson  
@@ -1657,7 +1674,7 @@
     </blockquote>
     </details>
 
-97. **Where is the setting of the play ‘Hamlet’?** *[43rd BCS 2021-10-29]*  
+98. **Where is the setting of the play ‘Hamlet’?** *[43rd BCS 2021-10-29]*  
     (a) England  
     (b) Italy  
     (c) France  
@@ -1674,7 +1691,7 @@
     </blockquote>
     </details>
 
-98. **What kind of play is ‘Julius Ceasar’?** *[43rd BCS 2021-10-29]*  
+99. **What kind of play is ‘Julius Ceasar’?** *[43rd BCS 2021-10-29]*  
     (a) romantic  
     (b) anti-romantic  
     (c) comedy  
@@ -1691,24 +1708,24 @@
     </blockquote>
     </details>
 
-99. **‘Shylock’ is a character in the play-** *[41st BCS 2021-03-19]*  
-    (a) Twelfth Night  
-    (b) The Merchant of Venice  
-    (c) Romeo and Juliet  
-    (d) Measure of Measure
+100. **‘Shylock’ is a character in the play-** *[41st BCS 2021-03-19]*  
+     (a) Twelfth Night  
+     (b) The Merchant of Venice  
+     (c) Romeo and Juliet  
+     (d) Measure of Measure
 
-    answer: b — The Merchant of Venice  
+     answer: b — The Merchant of Venice  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
 
-    **সঠিক উত্তর: (b) The Merchant of Venice।** শাইলক শেক্সপিয়রের ‘The Merchant of Venice’ নাটকের ইহুদি মহাজন চরিত্র।
+     **সঠিক উত্তর: (b) The Merchant of Venice।** শাইলক শেক্সপিয়রের ‘The Merchant of Venice’ নাটকের ইহুদি মহাজন চরিত্র।
 
-    </blockquote>
-    </details>
+     </blockquote>
+     </details>
 
-100. **The play ‘The Birthday Party’ is written by-** *[41st BCS 2021-03-19]*  
+101. **The play ‘The Birthday Party’ is written by-** *[41st BCS 2021-03-19]*  
      (a) Samuel Beckett  
      (b) Henry Livings  
      (c) Harold Pinter  
@@ -1725,7 +1742,7 @@
      </blockquote>
      </details>
 
-101. **‘Why, then, ‘its none to you, for there is nothing either good or bad, but thinking makes it so.’ This extract is taken from the drama-** *[41st BCS 2021-03-19]*  
+102. **‘Why, then, ‘its none to you, for there is nothing either good or bad, but thinking makes it so.’ This extract is taken from the drama-** *[41st BCS 2021-03-19]*  
      (a) King Lear  
      (b) Macbeth  
      (c) As You Like It  
@@ -1742,7 +1759,7 @@
      </blockquote>
      </details>
 
-102. **In Shakespeare’s play Hamlet, Hamlet was prince of-** *[41st BCS 2021-03-19]*  
+103. **In Shakespeare’s play Hamlet, Hamlet was prince of-** *[41st BCS 2021-03-19]*  
      (a) Norway  
      (b) Britain  
      (c) Denmark  
@@ -1759,7 +1776,7 @@
      </blockquote>
      </details>
 
-103. **‘Was this the face that launch’d a thousand ships, And burnt the topless towers of Ilium?’ Who speaks the famous lines?** *[41st BCS 2021-03-19]*  
+104. **‘Was this the face that launch’d a thousand ships, And burnt the topless towers of Ilium?’ Who speaks the famous lines?** *[41st BCS 2021-03-19]*  
      (a) Caesar  
      (b) Antony  
      (c) Faustus  
@@ -1776,7 +1793,7 @@
      </blockquote>
      </details>
 
-104. **The Character ‘Alfred Doolittle’ is taken from Shaw’s play titled-** *[41st BCS 2021-03-19]*  
+105. **The Character ‘Alfred Doolittle’ is taken from Shaw’s play titled-** *[41st BCS 2021-03-19]*  
      (a) Pygmalion  
      (b) Man and Superman  
      (c) The Doctor’s Dilemma  
@@ -1793,7 +1810,7 @@
      </blockquote>
      </details>
 
-105. **William Shakespeare was born in -** *[40th BCS 2019-05-03]*  
+106. **William Shakespeare was born in -** *[40th BCS 2019-05-03]*  
      (a) 1616  
      (b) 1664  
      (c) 1564  
@@ -1810,7 +1827,7 @@
      </blockquote>
      </details>
 
-106. **‘Sweet Helen make me immortal with a kiss.’ The sentence has been taken from the play-** *[40th BCS 2019-05-03]*  
+107. **‘Sweet Helen make me immortal with a kiss.’ The sentence has been taken from the play-** *[40th BCS 2019-05-03]*  
      (a) Remeo and Juliet  
      (b) Caesar and Cleopatra  
      (c) Doctor Faustus  
@@ -1827,7 +1844,7 @@
      </blockquote>
      </details>
 
-107. **‘What’s in a name? That which we call a rose By any other name would smell as sweet’- Who said this?** *[40th BCS 2019-05-03]*  
+108. **‘What’s in a name? That which we call a rose By any other name would smell as sweet’- Who said this?** *[40th BCS 2019-05-03]*  
      (a) Juliet  
      (b) Romeo  
      (c) Portia  
@@ -1844,7 +1861,7 @@
      </blockquote>
      </details>
 
-108. **‘All the perfumes of Arabia will not sweeten this little hand.’- Who said this?** *[40th BCS 2019-05-03]*  
+109. **‘All the perfumes of Arabia will not sweeten this little hand.’- Who said this?** *[40th BCS 2019-05-03]*  
      (a) Macbeth  
      (b) Lady Macbeth  
      (c) Lady Macduff  
@@ -1861,9 +1878,26 @@
      </blockquote>
      </details>
 
+110. **‘To be, or not to be that is the question,’ – is a famous soliloquy from –** *[39th BCS 2018-08-03]*  
+     (a) Macbeth  
+     (b) King Lear  
+     (c) Othello  
+     (d) Hamlet
+
+     answer: d — Hamlet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Hamlet।** শেক্সপিয়ারের ‘Hamlet’ নাটকে হ্যামলেটের বিখ্যাত স্বগতোক্তি ‘To be, or not to be’।
+
+     </blockquote>
+     </details>
+
 ## Prose (6)
 
-109. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+111. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
      (a) Holy Living and Holy Dying  
      (b) Areopagitica  
      (c) Religio Medici  
@@ -1880,7 +1914,7 @@
      </blockquote>
      </details>
 
-110. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+112. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
      (a) Claire Clairmont  
      (b) Marry Wollstonecraft  
      (c) Mary Wollstonecraft Godwin  
@@ -1899,7 +1933,7 @@
      </blockquote>
      </details>
 
-111. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
+113. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
      (a) Francis Bacon  
      (b) George Orwell  
      (c) Joseph Addison  
@@ -1916,7 +1950,7 @@
      </blockquote>
      </details>
 
-112. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
+114. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
      (a) Samuel Johnson  
      (b) T.S. Eliot  
      (c) John Dryden  
@@ -1933,7 +1967,7 @@
      </blockquote>
      </details>
 
-113. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
+115. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
      (a) Alexander Pope  
      (b) Jonathan Swift  
      (c) John Dryden  
@@ -1950,7 +1984,7 @@
      </blockquote>
      </details>
 
-114. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
+116. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
      (a) essayist  
      (b) dramatist  
      (c) novelist  
@@ -1969,7 +2003,7 @@
 
 ## Literary Movement & Criticism (6)
 
-115. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+117. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
      (a) Ordinary life  
      (b) Everyday language  
      (c) Expression of feelings rather than action or plot  
@@ -1986,7 +2020,7 @@
      </blockquote>
      </details>
 
-116. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+118. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
      (a) Coleridge  
      (b) William Wordsworth  
      (c) TS Eliot  
@@ -2003,7 +2037,7 @@
      </blockquote>
      </details>
 
-117. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
+119. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
      (a) George Orwell  
      (b) Aldous Leonard Huxley  
      (c) T. S. Eliot  
@@ -2020,7 +2054,7 @@
      </blockquote>
      </details>
 
-118. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
+120. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
      (a) French revolution  
      (b) Industrial Revolution  
      (c) Russian Revolution  
@@ -2037,7 +2071,7 @@
      </blockquote>
      </details>
 
-119. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
+121. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
      (a) The Victorian Age  
      (b) The Elizabethan Age  
      (c) The Eighteen century  
@@ -2054,7 +2088,7 @@
      </blockquote>
      </details>
 
-120. **Who is not an Irish writer?** *[43rd BCS 2021-10-29]*  
+122. **Who is not an Irish writer?** *[43rd BCS 2021-10-29]*  
      (a) Oscar Wilde  
      (b) James Joyce  
      (c) Jonathan Swift  
