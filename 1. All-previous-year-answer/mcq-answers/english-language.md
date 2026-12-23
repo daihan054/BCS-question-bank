@@ -1,1466 +1,183 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 240 questions
+**Table of Contents** — 8 subtopics · 264 questions
 
-- [Vocabulary (synonym, antonym, spelling, meaning) (75)](#vocabulary-synonym-antonym-spelling-meaning-75)
-- [Parts of Speech (73)](#parts-of-speech-73)
-- [Clause & Sentence Types (24)](#clause--sentence-types-24)
-- [Idioms, Phrases & Proverbs (22)](#idioms-phrases--proverbs-22)
-- [Preposition (20)](#preposition-20)
-- [Voice (15)](#voice-15)
-- [Tense ও Conditional (8)](#tense-ও-conditional-8)
-- [Narration (3)](#narration-3)
+- [Parts of Speech (81)](#parts-of-speech-81)
+- [Vocabulary (synonym, antonym, spelling, meaning) (80)](#vocabulary-synonym-antonym-spelling-meaning-80)
+- [Clause & Sentence Types (26)](#clause--sentence-types-26)
+- [Idioms, Phrases & Proverbs (24)](#idioms-phrases--proverbs-24)
+- [Preposition (23)](#preposition-23)
+- [Voice (16)](#voice-16)
+- [Tense ও Conditional (10)](#tense-ও-conditional-10)
+- [Narration (4)](#narration-4)
 
 <!-- TOC END -->
 
 ---
 
-## Vocabulary (synonym, antonym, spelling, meaning) (75)
+## Parts of Speech (81)
 
-1. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
-   (a) shrewdness  
-   (b) dullness  
-   (c) discerning  
-   (d) astuteness
+1. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
+   (a) sleep  
+   (b) arrive  
+   (c) break  
+   (d) die
 
-   answer: b — dullness  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (b) dullness।** ‘percipience’ অর্থ তীক্ষ্ণ উপলব্ধি/বিচক্ষণতা (keen perception); এর বিপরীত ‘dullness’ (ভোঁতা বুদ্ধি)। বাকি তিনটি — shrewdness (চতুরতা), discerning (সূক্ষ্মদর্শী), astuteness (বিচক্ষণতা) — percipience-এর সমার্থক ঘেঁষা, বিপরীত নয়।
-
-   </blockquote>
-   </details>
-
-2. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
-   (a) diletante  
-   (b) homonym  
-   (c) cromulent  
-   (d) accubation
-
-   answer: a — diletante  
+   answer: c — break  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (a) diletante (ভুল বানান)।** শুদ্ধ বানান ‘dilettante’ (যার কোনো বিষয়ে ভাসা ভাসা অনুরাগ আছে)। বাকি তিনটি বানান শুদ্ধ — homonym (সমোচ্চারিত শব্দ), cromulent (গ্রহণযোগ্য), accubation (শায়িত ভঙ্গি)।
+   **সঠিক উত্তর: (c) break।** ‘break’ object ছাড়া intransitive — *The glass broke*; আবার object নিয়ে transitive — *He broke the glass*। sleep, arrive, die সাধারণত কেবল intransitive (object নেয় না)।
 
    </blockquote>
    </details>
 
-3. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
-   (a) terminal  
-   (b) aerodrome  
-   (c) hanger  
-   (d) hangar
+2. **Which one is a coordinating conjunction?** *[50th BCS 2026-01-30]*  
+   (a) since  
+   (b) lest  
+   (c) as  
+   (d) so
 
-   answer: d — hangar  
+   answer: d — so  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) hangar।** বিমান রাখার বড় ভবনকে ‘hangar’ বলে। সতর্কতা: ‘hanger’ (c) মানে জামা টাঙানোর হুক — বানানভেদে অর্থ ভিন্ন। terminal = যাত্রী টার্মিনাল, aerodrome = বিমানক্ষেত্র।
+   **সঠিক উত্তর: (d) so।** Coordinating conjunction মনে রাখার কৌশল — **FANBOYS**: For, And, Nor, But, Or, Yet, So। তাই ‘so’ coordinating। since, lest, as — subordinating conjunction।
 
    </blockquote>
    </details>
 
-4. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
-   (a) nocturnal  
-   (b) diurnal  
-   (c) cathemeral  
-   (d) twilit
+3. **Identify the sentence where ‘up’ functions as a noun-** *[50th BCS 2026-01-30]*  
+   (a) He turned the volume up  
+   (b) Business confidence is on the up  
+   (c) We live just up the road  
+   (d) Our system should be up by afternoon
 
-   answer: d — twilit  
+   answer: b — Business confidence is on the up  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) twilit।** ‘crepuscular’ অর্থ গোধূলি/ভোর-সন্ধ্যা সম্পর্কিত, তাই এর সমার্থক ‘twilit’ (twilight-related)। nocturnal = রাত্রিচর, diurnal = দিবাচর, cathemeral = দিন-রাত উভয় সময়ে সক্রিয়।
+   **সঠিক উত্তর: (b) Business confidence is on the up।** এখানে ‘the up’ একটি noun phrase (ঊর্ধ্বগতি), তাই ‘up’ noun। (a)-তে up adverb (turn…up), (c)-তে preposition (up the road), (d)-তে predicate adjective।
 
    </blockquote>
    </details>
 
-5. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
-   (a) Gazete  
-   (b) Gazzete  
-   (c) Gaggete  
-   (d) Gazette
+4. **You will need a variety of skills, including leadership, endurance etc. ‘In this sentence the word including’ is a -** *[50th BCS 2026-01-30]*  
+   (a) conjunction  
+   (b) gerund  
+   (c) participle  
+   (d) preposition
 
-   answer: d — Gazette  
+   answer: d — preposition  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) Gazette।** শুদ্ধ বানান ‘Gazette’ — অর্থ সরকারি সংবাদপত্র/জার্নাল (noun), বা সরকারিভাবে প্রকাশ করা (verb)। বাকি তিনটি ভুল বানান।
+   **সঠিক উত্তর: (d) preposition।** ‘including + noun’ গঠনে ‘including’ উদাহরণ/অন্তর্ভুক্তি বোঝাতে preposition-এর মতো কাজ করে (দুটি clause যুক্ত করছে না বলে conjunction নয়; noun নয় বলে gerund নয়)।
 
    </blockquote>
    </details>
 
-6. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
-   (a) masculine  
-   (b) feminine  
-   (c) neuter  
-   (d) common
+5. **‘It is no good falling in love at first sight’. Here the word “falling” is a/an-** *[50th BCS 2026-01-30]*  
+   (a) participle  
+   (b) infinitive  
+   (c) gerund  
+   (d) verbal noun
 
-   answer: d — common  
+   answer: c — gerund  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) common।** ‘monarch’ রাজা বা রানি — পুরুষ/নারী উভয়কেই বোঝাতে পারে, তাই এটি common gender। (king = masculine, queen = feminine হলেও monarch নিরপেক্ষ।)
+   **সঠিক উত্তর: (c) gerund।** ‘falling’ (verb + ing) এখানে noun-এর ভূমিকায় (কাজ/ধারণা) বসেছে, তাই gerund। participle হলে কোনো noun-কে modify করত (falling leaves); infinitive হলে ‘to fall’ হতো।
 
    </blockquote>
    </details>
 
-7. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
-   (a) Conscintious  
-   (b) Consientious  
-   (c) concientious  
-   (d) conscientious
+6. **‘They talked about going on a vacation’. Here ‘going’ is a/an-** *[49th BCS 2025-10-10]*  
+   (a) participle  
+   (b) infinitive  
+   (c) verbal noun  
+   (d) gerund
 
-   answer: d — conscientious  
+   answer: d — gerund  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (d) conscientious।** শুদ্ধ বানান ‘conscientious’ (উচ্চারণ: কনশিএনশাস), অর্থ— বিবেকবান, কর্তব্যনিষ্ঠ। মূল শব্দ conscience (বিবেক) থেকে এসেছে; খেয়াল রাখতে হবে ‘sci’ ও ‘ti’ অংশ দুটি।
+   **সঠিক উত্তর: (d) gerund।** কোনো verb-এর সাথে -ing যুক্ত হয়ে যখন তা noun-এর কাজ করে এবং preposition-এর object হয়, তখন সেটি gerund। এখানে preposition ‘about’-এর object হিসেবে ‘going’ বসেছে, তাই এটি gerund।
 
-   বাকি তিনটি— Conscintious, Consientious, concientious— সবই ভুল বানান।
+   মনে রাখুন: about/of/in/on প্রভৃতি preposition-এর পরে verb+ing সাধারণত gerund হয়; তবে এগুলো adverb হিসেবে কাজ করলে পরের verb+ing হয় present participle।
 
    </blockquote>
    </details>
 
-8. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
-   (a) immigrant  
-   (b) expatriate  
-   (c) emigrant  
-   (d) migrant
+7. **Which gender is the noun ‘neighbour’?** *[49th BCS 2025-10-10]*  
+   (a) Masculin  
+   (b) Feminine  
+   (c) Neuter  
+   (d) Common
 
-   answer: c — emigrant  
+   answer: d — Common  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (c) emigrant।** যে ব্যক্তি নিজ দেশ ছেড়ে স্থায়ীভাবে অন্য দেশে বসবাসের জন্য চলে যায় তাকে emigrant বলে (দেশ থেকে ‘বের হয়ে যাওয়া’)।
+   **সঠিক উত্তর: (d) Common।** যে noun দিয়ে পুরুষ ও স্ত্রী উভয়কেই বোঝানো যায় তাকে Common Gender বলে। ‘neighbour’ (প্রতিবেশী) পুরুষ বা নারী— যে কেউ হতে পারে, তাই এটি Common Gender।
 
-   পার্থক্য: immigrant— যে অন্য দেশ থেকে এসে বসবাস করে (দেশে ‘প্রবেশকারী’); migrant— কাজ/মৌসুম অনুযায়ী স্থান পরিবর্তনকারী; expatriate— যে বিদেশে (প্রায়ই সাময়িকভাবে) বসবাস করে।
+   অনুরূপ উদাহরণ: student, friend, teacher, baby, parent।
 
    </blockquote>
    </details>
 
-9. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
-   (a) placidity  
-   (b) composure  
-   (c) apprehension  
-   (d) equanimity
+8. **‘Someone sneezed loudly at the back of the hall.’ In this sentence the verb ‘sneezed’ is -** *[49th BCS 2025-10-10]*  
+   (a) causative  
+   (b) intransitive  
+   (c) transitive  
+   (d) factitive
 
-   answer: c — apprehension  
+   answer: b — intransitive  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (c) apprehension।** ‘fright’ অর্থ ভয়/আতঙ্ক; এর synonym ‘apprehension’ (আশঙ্কা, ভীতি)।
+   **সঠিক উত্তর: (b) intransitive।** যে verb-এর অর্থ পূর্ণ করতে object লাগে না, তাকে intransitive verb বলে। ‘sneezed’ (হাঁচি দেওয়া) ক্রিয়ার কোনো object নেই— বাক্যটি object ছাড়াই সম্পূর্ণ অর্থবহ, তাই এটি intransitive।
 
-   কেন বাকিগুলো নয়: placidity (শান্তভাব), composure (ধীরস্থিরতা) ও equanimity (মানসিক স্থৈর্য)— এগুলো সবই ভয়ের বিপরীত অর্থবোধক (antonym)।
+   তুলনায় transitive verb-এর object লাগে (যেমন: He kicked the ball)।
 
    </blockquote>
    </details>
 
-10. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
-    (a) ugly  
-    (b) spacious  
-    (c) spatial  
-    (d) breathtaking
+9. **Identify the word that can be used as both singular and plural-** *[49th BCS 2025-10-10]*  
+   (a) light  
+   (b) shot  
+   (c) criterion  
+   (d) cannon
 
-    answer: d — breathtaking  
+   answer: d — cannon  
 
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
 
-    **সঠিক উত্তর: (d) breathtaking।** ‘spectacular’ অর্থ চমকপ্রদ/অত্যন্ত দর্শনীয়; এর synonym ‘breathtaking’ (নিঃশ্বাস কেড়ে নেওয়ার মতো সুন্দর)। ugly=কুৎসিত, spacious=প্রশস্ত, spatial=স্থান-সংক্রান্ত।
+   **সঠিক উত্তর: (d) cannon।** ‘cannon’ (কামান) শব্দটি একবচন ও বহুবচন উভয় অর্থেই একই রূপে ব্যবহৃত হতে পারে— যেমন: The cannon was fired (একবচন); Five cannon were lined up (বহুবচন)।
 
-    </blockquote>
-    </details>
+   কেন বাকিগুলো নয়: criterion-এর বহুবচন criteria; light ও shot-এর আলাদা বহুবচন রূপ (lights/shots) আছে।
 
-11. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
-    (a) Pneumonia  
-    (b) Dyspepsia  
-    (c) Gastitris  
-    (d) Diarrhoea
+   </blockquote>
+   </details>
 
-    answer: c — Gastitris  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Gastitris।** এটি অশুদ্ধ বানান; শুদ্ধ রূপ ‘Gastritis’ (পাকস্থলীর প্রদাহ)। বাকি তিনটি— Pneumonia, Dyspepsia, Diarrhoea— শুদ্ধ বানান।
-
-    </blockquote>
-    </details>
-
-12. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
-    (a) Repeatition  
-    (b) Repeatation  
-    (c) Repetition  
-    (d) Ripitetion
-
-    answer: c — Repetition  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Repetition।** শুদ্ধ বানান ‘Repetition’ (অর্থ: পুনরাবৃত্তি); লক্ষণীয় যে ‘repeat’ থেকে এলেও বানানে ‘repe-ti-tion’ হয়, ‘repeati-’ নয়। বাকি তিনটি ভুল।
-
-    </blockquote>
-    </details>
-
-13. **A speech made without any previous thought, preparation or practice is called a/an ____.** *[47th BCS 2025-09-19]*  
-    (a) free speech  
-    (b) extempore speech  
-    (c) maiden speech  
-    (d) rousing speech
-
-    answer: b — extempore speech  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) extempore speech।** পূর্বপ্রস্তুতি ছাড়া তাৎক্ষণিকভাবে দেওয়া বক্তৃতাকে extempore speech বলে। (maiden speech = প্রথম বক্তৃতা; rousing speech = উদ্দীপক বক্তৃতা।)
-
-    </blockquote>
-    </details>
-
-14. **Find out the correctly spelt word:** *[47th BCS 2025-09-19]*  
-    (a) reminiscence  
-    (b) reminescence  
-    (c) reminicense  
-    (d) reminicence
-
-    answer: a — reminiscence  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) reminiscence।** শুদ্ধ বানান ‘reminiscence’ (অর্থ: স্মৃতিচারণ)। বাকি তিনটি ভুল বানান।
-
-    </blockquote>
-    </details>
-
-15. **Select the synonym for ‘inclement’:** *[47th BCS 2025-09-19]*  
-    (a) affable  
-    (b) mild  
-    (c) rough  
-    (d) genial
-
-    answer: c — rough  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) rough।** ‘inclement’ (বিশেষত আবহাওয়া সম্পর্কে) অর্থ— প্রতিকূল, রুক্ষ, খারাপ; এর synonym ‘rough’। (affable, mild, genial— বিপরীত অর্থবোধক।)
-
-    </blockquote>
-    </details>
-
-16. **Choose the antonym of ‘controversy:** *[47th BCS 2025-09-19]*  
-    (a) contention  
-    (b) bickering  
-    (c) unanimity  
-    (d) dispute
-
-    answer: c — unanimity  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) unanimity।** ‘controversy’ (বিতর্ক/মতবিরোধ)-এর বিপরীত ‘unanimity’ (ঐকমত্য)। contention, bickering, dispute— এগুলো সমার্থক (বিরোধ)।
-
-    </blockquote>
-    </details>
-
-17. **সঠিক বানান কোনটি, চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
-    (a) Consciencious  
-    (b) Conscienctious  
-    (c) Consciencitious  
-    (d) Conscientious
-
-    answer: d — Conscientious  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Conscientious।** শুদ্ধ বানান ‘Conscientious’ (অর্থ: বিবেকবান, কর্তব্যনিষ্ঠ)। বাকি তিনটি ভুল বানান।
-
-    </blockquote>
-    </details>
-
-18. **‘Ubiquitous’ সমার্থক শব্দ কোনটি চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
-    (a) Scarce  
-    (b) Abundant  
-    (c) Widespread  
-    (d) Limited
-
-    answer: c — Widespread  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Widespread।** ‘Ubiquitous’ অর্থ সর্বত্র বিরাজমান/সর্বব্যাপী; এর সমার্থক ‘Widespread’। (Scarce ও Limited বিপরীত অর্থ।)
-
-    </blockquote>
-    </details>
-
-19. **The antonym of ‘boisterous’ is -** *[46th BCS 2024-04-26]*  
-    (a) noisy  
-    (b) quit  
-    (c) unruly  
-    (d) cheerful
-
-    answer: b — quit  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) quiet (অপশনে ‘quit’ ছাপার ভুল)।** ‘boisterous’ অর্থ হৈচৈপূর্ণ/উচ্ছৃঙ্খল; এর বিপরীত ‘quiet’ (শান্ত)। noisy ও unruly সমার্থক।
-
-    </blockquote>
-    </details>
-
-20. **‘Plagiarism’ means-** *[46th BCS 2024-04-26]*  
-    (a) the act of using someones else’s idea as one’s own.  
-    (b) the act of planning everything beforehand.  
-    (c) the act of playing a musical instrument.  
-    (d) the art of dealing with forgery.
-
-    answer: a — the act of using someones else’s idea as one’s own.  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) the act of using someone else’s idea as one’s own।** Plagiarism অর্থ কুম্ভীলকবৃত্তি— অন্যের লেখা/ধারণা নিজের নামে চালিয়ে দেওয়া।
-
-    </blockquote>
-    </details>
-
-21. **Millennium is a period of–––** *[45th BCS 2023-05-19]*  
-    (a) 100 year  
-    (b) 1000 year  
-    (c) 1 million year  
-    (d) 1 million year
-
-    answer: b — 1000 year  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) 1000 year।** Millennium অর্থ সহস্রাব্দ, অর্থাৎ ১০০০ বছরের সময়কাল। (century = ১০০ বছর।)
-
-    </blockquote>
-    </details>
-
-22. **The synonyms of ‘altitude’ is–––** *[45th BCS 2023-05-19]*  
-    (a) height  
-    (b) width  
-    (c) length  
-    (d) depth
-
-    answer: a — height  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) height।** ‘altitude’ অর্থ উচ্চতা, সুতরাং এর সমার্থক শব্দ ‘height’।
-
-    </blockquote>
-    </details>
-
-23. **What may be considered courteous in one culture may be arrogant in another. Here the underlined word “arrogant” means–––** *[45th BCS 2023-05-19]*  
-    (a) rude  
-    (b) gracious  
-    (c) coarse  
-    (d) pretentious
-
-    answer: a — rude  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) rude।** ‘arrogant’ অর্থ উদ্ধত/অভদ্র; প্রসঙ্গ অনুযায়ী এর নিকটতম অর্থ ‘rude’ (অভদ্র)। (pretentious = ভানকারী— ভিন্ন অর্থ।)
-
-    </blockquote>
-    </details>
-
-24. **“Black Death” is the name of a ––** *[45th BCS 2023-05-19]*  
-    (a) fever  
-    (b) black fever  
-    (c) plague pandemic  
-    (d) death of black people
-
-    answer: c — plague pandemic  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) plague pandemic।** ‘Black Death’ হলো চতুর্দশ শতকে ইউরোপে ছড়িয়ে পড়া ভয়াবহ প্লেগ মহামারি, যাতে ইউরোপের বিপুল জনসংখ্যা মারা যায়।
-
-    </blockquote>
-    </details>
-
-25. **No one can ––– that he is clever.** *[45th BCS 2023-05-19]*  
-    (a) defy  
-    (b) deny  
-    (c) admire  
-    (d) denounce
-
-    answer: b — deny  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) deny।** বাক্যের অর্থ— সে যে চতুর তা কেউ অস্বীকার করতে পারে না; ‘deny’ অর্থ অস্বীকার করা, যা প্রসঙ্গে মানানসই।
-
-    </blockquote>
-    </details>
-
-26. **Antonym for Adieu–––** *[45th BCS 2023-05-19]*  
-    (a) Farewell  
-    (b) Good bye  
-    (c) Hello  
-    (d) Valediction
-
-    answer: c — Hello  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Hello।** ‘Adieu’ অর্থ বিদায় (goodbye); এর বিপরীত শব্দ ‘Hello’ (অভিবাদন/স্বাগত)। (Farewell ও Valediction সমার্থক।)
-
-    </blockquote>
-    </details>
-
-27. **A number of singers in a church is called––** *[45th BCS 2023-05-19]*  
-    (a) Choir  
-    (b) Cast  
-    (c) Claque  
-    (d) Clump
-
-    answer: a — Choir  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Choir।** গির্জায় সমবেত গানের দল/সংগীতশিল্পীদের দলকে ‘choir’ বলে।
-
-    </blockquote>
-    </details>
-
-28. **Put the right word in the blank. “He reached the ––– of his literary carrer.”** *[45th BCS 2023-05-19]*  
-    (a) abattoir  
-    (b) acme  
-    (c) admonish  
-    (d) abdicate
-
-    answer: b — acme  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) acme।** ‘acme’ অর্থ সর্বোচ্চ শিখর/চূড়া; তাই ‘reached the acme of his literary career’— সাহিত্যিক জীবনের শিখরে পৌঁছানো। (abattoir = কসাইখানা।)
-
-    </blockquote>
-    </details>
-
-29. **Identify the correct spelt word.** *[45th BCS 2023-05-19]*  
-    (a) Horroscope  
-    (b) Pneumonia  
-    (c) Occasion  
-    (d) Embarass
-
-    answer: b — Pneumonia  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Pneumonia।** শুদ্ধ বানান Pneumonia। (Horroscope→Horoscope, Embarass→Embarrass ভুল।) *উৎসে (c) Occasion-ও শুদ্ধ বানান— ফলে প্রশ্নে দুটি শুদ্ধ অপশন থাকায় এটি বিতর্কিত; উৎসের নির্ধারিত উত্তর Pneumonia।*
-
-    </blockquote>
-    </details>
-
-30. **Meteorology is related to––** *[45th BCS 2023-05-19]*  
-    (a) concrete slabs  
-    (b) motor vehicles  
-    (c) weather forecasting  
-    (d) motor neurone disease
-
-    answer: c — weather forecasting  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) weather forecasting।** Meteorology হলো আবহাওয়াবিজ্ঞান— বায়ুমণ্ডল ও আবহাওয়া পূর্বাভাস সংক্রান্ত বিদ্যা।
-
-    </blockquote>
-    </details>
-
-31. **The synonym for ‘panoramic’ is-** *[44th BCS 2022-05-27]*  
-    (a) scenic  
-    (b) narrow  
-    (c) limited  
-    (d) restricted
-
-    answer: a — scenic  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) scenic।** ‘panoramic’ (ব্যাপক/বিস্তৃত দৃশ্যময়) শব্দের সমার্থক ‘scenic’ (মনোরম দৃশ্যময়)।
-
-    </blockquote>
-    </details>
-
-32. **The antonym for ‘slothful’ is-** *[44th BCS 2022-05-27]*  
-    (a) playful  
-    (b) sluggish  
-    (c) energetic  
-    (d) quarrelsome
-
-    answer: c — energetic  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) energetic।** ‘slothful’ অর্থ অলস/কুঁড়ে; এর বিপরীত ‘energetic’ (কর্মশক্তিপূর্ণ)। (sluggish সমার্থক।)
-
-    </blockquote>
-    </details>
-
-33. **The word ‘equivocation’ refers to-** *[44th BCS 2022-05-27]*  
-    (a) stating like an author  
-    (b) two contradictory things in the same statement  
-    (c) free expression of opinions  
-    (d) a true statement
-
-    answer: b — two contradictory things in the same statement  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) two contradictory things in the same statement।** ‘equivocation’ অর্থ দ্ব্যর্থক/ধোঁয়াশাপূর্ণ উক্তি— একই বক্তব্যে পরস্পরবিরোধী দুই অর্থ রাখা।
-
-    </blockquote>
-    </details>
-
-34. **Which of the following words is spelt correctly?** *[44th BCS 2022-05-27]*  
-    (a) authoratative  
-    (b) autheritative  
-    (c) authoritative  
-    (d) authoratative
-
-    answer: c — authoritative  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) authoritative।** শুদ্ধ বানান ‘authoritative’। অন্য অপশনগুলো ভুল বানান।
-
-    </blockquote>
-    </details>
-
-35. **Which of the following words is spelt incorrectly?** *[44th BCS 2022-05-27]*  
-    (a) reminescence  
-    (b) glycerin  
-    (c) idiosyncrasy  
-    (d) lexicography
-
-    answer: a — reminescence  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) reminescence।** শুদ্ধ বানান ‘reminiscence’; প্রদত্ত ‘reminescence’ ভুল। বাকিগুলো শুদ্ধ।
-
-    </blockquote>
-    </details>
-
-36. **The controlling sentence of a paragraph is known as-** *[44th BCS 2022-05-27]*  
-    (a) content modulator  
-    (b) terminator  
-    (c) thesis statement  
-    (d) topic sentence
-
-    answer: d — topic sentence  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) topic sentence।** একটি অনুচ্ছেদের মূল ভাব নিয়ন্ত্রণকারী বাক্যকে ‘topic sentence’ বলে।
-
-    </blockquote>
-    </details>
-
-37. **Identify the word which is spelt incorrectly:** *[43rd BCS 2021-10-29]*  
-    (a) fluctuation  
-    (b) remission  
-    (c) ocassion  
-    (d) decision
-
-    answer: c — ocassion  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) ocassion।** শুদ্ধ বানান ‘occasion’; প্রদত্ত ‘ocassion’ ভুল।
-
-    </blockquote>
-    </details>
-
-38. **A speech full of too many words is-** *[43rd BCS 2021-10-29]*  
-    (a) a big speech  
-    (b) maiden speech  
-    (c) a verbose speech  
-    (d) an unimportant speech
-
-    answer: c — a verbose speech  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) a verbose speech।** অপ্রয়োজনীয় বেশি শব্দে ভরা বক্তৃতাকে ‘verbose speech’ বলে।
-
-    </blockquote>
-    </details>
-
-39. **What is the antonym for the word ‘deformation’?** *[43rd BCS 2021-10-29]*  
-    (a) distortion  
-    (b) contortion  
-    (c) wholeness  
-    (d) disfigurement
-
-    answer: c — wholeness  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) wholeness।** ‘deformation’ (বিকৃতি) শব্দের বিপরীত ‘wholeness’ (সম্পূর্ণতা)। (distortion/contortion/disfigurement সমার্থক।)
-
-    </blockquote>
-    </details>
-
-40. **Words inscribed on a tomb is an-** *[43rd BCS 2021-10-29]*  
-    (a) epitome  
-    (b) epithet  
-    (c) episode  
-    (d) epitaph
-
-    answer: d — epitaph  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) epitaph।** সমাধিফলকে উৎকীর্ণ লেখাকে ‘epitaph’ বলে।
-
-    </blockquote>
-    </details>
-
-41. **The word ‘to genuflect’ means-** *[43rd BCS 2021-10-29]*  
-    (a) to be genuine  
-    (b) to reflect  
-    (c) to bend the knee  
-    (d) to be flexible
-
-    answer: c — to bend the knee  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) to bend the knee।** ‘genuflect’ অর্থ (শ্রদ্ধা/উপাসনায়) হাঁটু গেড়ে নত হওয়া।
-
-    </blockquote>
-    </details>
-
-42. **Identify the correct synonym for the word ‘magnanimous’.** *[43rd BCS 2021-10-29]*  
-    (a) unkind  
-    (b) generous  
-    (c) revengeful  
-    (d) friendly
-
-    answer: b — generous  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) generous।** ‘magnanimous’ অর্থ উদার/মহানুভব, যার সমার্থক ‘generous’।
-
-    </blockquote>
-    </details>
-
-43. **To doctor an animal means:** *[42nd BCS (Special-Health) 2021-02-26]*  
-    (a) to treat it  
-    (b) to sterilize it  
-    (c) to poison it  
-    (d) to cure it
-
-    answer: b — to sterilize it  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) to sterilize it।** verb হিসেবে ‘to doctor an animal’ অর্থ প্রাণীটিকে বন্ধ্যা করা (sterilize/neuter)।
-
-    </blockquote>
-    </details>
-
-44. **What is the meaning of musk?** *[42nd BCS (Special-Health) 2021-02-26]*  
-    (a) a form of drama  
-    (b) a face cover  
-    (c) a substance used making perfume  
-    (d) a disguise
-
-    answer: c — a substance used making perfume  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) a substance used making perfume।** ‘musk’ (মৃগনাভি/কস্তুরী) সুগন্ধি তৈরিতে ব্যবহৃত একটি সুগন্ধ-দ্রব্য। (‘mask’— মুখোশ, ভিন্ন শব্দ।)
-
-    </blockquote>
-    </details>
-
-45. **অনুকম্পা শব্দের ইংরেজি কোনটি?** *[42nd BCS (Special-Health) 2021-02-26]*  
-    (a) Clemency  
-    (b) Enthral  
-    (c) Erudition  
-    (d) Fathom
-
-    answer: a — Clemency  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Clemency।** ‘অনুকম্পা’ (দয়া/করুণা) শব্দের ইংরেজি Clemency। (Erudition— পাণ্ডিত্য, Fathom— অনুধাবন করা।)
-
-    </blockquote>
-    </details>
-
-46. **Identify the correctly spelled one:** *[42nd BCS (Special-Health) 2021-02-26]*  
-    (a) Caesarean  
-    (b) caesarean  
-    (c) ciserian  
-    (d) scissorian
-
-    answer: a — Caesarean  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Caesarean।** শুদ্ধ বানান ‘Caesarean’ (বড় হাতের অক্ষরে শুরু)। বাকিগুলো ভুল/ছোট হাতের।
-
-    </blockquote>
-    </details>
-
-47. **What is the function of a topic sentence?** *[42nd BCS (Special-Health) 2021-02-26]*  
-    (a) to introduce the topic  
-    (b) to analyse the topic  
-    (c) to present the main idea  
-    (d) to expand the idea
-
-    answer: c — to present the main idea  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) to present the main idea।** অনুচ্ছেদের topic sentence অনুচ্ছেদের মূল ভাব/কেন্দ্রীয় ধারণা উপস্থাপন করে।
-
-    </blockquote>
-    </details>
-
-48. **Hasan has read most of the –––– of Shakespeare:** *[42nd BCS (Special-Health) 2021-02-26]*  
-    (a) poem  
-    (b) play  
-    (c) drama  
-    (d) works
-
-    answer: d — works  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) works।** একজন লেখকের সমগ্র রচনা বোঝাতে ‘works’ (বহুবচন) ব্যবহৃত হয়; ‘most of the works of Shakespeare’।
-
-    </blockquote>
-    </details>
-
-49. **কোন বানানটি শুদ্ধ?** *[41st BCS 2021-03-19]*  
-    (a) Incyclopedia  
-    (b) Encyclopedia  
-    (c) Enciclopadia  
-    (d) Encyclopedea
-
-    answer: b — Encyclopedia  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Encyclopedia।** শুদ্ধ বানান ‘Encyclopedia’ (বা Encyclopaedia)। বাকিগুলো ভুল।
-
-    </blockquote>
-    </details>
-
-50. **Choose the word opposite in meaning to ‘terse’:** *[41st BCS 2021-03-19]*  
-    (a) concise  
-    (b) detailed  
-    (c) expressive  
-    (d) descriptive
-
-    answer: b — detailed  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) detailed।** ‘terse’ অর্থ সংক্ষিপ্ত/স্বল্পভাষী; এর বিপরীত ‘detailed’ (বিস্তারিত)। (concise সমার্থক।)
-
-    </blockquote>
-    </details>
-
-51. **Identify the correct spelling:** *[41st BCS 2021-03-19]*  
-    (a) questionaire  
-    (b) questionoir  
-    (c) questionnaire  
-    (d) questionair
-
-    answer: c — questionnaire  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) questionnaire।** শুদ্ধ বানান ‘questionnaire’ (দুটি n)।
-
-    </blockquote>
-    </details>
-
-52. **One whose attitude is ‘eat, drink and be merry’ is-** *[41st BCS 2021-03-19]*  
-    (a) materialistic  
-    (b) epicurean  
-    (c) cynic  
-    (d) stoic
-
-    answer: b — epicurean  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) epicurean।** ভোগ-বিলাস ও ইন্দ্রিয়সুখে বিশ্বাসী ব্যক্তিকে ‘epicurean’ বলে। (stoic— সংযমী, cynic— নিন্দুক।)
-
-    </blockquote>
-    </details>
-
-53. **The word ‘sibling’ means –** *[40th BCS 2019-05-03]*  
-    (a) a brother  
-    (b) a sister  
-    (c) a brother or sister  
-    (d) an infant
-
-    answer: c — a brother or sister  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) a brother or sister।** ‘Sibling’ শব্দের অর্থ সহোদর— ভাই অথবা বোন, লিঙ্গনিরপেক্ষভাবে।
-
-    </blockquote>
-    </details>
-
-54. **Identify the word which is spelt incorrectly :** *[40th BCS 2019-05-03]*  
-    (a) Consciencious  
-    (b) Perseverance  
-    (c) Convalescence  
-    (d) Maintenance
-
-    answer: a — Consciencious  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Consciencious।** শুদ্ধ বানান ‘Conscientious’ (বিবেকবান/যত্নশীল)। বাকি তিনটি শব্দের বানান শুদ্ধ।
-
-    </blockquote>
-    </details>
-
-55. **‘You look terrific in that dress!’ The word ‘terrific' in the above sentence means-** *[40th BCS 2019-05-03]*  
-    (a) excellent  
-    (b) funny  
-    (c) very ugly  
-    (d) horrible
-
-    answer: a — excellent  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) excellent।** কথ্য ইংরেজিতে প্রশংসাসূচক ‘terrific’ অর্থ চমৎকার/দারুণ। (মূল অর্থ ‘ভীতিজনক’ হলেও এখানে ইতিবাচক।)
-
-    </blockquote>
-    </details>
-
-56. **Someone who is capricious is–** *[40th BCS 2019-05-03]*  
-    (a) easily irritated  
-    (b) wise and willing to cooperate  
-    (c) exceedingly conceited and arrogant  
-    (d) known for sudden changes in attitude or behaviour
-
-    answer: d — known for sudden changes in attitude or behaviour  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d)।** ‘Capricious’ অর্থ খেয়ালি— হঠাৎ হঠাৎ মেজাজ বা আচরণ পাল্টে যায় এমন।
-
-    </blockquote>
-    </details>
-
-57. **Which one of the following words is masculine?** *[40th BCS 2019-05-03]*  
-    (a) Mare  
-    (b) Lad  
-    (c) Pillow  
-    (d) Pony
-
-    answer: b — Lad  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Lad।** ‘Lad’ অর্থ কিশোর/বালক— পুরুষবাচক। (Mare=স্ত্রী ঘোড়া; Pillow ও Pony ক্লীব/সাধারণ লিঙ্গ।)
-
-    </blockquote>
-    </details>
-
-58. **A man whose wife has died is called a/an –** *[40th BCS 2019-05-03]*  
-    (a) Widow  
-    (b) Widower  
-    (c) Spinster  
-    (d) Bachelor
-
-    answer: b — Widower  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Widower।** যে পুরুষের স্ত্রী মারা গেছেন তিনি ‘Widower’ (বিপত্নীক); নারীর ক্ষেত্রে ‘Widow’ (বিধবা)।
-
-    </blockquote>
-    </details>
-
-59. **Which word is similar to ‘appal’?** *[40th BCS 2019-05-03]*  
-    (a) deceive  
-    (b) confuse  
-    (c) dismay  
-    (d) solicit
-
-    answer: c — dismay  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) dismay।** ‘Appal’ অর্থ আতঙ্কিত/হতভম্ব করা, যার কাছাকাছি সমার্থক ‘dismay’ (হতাশ/বিহ্বল করা)।
-
-    </blockquote>
-    </details>
-
-60. **Which word means the opposite of ‘dearth’?** *[40th BCS 2019-05-03]*  
-    (a) lack  
-    (b) abundance  
-    (c) poverty  
-    (d) shortage
-
-    answer: b — abundance  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) abundance।** ‘Dearth’ অর্থ অভাব/স্বল্পতা; এর বিপরীত ‘abundance’ (প্রাচুর্য)। বাকিগুলো প্রায় সমার্থক।
-
-    </blockquote>
-    </details>
-
-61. **An extra message added at the end of a letter after it is signed is called-** *[40th BCS 2019-05-03]*  
-    (a) Corrigendum  
-    (b) Postscript  
-    (c) NB  
-    (d) RSVP
-
-    answer: b — Postscript  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Postscript।** স্বাক্ষরের পর চিঠির শেষে যোগ করা বাড়তি বার্তাকে ‘Postscript’ (P.S.) বলা হয়।
-
-    </blockquote>
-    </details>
-
-62. **A person who believes that laws and governments are not necessary is known as–** *[39th BCS 2018-08-03]*  
-    (a) a militant  
-    (b) an anarchist  
-    (c) a terrorist  
-    (d) an extremist
-
-    answer: b — an anarchist  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) an anarchist।** যিনি আইন ও সরকারকে অপ্রয়োজনীয় মনে করেন এবং রাষ্ট্রহীনতায় বিশ্বাস করেন তিনি ‘anarchist’ (নৈরাজ্যবাদী)।
-
-    </blockquote>
-    </details>
-
-63. **The word ‘florid’ indicates-** *[39th BCS 2018-08-03]*  
-    (a) flour  
-    (b) foliage  
-    (c) floor  
-    (d) flower
-
-    answer: d — flower  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) flower।** ‘Florid’ শব্দটি ল্যাটিন ‘flos/floris’ (ফুল) থেকে উদ্ভূত; অর্থ ফুলেল/রঙচঙে/রক্তিম।
-
-    </blockquote>
-    </details>
-
-64. **Cricket is a kind of play. It is also a kind of -** *[39th BCS 2018-08-03]*  
-    (a) insect  
-    (b) food  
-    (c) bird  
-    (d) flower
-
-    answer: a — insect  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) insect।** ‘Cricket’ শব্দের একটি অর্থ খেলা, আরেকটি অর্থ ঝিঁঝিঁ পোকা (একটি পতঙ্গ)।
-
-    </blockquote>
-    </details>
-
-65. **A soporific speech is likely to–** *[39th BCS 2018-08-03]*  
-    (a) be incomprehensible  
-    (b) appeal primarily to emotions  
-    (c) put one to sleep  
-    (d) stimulate action
-
-    answer: c — put one to sleep  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) put one to sleep।** ‘Soporific’ অর্থ ঘুম-উদ্রেককারী; এমন বক্তৃতা শ্রোতাকে ঘুম পাড়িয়ে দেওয়ার মতো একঘেয়ে।
-
-    </blockquote>
-    </details>
-
-66. **Select the word with right spelling-** *[39th BCS 2018-08-03]*  
-    (a) Schizophrenia  
-    (b) Seizophrania  
-    (c) Scizophrenia  
-    (d) Schizophrania
-
-    answer: a — Schizophrenia  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Schizophrenia।** মানসিক রোগ ‘Schizophrenia’-র শুদ্ধ বানান; বাকিগুলো ভুল।
-
-    </blockquote>
-    </details>
-
-67. **Love for the whole world is called-** *[39th BCS 2018-08-03]*  
-    (a) philanthropy  
-    (b) misogyny  
-    (c) benevolence  
-    (d) misanthropy
-
-    answer: a — philanthropy  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) philanthropy।** ‘Philanthropy’ অর্থ মানবপ্রেম/গোটা বিশ্বের প্রতি ভালোবাসা ও কল্যাণকামিতা। (misanthropy=মানববিদ্বেষ, misogyny=নারীবিদ্বেষ।)
-
-    </blockquote>
-    </details>
-
-68. **When we want to mean a government by the richest class we use the term-** *[39th BCS 2018-08-03]*  
-    (a) Oligarchy  
-    (b) Plutocracy  
-    (c) Cryptocracy  
-    (d) Aristocracy
-
-    answer: b — Plutocracy  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Plutocracy।** ধনিক শ্রেণির শাসনকে ‘Plutocracy’ বলে। (Oligarchy=গুটিকয়েকের শাসন, Aristocracy=অভিজাততন্ত্র।)
-
-    </blockquote>
-    </details>
-
-69. **Hospitals __ the sick.** *[39th BCS 2018-08-03]*  
-    (a) operate  
-    (b) treat  
-    (c) admit  
-    (d) nurse
-
-    answer: b — treat  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) treat।** ‘Hospitals treat the sick’— হাসপাতাল রোগীদের চিকিৎসা করে; বাক্যের সাধারণ অর্থে ‘treat’ সবচেয়ে উপযুক্ত।
-
-    </blockquote>
-    </details>
-
-70. **The world ‘culinary’ is related to** *[39th BCS 2018-08-03]*  
-    (a) printing  
-    (b) cooking  
-    (c) dress  
-    (d) musical instruments
-
-    answer: b — cooking  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) cooking।** ‘Culinary’ অর্থ রান্না/রন্ধন-সংক্রান্ত।
-
-    </blockquote>
-    </details>
-
-71. **‘Panacea’ means-** *[39th BCS 2018-08-03]*  
-    (a) Cure-all  
-    (b) Pancreatic  
-    (c) Widespread disease  
-    (d) Gland
-
-    answer: a — Cure-all  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Cure-all।** ‘Panacea’ অর্থ সর্বরোগহর ঔষধ— সব সমস্যার সমাধান।
-
-    </blockquote>
-    </details>
-
-72. **কোন শব্দযুগলটি ভিন্ন?** *[39th BCS 2018-08-03]*  
-    (a) False, True  
-    (b) Sharp, Blunt  
-    (c) Love, Affection  
-    (d) Abundance, Scarcity
-
-    answer: c — Love, Affection  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Love, Affection।** এই জোড়াটি সমার্থক; বাকি তিনটি জোড়া বিপরীতার্থক (antonym)। তাই ‘Love, Affection’ ভিন্ন।
-
-    </blockquote>
-    </details>
-
-73. **Which of the following words has been formed with a prefix?** *[39th BCS 2018-08-03]*  
-    (a) Amoral  
-    (b) Authentic  
-    (c) Amnesia  
-    (d) Aspersions
-
-    answer: a — Amoral  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Amoral।** ‘a-’ একটি নঞর্থক prefix (নেই/বিহীন অর্থে); ‘a + moral = Amoral’ (নীতিনিরপেক্ষ)। বাকিগুলোতে ‘a’ শব্দের অবিচ্ছেদ্য অংশ।
-
-    </blockquote>
-    </details>
-
-74. **লেফটেন্যান্ট জেনারেল শব্দের সঠিক ইংরেজি বানান কোনটি?** *[39th BCS 2018-08-03]*  
-    (a) Lieaftenant  
-    (b) Leaftenant  
-    (c) Leiftenant  
-    (d) Lieutenant
-
-    answer: d — Lieutenant  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Lieutenant।** ‘Lieutenant’-এর শুদ্ধ বানান; বাকিগুলো ভুল।
-
-    </blockquote>
-    </details>
-
-75. **‘Geriatrics’ is the branch of medicine concerned with the diseases and care of-** *[39th BCS 2018-08-03]*  
-    (a) newly-weds  
-    (b) old women  
-    (c) newborn babies  
-    (d) old people
-
-    answer: d — old people  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) old people।** ‘Geriatrics’ হলো বৃদ্ধদের রোগ ও সেবা-সংক্রান্ত চিকিৎসাশাস্ত্রের শাখা। (নবজাতক নিয়ে Pediatrics।)
-
-    </blockquote>
-    </details>
-
-## Parts of Speech (73)
-
-76. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
-    (a) sleep  
-    (b) arrive  
-    (c) break  
-    (d) die
-
-    answer: c — break  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) break।** ‘break’ object ছাড়া intransitive — *The glass broke*; আবার object নিয়ে transitive — *He broke the glass*। sleep, arrive, die সাধারণত কেবল intransitive (object নেয় না)।
-
-    </blockquote>
-    </details>
-
-77. **Which one is a coordinating conjunction?** *[50th BCS 2026-01-30]*  
-    (a) since  
-    (b) lest  
-    (c) as  
-    (d) so
-
-    answer: d — so  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) so।** Coordinating conjunction মনে রাখার কৌশল — **FANBOYS**: For, And, Nor, But, Or, Yet, So। তাই ‘so’ coordinating। since, lest, as — subordinating conjunction।
-
-    </blockquote>
-    </details>
-
-78. **Identify the sentence where ‘up’ functions as a noun-** *[50th BCS 2026-01-30]*  
-    (a) He turned the volume up  
-    (b) Business confidence is on the up  
-    (c) We live just up the road  
-    (d) Our system should be up by afternoon
-
-    answer: b — Business confidence is on the up  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Business confidence is on the up।** এখানে ‘the up’ একটি noun phrase (ঊর্ধ্বগতি), তাই ‘up’ noun। (a)-তে up adverb (turn…up), (c)-তে preposition (up the road), (d)-তে predicate adjective।
-
-    </blockquote>
-    </details>
-
-79. **You will need a variety of skills, including leadership, endurance etc. ‘In this sentence the word including’ is a -** *[50th BCS 2026-01-30]*  
-    (a) conjunction  
-    (b) gerund  
-    (c) participle  
-    (d) preposition
-
-    answer: d — preposition  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) preposition।** ‘including + noun’ গঠনে ‘including’ উদাহরণ/অন্তর্ভুক্তি বোঝাতে preposition-এর মতো কাজ করে (দুটি clause যুক্ত করছে না বলে conjunction নয়; noun নয় বলে gerund নয়)।
-
-    </blockquote>
-    </details>
-
-80. **‘It is no good falling in love at first sight’. Here the word “falling” is a/an-** *[50th BCS 2026-01-30]*  
-    (a) participle  
-    (b) infinitive  
-    (c) gerund  
-    (d) verbal noun
-
-    answer: c — gerund  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) gerund।** ‘falling’ (verb + ing) এখানে noun-এর ভূমিকায় (কাজ/ধারণা) বসেছে, তাই gerund। participle হলে কোনো noun-কে modify করত (falling leaves); infinitive হলে ‘to fall’ হতো।
-
-    </blockquote>
-    </details>
-
-81. **‘They talked about going on a vacation’. Here ‘going’ is a/an-** *[49th BCS 2025-10-10]*  
-    (a) participle  
-    (b) infinitive  
-    (c) verbal noun  
-    (d) gerund
-
-    answer: d — gerund  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) gerund।** কোনো verb-এর সাথে -ing যুক্ত হয়ে যখন তা noun-এর কাজ করে এবং preposition-এর object হয়, তখন সেটি gerund। এখানে preposition ‘about’-এর object হিসেবে ‘going’ বসেছে, তাই এটি gerund।
-
-    মনে রাখুন: about/of/in/on প্রভৃতি preposition-এর পরে verb+ing সাধারণত gerund হয়; তবে এগুলো adverb হিসেবে কাজ করলে পরের verb+ing হয় present participle।
-
-    </blockquote>
-    </details>
-
-82. **Which gender is the noun ‘neighbour’?** *[49th BCS 2025-10-10]*  
-    (a) Masculin  
-    (b) Feminine  
-    (c) Neuter  
-    (d) Common
-
-    answer: d — Common  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Common।** যে noun দিয়ে পুরুষ ও স্ত্রী উভয়কেই বোঝানো যায় তাকে Common Gender বলে। ‘neighbour’ (প্রতিবেশী) পুরুষ বা নারী— যে কেউ হতে পারে, তাই এটি Common Gender।
-
-    অনুরূপ উদাহরণ: student, friend, teacher, baby, parent।
-
-    </blockquote>
-    </details>
-
-83. **‘Someone sneezed loudly at the back of the hall.’ In this sentence the verb ‘sneezed’ is -** *[49th BCS 2025-10-10]*  
-    (a) causative  
-    (b) intransitive  
-    (c) transitive  
-    (d) factitive
-
-    answer: b — intransitive  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) intransitive।** যে verb-এর অর্থ পূর্ণ করতে object লাগে না, তাকে intransitive verb বলে। ‘sneezed’ (হাঁচি দেওয়া) ক্রিয়ার কোনো object নেই— বাক্যটি object ছাড়াই সম্পূর্ণ অর্থবহ, তাই এটি intransitive।
-
-    তুলনায় transitive verb-এর object লাগে (যেমন: He kicked the ball)।
-
-    </blockquote>
-    </details>
-
-84. **Identify the word that can be used as both singular and plural-** *[49th BCS 2025-10-10]*  
-    (a) light  
-    (b) shot  
-    (c) criterion  
-    (d) cannon
-
-    answer: d — cannon  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) cannon।** ‘cannon’ (কামান) শব্দটি একবচন ও বহুবচন উভয় অর্থেই একই রূপে ব্যবহৃত হতে পারে— যেমন: The cannon was fired (একবচন); Five cannon were lined up (বহুবচন)।
-
-    কেন বাকিগুলো নয়: criterion-এর বহুবচন criteria; light ও shot-এর আলাদা বহুবচন রূপ (lights/shots) আছে।
-
-    </blockquote>
-    </details>
-
-85. **After lunch we went for a leisurely stroll Here ‘leisurely’ is a /an-** *[49th BCS 2025-10-10]*  
+10. **After lunch we went for a leisurely stroll Here ‘leisurely’ is a /an-** *[49th BCS 2025-10-10]*  
     (a) adverb  
     (b) adjective  
     (c) noun  
@@ -1479,7 +196,7 @@
     </blockquote>
     </details>
 
-86. **Select the sentence in which ‘better’ is an adverb-** *[49th BCS 2025-10-10]*  
+11. **Select the sentence in which ‘better’ is an adverb-** *[49th BCS 2025-10-10]*  
     (a) We’re helping for better weather tomorrow  
     (b) Sound travels better in water than in air  
     (c) It’s hard to decide which one is better  
@@ -1498,7 +215,7 @@
     </blockquote>
     </details>
 
-87. **Which sentence is correct?** *[49th BCS 2025-10-10]*  
+12. **Which sentence is correct?** *[49th BCS 2025-10-10]*  
     (a) The picture was hanged on the wall  
     (b) The picture was hung on the wall  
     (c) The picture was hunged on the wall  
@@ -1517,7 +234,7 @@
     </blockquote>
     </details>
 
-88. **Choose the correct sentence.** *[48th BCS 2025-07-18]*  
+13. **Choose the correct sentence.** *[48th BCS 2025-07-18]*  
     (a) He resembles like his father.  
     (b) He resembles with his father.  
     (c) He resembles his father.  
@@ -1534,7 +251,7 @@
     </blockquote>
     </details>
 
-89. **She works hard. What part of speech is the underlined word?** *[48th BCS 2025-07-18]*  
+14. **She works hard. What part of speech is the underlined word?** *[48th BCS 2025-07-18]*  
     (a) Adjective  
     (b) Adverb  
     (c) Verb  
@@ -1551,7 +268,7 @@
     </blockquote>
     </details>
 
-90. **He as well as his parents ____ spending vacation abroad.** *[48th BCS 2025-07-18]*  
+15. **He as well as his parents ____ spending vacation abroad.** *[48th BCS 2025-07-18]*  
     (a) are  
     (b) is  
     (c) will  
@@ -1568,7 +285,7 @@
     </blockquote>
     </details>
 
-91. **These books ___ me.** *[48th BCS 2025-07-18]*  
+16. **These books ___ me.** *[48th BCS 2025-07-18]*  
     (a) belongs to  
     (b) belong to  
     (c) are belonged by  
@@ -1585,7 +302,7 @@
     </blockquote>
     </details>
 
-92. **_____ others is a great deed.** *[48th BCS 2025-07-18]*  
+17. **_____ others is a great deed.** *[48th BCS 2025-07-18]*  
     (a) To help  
     (b) Help  
     (c) To helping  
@@ -1602,7 +319,7 @@
     </blockquote>
     </details>
 
-93. **I love reading books and ___ football.** *[48th BCS 2025-07-18]*  
+18. **I love reading books and ___ football.** *[48th BCS 2025-07-18]*  
     (a) to play  
     (b) play  
     (c) playing  
@@ -1619,7 +336,7 @@
     </blockquote>
     </details>
 
-94. **Choose the correct sentecnce.** *[48th BCS 2025-07-18]*  
+19. **Choose the correct sentecnce.** *[48th BCS 2025-07-18]*  
     (a) Where have you born?  
     (b) Where are you born?  
     (c) Where were you born  
@@ -1636,7 +353,7 @@
     </blockquote>
     </details>
 
-95. **Which one has the identical singular and plural form?** *[47th BCS 2025-09-19]*  
+20. **Which one has the identical singular and plural form?** *[47th BCS 2025-09-19]*  
     (a) Memorandum  
     (b) Stimulus  
     (c) Dice  
@@ -1653,7 +370,7 @@
     </blockquote>
     </details>
 
-96. **Select the sentence in which ‘fast’ is an adverb:** *[47th BCS 2025-09-19]*  
+21. **Select the sentence in which ‘fast’ is an adverb:** *[47th BCS 2025-09-19]*  
     (a) Don’t drive so fast!  
     (b) Technology is expanding at a fast pace.  
     (c) Muslims fast during Ramadan.  
@@ -1670,7 +387,7 @@
     </blockquote>
     </details>
 
-97. **‘It was a cowardly attack on a defenceless man.’ Here ‘cowardly’ is/an _____.** *[47th BCS 2025-09-19]*  
+22. **‘It was a cowardly attack on a defenceless man.’ Here ‘cowardly’ is/an _____.** *[47th BCS 2025-09-19]*  
     (a) adverb  
     (b) adjective  
     (c) noun  
@@ -1687,7 +404,7 @@
     </blockquote>
     </details>
 
-98. **‘Ihana sleeps only for four hours a night.’ In this sentence the verb ‘sleeps’ is____.** *[47th BCS 2025-09-19]*  
+23. **‘Ihana sleeps only for four hours a night.’ In this sentence the verb ‘sleeps’ is____.** *[47th BCS 2025-09-19]*  
     (a) causative  
     (b) intransitive  
     (c) transitive  
@@ -1704,7 +421,7 @@
     </blockquote>
     </details>
 
-99. **‘He started teaching Hamlet.’ Here ‘teaching’ is a/an-** *[47th BCS 2025-09-19]*  
+24. **‘He started teaching Hamlet.’ Here ‘teaching’ is a/an-** *[47th BCS 2025-09-19]*  
     (a) participle  
     (b) infinitive  
     (c) verbal noun  
@@ -1721,842 +438,2346 @@
     </blockquote>
     </details>
 
-100. **Which gender is the word ‘sibling’?** *[47th BCS 2025-09-19]*  
-     (a) Masculine  
-     (b) Feminine  
-     (c) Neuter  
-     (d) Common
+25. **Which gender is the word ‘sibling’?** *[47th BCS 2025-09-19]*  
+    (a) Masculine  
+    (b) Feminine  
+    (c) Neuter  
+    (d) Common
 
-     answer: d — Common  
+    answer: d — Common  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Common।** ‘sibling’ (ভাই বা বোন) পুরুষ ও স্ত্রী উভয়কেই বোঝায়, তাই Common Gender।
+
+    </blockquote>
+    </details>
+
+26. **The prefix ‘non’ can be added to____.** *[47th BCS 2025-09-19]*  
+    (a) office  
+    (b) regular  
+    (c) partisan  
+    (d) obey
+
+    answer: c — partisan  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) partisan।** ‘non-’ উপসর্গ যোগে ‘nonpartisan’ (নিরপেক্ষ) শুদ্ধ শব্দ গঠিত হয়। (regular-এ সাধারণত ‘ir-’, obey-তে ‘dis-’ ইত্যাদি বসে।)
+
+    </blockquote>
+    </details>
+
+27. **Which sentence is correct?** *[47th BCS 2025-09-19]*  
+    (a) One of my sisters are a nurse.  
+    (b) One of my sister is a nurse.  
+    (c) One of my sisters is a nurse.  
+    (d) One of my sister’s are a nurse.
+
+    answer: c — One of my sisters is a nurse.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) One of my sisters is a nurse.** ‘One of + plural noun (sisters)’ গঠনে মূল subject ‘One’ (singular), তাই verb singular ‘is’ হবে।
+
+    </blockquote>
+    </details>
+
+28. **Select the right determiner: ‘She works as ____ FBI analyst.’** *[47th BCS 2025-09-19]*  
+    (a) a  
+    (b) an  
+    (c) the  
+    (d) none of the above
+
+    answer: b — an  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) an।** ‘FBI’-এর উচ্চারণ শুরু হয় স্বরধ্বনি ‘এফ’ (/ef/) দিয়ে, তাই আগে ‘an’ বসে— an FBI analyst। (বানান নয়, উচ্চারণই a/an নির্ধারণ করে।)
+
+    </blockquote>
+    </details>
+
+29. **‘We met Medha carrying a bouquet of red roses.’ Here ‘carrying’ is a/an ____.** *[47th BCS 2025-09-19]*  
+    (a) gerund  
+    (b) infinitive  
+    (c) verbal noun  
+    (d) participle
+
+    answer: d — participle  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) participle।** এখানে ‘carrying’ noun ‘Medha’-কে বিশেষিত করছে (কে বহন করছিল), তাই এটি present participle (adjective-এর মতো কাজ করছে, noun-এর মতো নয়)।
+
+    </blockquote>
+    </details>
+
+30. **Which of the following words can be used as a verb?** *[46th BCS 2024-04-26]*  
+    (a) mobile  
+    (b) sugar  
+    (c) media  
+    (d) sand
+
+    answer: d — sand  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) sand।** ‘sand’ noun ছাড়াও verb হিসেবে ব্যবহৃত হয়— অর্থ ঘষে মসৃণ করা (যেমন: to sand the wood)। mobile ও media সাধারণত verb নয়।
+
+    </blockquote>
+    </details>
+
+31. **In which sentence ‘Like’ is used as a preposition?** *[46th BCS 2024-04-26]*  
+    (a) He likes to eat fish  
+    (b) he laughs like his father does  
+    (c) He climed the tree like a cat  
+    (d) Like minded people are necessary to start a business
+
+    answer: c — He climed the tree like a cat  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) He climbed the tree like a cat।** এখানে ‘like’ noun ‘a cat’-এর আগে বসে তুলনা বোঝাচ্ছে (বিড়ালের মতো), তাই preposition। (a)-তে verb, (b)-তে conjunction (like + clause), (d)-তে adjective (like-minded)।
+
+    </blockquote>
+    </details>
+
+32. **He died following the incident. The underlined word (following) is a/an–** *[46th BCS 2024-04-26]*  
+    (a) adjective  
+    (b) adverb  
+    (c) noun  
+    (d) preposition
+
+    answer: d — preposition  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) preposition।** এখানে ‘following’ noun ‘the incident’-এর আগে বসে ‘পরে/অনুসরণ করে’ অর্থে সম্পর্ক বোঝাচ্ছে, তাই এটি preposition (= after)।
+
+    </blockquote>
+    </details>
+
+33. **Writing a diary is a very good practice to develop the writing skill. The underlined word (Writing a diary) is a/an--** *[46th BCS 2024-04-26]*  
+    (a) noun phrase  
+    (b) verbal phrase  
+    (c) adjective phrase  
+    (d) adverbial phrase
+
+    answer: a — noun phrase  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) noun phrase।** ‘Writing a diary’ পুরো অংশটি বাক্যের subject হিসেবে noun-এর কাজ করছে (gerund phrase), তাই এটি noun phrase।
+
+    </blockquote>
+    </details>
+
+34. **Fill in the blank with the correct word. ______ he lay on the ground groaning** *[46th BCS 2024-04-26]*  
+    (a) Injured  
+    (b) Injuring  
+    (c) having injured  
+    (d) Be injured
+
+    answer: a — Injured  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Injured।** past participle ‘Injured’ দিয়ে বাক্য শুরু করলে তা subject ‘he’-কে বিশেষিত করে (= As he was injured)— ‘Injured, he lay on the ground groaning’। এটি participle phrase গঠন।
+
+    </blockquote>
+    </details>
+
+35. **She insisted on ––– leaving the house.** *[45th BCS 2023-05-19]*  
+    (a) he  
+    (b) him  
+    (c) himself  
+    (d) his
+
+    answer: d — his  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) his।** Preposition (on)-এর পরে gerund (leaving) থাকলে তার কর্তা possessive form-এ বসে— তাই ‘his leaving’ সঠিক।
+
+    </blockquote>
+    </details>
+
+36. **Choose the right form of verb: The boy (to lie) on the floor yesterday.** *[45th BCS 2023-05-19]*  
+    (a) lies  
+    (b) lied  
+    (c) lay  
+    (d) layed
+
+    answer: c — lay  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) lay।** ‘lie’ (শোয়া) অকর্মক ক্রিয়ার past form ‘lay’। ‘yesterday’ থাকায় past tense দরকার— তাই ‘lay’। (‘lied’ হলো মিথ্যা বলার past।)
+
+    </blockquote>
+    </details>
+
+37. **Choose the correct sentence:** *[45th BCS 2023-05-19]*  
+    (a) He discussed the matter.  
+    (b) He discussed about the mater.  
+    (c) He discussed on the matter.  
+    (d) None of the above.
+
+    answer: a — He discussed the matter.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) He discussed the matter.** ‘discuss’ একটি সকর্মক (transitive) ক্রিয়া— এর পরে সরাসরি object বসে, কোনো preposition (about/on) লাগে না।
+
+    </blockquote>
+    </details>
+
+38. **‘He could not win but learnt a lot’ Which part of speech is the word ‘but’?** *[44th BCS 2022-05-27]*  
+    (a) an adverb  
+    (b) a verb  
+    (c) an adjective  
+    (d) a conjunction
+
+    answer: d — a conjunction  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) a conjunction।** এখানে ‘but’ দুটি clause-কে যুক্ত করছে, তাই এটি সংযোজক অব্যয় (conjunction)।
+
+    </blockquote>
+    </details>
+
+39. **What is the plural form of ‘sheep’?** *[44th BCS 2022-05-27]*  
+    (a) sheeps  
+    (b) sheep  
+    (c) shepes  
+    (d) sheepses
+
+    answer: b — sheep  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) sheep।** ‘sheep’ শব্দের একবচন ও বহুবচন অভিন্ন— বহুবচনেও ‘sheep’।
+
+    </blockquote>
+    </details>
+
+40. **What is the verb form of the word ‘ability’?** *[44th BCS 2022-05-27]*  
+    (a) capable  
+    (b) inability  
+    (c) enable  
+    (d) unable
+
+    answer: c — enable  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) enable।** ‘ability’ (বিশেষ্য)-এর ক্রিয়ারূপ ‘enable’ (সক্ষম করা)। (capable/unable বিশেষণ, inability বিশেষ্য।)
+
+    </blockquote>
+    </details>
+
+41. **What kind of noun is ‘river’?** *[44th BCS 2022-05-27]*  
+    (a) Material  
+    (b) Collective  
+    (c) Proper  
+    (d) Common
+
+    answer: d — Common  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Common।** ‘river’ একটি জাতিবাচক বিশেষ্য (common noun)— যা সব নদীকে বোঝায়।
+
+    </blockquote>
+    </details>
+
+42. **The Word ‘vital’ is a/an-** *[44th BCS 2022-05-27]*  
+    (a) noun  
+    (b) adverb  
+    (c) adjective  
+    (d) verb
+
+    answer: c — adjective  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) adjective।** ‘vital’ (অত্যাবশ্যক/অত্যন্ত জরুরি) একটি বিশেষণ (adjective)।
+
+    </blockquote>
+    </details>
+
+43. **Which gender is the word ‘orphan’?** *[43rd BCS 2021-10-29]*  
+    (a) neuter  
+    (b) feminine  
+    (c) common  
+    (d) masculine
+
+    answer: c — common  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) common।** ‘orphan’ (এতিম) ছেলে ও মেয়ে উভয়কেই বোঝাতে পারে, তাই এটি common gender।
+
+    </blockquote>
+    </details>
+
+44. **What is the noun form of the word ‘laugh’?** *[43rd BCS 2021-10-29]*  
+    (a) laughing  
+    (b) laughable  
+    (c) laughter  
+    (d) laughingly
+
+    answer: c — laughter  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) laughter।** ‘laugh’-এর বিশেষ্য রূপ ‘laughter’ (হাসি)।
+
+    </blockquote>
+    </details>
+
+45. **‘A herd of cattle is passing’ The underlined word is a/an-** *[43rd BCS 2021-10-29]*  
+    (a) adverb  
+    (b) adjective  
+    (c) collective noun  
+    (d) abstract noun
+
+    answer: c — collective noun  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) collective noun।** ‘herd’ (পাল) একটি সমষ্টিবাচক বিশেষ্য (collective noun)।
+
+    </blockquote>
+    </details>
+
+46. **What is the adjective form of the word ‘people’?** *[43rd BCS 2021-10-29]*  
+    (a) populous  
+    (b) popular  
+    (c) popularity  
+    (d) popularize
+
+    answer: a — populous  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) populous।** ‘people’-এর বিশেষণ রূপ ‘populous’ (জনবহুল)। (popularity বিশেষ্য, popularize ক্রিয়া।)
+
+    </blockquote>
+    </details>
+
+47. **‘He contemplated marrying his cousin.’ Here ‘marrying’ is a/an-** *[43rd BCS 2021-10-29]*  
+    (a) present participle  
+    (b) gerund  
+    (c) verb  
+    (d) infinitive
+
+    answer: b — gerund  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) gerund।** এখানে ‘marrying’ ক্রিয়া ‘contemplated’-এর object হিসেবে বিশেষ্যের কাজ করছে, তাই এটি gerund।
+
+    </blockquote>
+    </details>
+
+48. **Identify the word that remains same in plural form:** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) deer  
+    (b) horse  
+    (c) elephant  
+    (d) tiger
+
+    answer: a — deer  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) deer।** ‘deer’ শব্দের একবচন ও বহুবচন অভিন্ন (one deer, many deer)।
+
+    </blockquote>
+    </details>
+
+49. **Which word is correct?** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) Furnitures  
+    (b) Informations  
+    (c) Sceneries  
+    (d) Proceeds
+
+    answer: d — Proceeds  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Proceeds।** furniture, information, scenery অগণনীয় (plural হয় না)। ‘proceeds’ (আয়) শব্দটি সঠিক ও বহুবচন রূপে ব্যবহৃত হয়।
+
+    </blockquote>
+    </details>
+
+50. **The word “flying” in the sentence “Look at the flying bird” is a:** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) gerund  
+    (b) participle  
+    (c) verbal noun  
+    (d) gerundial infinitive
+
+    answer: b — participle  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) participle।** এখানে ‘flying’ বিশেষ্য ‘bird’-কে বিশেষিত করছে, অর্থাৎ এটি present participle (বিশেষণের কাজ করছে)।
+
+    </blockquote>
+    </details>
+
+51. **Identify the determiner in the sentence “Bring me that book”** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) bring  
+    (b) me  
+    (c) that  
+    (d) book
+
+    answer: c — that  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) that।** ‘that’ এখানে বিশেষ্য ‘book’-কে নির্দিষ্ট করছে, তাই এটি determiner (demonstrative)।
+
+    </blockquote>
+    </details>
+
+52. **Go and catch the falling star. Here the “falling” is-** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) an adverb  
+    (b) a preposition  
+    (c) an adjective  
+    (d) a verb
+
+    answer: c — an adjective  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) an adjective।** ‘falling’ এখানে ‘star’ বিশেষ্যকে বিশেষিত করছে (present participle বিশেষণরূপে), তাই adjective হিসেবে কাজ করছে।
+
+    </blockquote>
+    </details>
+
+53. **Fill in the gap with the correct form of verb : The police ____ informed yesterday:** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) is  
+    (b) are  
+    (c) was  
+    (d) were
+
+    answer: d — were  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) were।** ‘police’ সবসময় বহুবচন হিসেবে গণ্য; অতীতকাল হওয়ায় ‘were informed’।
+
+    </blockquote>
+    </details>
+
+54. **Liza had given me two:** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) pair of jean  
+    (b) pairs of jean  
+    (c) pair of jeans  
+    (d) pairs of jeans
+
+    answer: d — pairs of jeans  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) pairs of jeans।** ‘jeans’ সবসময় বহুবচন; একাধিক বোঝাতে ‘pairs of jeans’।
+
+    </blockquote>
+    </details>
+
+55. **Identify the word that can be used as both singular and plural:** *[41st BCS 2021-03-19]*  
+    (a) wood  
+    (b) issue  
+    (c) fish  
+    (d) light
+
+    answer: c — fish  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) fish।** ‘fish’ একবচন ও বহুবচন উভয় অর্থে একই রূপে ব্যবহৃত হতে পারে (one fish, many fish)।
+
+    </blockquote>
+    </details>
+
+56. **‘The old man was tired of walking.’ Here ‘walking’ is a/an-** *[41st BCS 2021-03-19]*  
+    (a) present participle  
+    (b) adjective  
+    (c) common noun  
+    (d) gerund
+
+    answer: d — gerund  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) gerund।** preposition ‘of’-এর পরে ‘walking’ বিশেষ্যের কাজ করছে, তাই এটি gerund।
+
+    </blockquote>
+    </details>
+
+57. **‘I will not let you go.’ In this sentence ‘go’ is a/an-** *[41st BCS 2021-03-19]*  
+    (a) infinitive  
+    (b) gerund  
+    (c) participle  
+    (d) verbal noun
+
+    answer: a — infinitive  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) infinitive।** ‘let’-এর পরে ‘to’ ছাড়া মূল ক্রিয়া বসে— এটি bare infinitive (‘go’)।
+
+    </blockquote>
+    </details>
+
+58. **‘Come on, it’s time to go home.’ Here ‘home’ is a/an-** *[41st BCS 2021-03-19]*  
+    (a) noun  
+    (b) verb  
+    (c) adjective  
+    (d) adverb
+
+    answer: d — adverb  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) adverb।** ‘go home’-এ ‘home’ ক্রিয়া ‘go’-কে সংশোধন করছে (কোথায় যাওয়া), তাই এটি adverb।
+
+    </blockquote>
+    </details>
+
+59. **‘Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.’ In this sentence the verb ‘arrived’ is-** *[41st BCS 2021-03-19]*  
+    (a) intransitive  
+    (b) transitive  
+    (c) causative  
+    (d) defective
+
+    answer: a — intransitive  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) intransitive।** ‘arrived’-এর কোনো object নেই, এটি নিজে নিজেই অর্থ সম্পূর্ণ করছে— তাই অকর্মক (intransitive) ক্রিয়া।
+
+    </blockquote>
+    </details>
+
+60. **Which one of the following is common gender?** *[41st BCS 2021-03-19]*  
+    (a) king  
+    (b) sovereign  
+    (c) emperor  
+    (d) queen
+
+    answer: b — sovereign  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) sovereign।** ‘sovereign’ (রাজা বা রানি উভয়) পুরুষ-নারী উভয়কে বোঝায়, তাই common gender। king/emperor পুরুষবাচক, queen স্ত্রীবাচক।
+
+    </blockquote>
+    </details>
+
+61. **‘Who’s that?’ in this sentence ‘that’ is a/an-** *[41st BCS 2021-03-19]*  
+    (a) pronoun  
+    (b) conjunction  
+    (c) adjective  
+    (d) adverb
+
+    answer: a — pronoun  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) pronoun।** এখানে ‘that’ কোনো ব্যক্তি/বস্তুর পরিবর্তে বসে নির্দেশ করছে, তাই এটি (demonstrative) pronoun।
+
+    </blockquote>
+    </details>
+
+62. **What is the noun form of the word ‘know’?** *[41st BCS 2021-03-19]*  
+    (a) knowing  
+    (b) knowledge  
+    (c) knowledgeable  
+    (d) known
+
+    answer: b — knowledge  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) knowledge।** ‘know’-এর বিশেষ্য রূপ ‘knowledge’ (জ্ঞান)।
+
+    </blockquote>
+    </details>
+
+63. **‘I shall help you provided you obey me.’ Here the underlined word is a/an-** *[41st BCS 2021-03-19]*  
+    (a) adverb  
+    (b) adjective  
+    (c) conjunction  
+    (d) verb
+
+    answer: c — conjunction  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) conjunction।** ‘provided’ (যদি/এই শর্তে) এখানে দুটি clause যুক্ত করছে— শর্তবাচক সংযোজক (conjunction)।
+
+    </blockquote>
+    </details>
+
+64. **Which ‘but’ is a preposition?** *[41st BCS 2021-03-19]*  
+    (a) It is but right to admit our faults.  
+    (b) What can we do but sit and wait?  
+    (c) We tried hard, But did not succeed.  
+    (d) There is no one but likes him.
+
+    answer: b — What can we do but sit and wait?  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) What can we do but sit and wait?** এখানে ‘but’ অর্থ ‘except/ছাড়া’— preposition হিসেবে ব্যবহৃত।
+
+    </blockquote>
+    </details>
+
+65. **‘Please write to me at the above address.’ The word ‘above’ in this sentence is a/an-** *[40th BCS 2019-05-03]*  
+    (a) noun  
+    (b) adjective  
+    (c) pronoun  
+    (d) adverb
+
+    answer: b — adjective  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) adjective।** এখানে ‘above’ শব্দটি ‘address’ বিশেষ্যের আগে বসে তাকে বিশেষিত করছে (কোন ঠিকানা— উপরে উল্লিখিতটি), তাই এটি adjective।
+
+    </blockquote>
+    </details>
+
+66. **In which sentence is the word ‘past’ used as a preposition?** *[40th BCS 2019-05-03]*  
+    (a) Writing letters is a thing of the past.  
+    (b) I look back on the past without regret.  
+    (c) I called out to him as he ran past.  
+    (d) Tania was a wonderful singer, but she’s past her prime.
+
+    answer: d — Tania was a wonderful singer, but she’s past her prime.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d)।** ‘past her prime’-এ ‘past’ noun ‘prime’-এর সঙ্গে সম্পর্ক স্থাপন করছে (beyond), তাই এখানে এটি preposition। (a,b-তে noun; c-তে adverb।)
+
+    </blockquote>
+    </details>
+
+67. **Identify the word which remains the same in its plural form :** *[40th BCS 2019-05-03]*  
+    (a) aircraft  
+    (b) intention  
+    (c) mouse  
+    (d) thesis
+
+    answer: a — aircraft  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) aircraft।** ‘aircraft’ শব্দের একবচন ও বহুবচন একই। (mouse→mice, thesis→theses, intention→intentions।)
+
+    </blockquote>
+    </details>
+
+68. **Identify the determiner in the following sentence : ‘I have no news for you.’** *[40th BCS 2019-05-03]*  
+    (a) have  
+    (b) news  
+    (c) no  
+    (d) for
+
+    answer: c — no  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) no।** ‘no’ বিশেষ্য ‘news’-এর পরিমাণ/সংখ্যা নির্ধারণ করছে, তাই এটি determiner।
+
+    </blockquote>
+    </details>
+
+69. **‘A lost opportunity never returns.’ Here ‘lost’ is a–** *[40th BCS 2019-05-03]*  
+    (a) gerund  
+    (b) verbal noun  
+    (c) gerundial infinitive  
+    (d) participle
+
+    answer: d — participle  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) participle।** ‘lost’ এখানে past participle হিসেবে ‘opportunity’ বিশেষ্যকে বিশেষিত করছে (adjective-এর কাজ করছে)।
+
+    </blockquote>
+    </details>
+
+70. **He went to ___ hospital because he had ____ heart attack.** *[39th BCS 2018-08-03]*  
+    (a) no article, an  
+    (b) a, an  
+    (c) the, no article  
+    (d) no article, a
+
+    answer: d — no article, a  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) no article, a।** চিকিৎসার উদ্দেশ্যে ‘went to hospital’-এ article লাগে না; আর ‘heart attack’ গণনাযোগ্য ও ব্যঞ্জনধ্বনি দিয়ে শুরু বলে ‘a’ বসে।
+
+    </blockquote>
+    </details>
+
+71. **The warning of the authority falls on deaf ears. Here warning does the function of–** *[39th BCS 2018-08-03]*  
+    (a) adverb  
+    (b) adjective  
+    (c) verb  
+    (d) noun
+
+    answer: d — noun  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) noun।** এখানে ‘The warning’ বাক্যের কর্তা (subject) হিসেবে বসেছে এবং ‘of the authority’ দিয়ে বিশেষিত— তাই এটি noun।
+
+    </blockquote>
+    </details>
+
+72. **What is the plural number of ‘ovum’?** *[39th BCS 2018-08-03]*  
+    (a) ovams  
+    (b) ovumes  
+    (c) ovums  
+    (d) ova
+
+    answer: d — ova  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) ova।** ল্যাটিন শব্দ ‘ovum’ (ডিম্বাণু)-এর বহুবচন ‘ova’।
+
+    </blockquote>
+    </details>
+
+73. **‘There was a small reception following the wedding’. The word ‘following’ in the sentence above is a/an-** *[39th BCS 2018-08-03]*  
+    (a) preposition  
+    (b) adjective  
+    (c) adverb  
+    (d) noun
+
+    answer: a — preposition  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) preposition।** এখানে ‘following’ = ‘after’ অর্থে ‘the wedding’ বিশেষ্যের সঙ্গে সম্পর্ক স্থাপন করছে, তাই এটি preposition।
+
+    </blockquote>
+    </details>
+
+74. **What is the plural form of the word ‘louse’?** *[38th BCS 2017-12-29]*  
+    (a) louses  
+    (b) lice  
+    (c) lices  
+    (d) licess
+
+    answer: b — lice  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) lice।** ‘louse’ (উকুন)-এর অনিয়মিত বহুবচন ‘lice’ (যেমন mouse→mice)।
+
+    </blockquote>
+    </details>
+
+75. **A retired officer lives nest door. Here, The underlined word is used as a/an:** *[38th BCS 2017-12-29]*  
+    (a) Gerund  
+    (b) adverb  
+    (c) Preposition  
+    (d) participle
+
+    answer: d — participle  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) participle।** ‘retired’ past participle হিসেবে ‘officer’ বিশেষ্যকে বিশেষিত করছে (adjective-এর কাজ)।
+
+    </blockquote>
+    </details>
+
+76. **Fill in the blank with the correct quantifier. I still have ____ money.** *[38th BCS 2017-12-29]*  
+    (a) a few  
+    (b) quite a few  
+    (c) many  
+    (d) a little
+
+    answer: d — a little  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) a little।** ‘money’ অগণনীয় বিশেষ্য; এর সঙ্গে ‘a little’ (কিছুটা) বসে। ‘a few/many’ গণনীয় বিশেষ্যের সঙ্গে ব্যবহৃত হয়।
+
+    </blockquote>
+    </details>
+
+77. **The sun went down. The underlined word is used here as a/an:** *[38th BCS 2017-12-29]*  
+    (a) Preposition  
+    (b) Adverb  
+    (c) Noun  
+    (d) Conjunction
+
+    answer: b — Adverb  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Adverb।** এখানে ‘down’ ক্রিয়াপদ ‘went’-কে বিশেষিত করছে (কোথায়/কীভাবে গেল), তাই adverb।
+
+    </blockquote>
+    </details>
+
+78. **Which one of the following words is in singular form?** *[38th BCS 2017-12-29]*  
+    (a) agenda  
+    (b) oases  
+    (c) radius  
+    (d) formulae
+
+    answer: c — radius  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) radius।** ‘radius’ একবচন (বহুবচন radii)। agenda, oases ও formulae যথাক্রমে agendum, oasis, formula-এর বহুবচন।
+
+    </blockquote>
+    </details>
+
+79. **‘Mutton’ is a/an -** *[38th BCS 2017-12-29]*  
+    (a) Common noun  
+    (b) Abstract noun  
+    (c) Material noun  
+    (d) Proper noun
+
+    answer: c — Material noun  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Material noun।** ‘Mutton’ (ভেড়ার মাংস) একটি উপাদান/পদার্থবাচক বিশেষ্য (material noun)— যা মাপা যায়, গোনা যায় না।
+
+    </blockquote>
+    </details>
+
+80. **Reading is an excellent habit. Here, The underlined word is a−** *[38th BCS 2017-12-29]*  
+    (a) Verbal noun  
+    (b) Participle  
+    (c) Verb  
+    (d) Gerund
+
+    answer: a — Verbal noun  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Verbal noun।** এখানে ‘Reading’ ক্রিয়া থেকে উদ্ভূত হলেও সম্পূর্ণ বিশেষ্যের মতো বাক্যের কর্তা হিসেবে বসেছে (article-সহ ব্যবহারযোগ্য), তাই verbal noun।
+
+    </blockquote>
+    </details>
+
+81. **Which one of the following words is an example of a distributive pronoun?** *[38th BCS 2017-12-29]*  
+    (a) such  
+    (b) either  
+    (c) that  
+    (d) any
+
+    answer: b — either  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) either।** ‘either/neither/each’ হলো distributive pronoun— যা দল থেকে এক একটিকে পৃথকভাবে নির্দেশ করে।
+
+    </blockquote>
+    </details>
+
+## Vocabulary (synonym, antonym, spelling, meaning) (80)
+
+82. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
+    (a) shrewdness  
+    (b) dullness  
+    (c) discerning  
+    (d) astuteness
+
+    answer: b — dullness  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) dullness।** ‘percipience’ অর্থ তীক্ষ্ণ উপলব্ধি/বিচক্ষণতা (keen perception); এর বিপরীত ‘dullness’ (ভোঁতা বুদ্ধি)। বাকি তিনটি — shrewdness (চতুরতা), discerning (সূক্ষ্মদর্শী), astuteness (বিচক্ষণতা) — percipience-এর সমার্থক ঘেঁষা, বিপরীত নয়।
+
+    </blockquote>
+    </details>
+
+83. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
+    (a) diletante  
+    (b) homonym  
+    (c) cromulent  
+    (d) accubation
+
+    answer: a — diletante  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) diletante (ভুল বানান)।** শুদ্ধ বানান ‘dilettante’ (যার কোনো বিষয়ে ভাসা ভাসা অনুরাগ আছে)। বাকি তিনটি বানান শুদ্ধ — homonym (সমোচ্চারিত শব্দ), cromulent (গ্রহণযোগ্য), accubation (শায়িত ভঙ্গি)।
+
+    </blockquote>
+    </details>
+
+84. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
+    (a) terminal  
+    (b) aerodrome  
+    (c) hanger  
+    (d) hangar
+
+    answer: d — hangar  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) hangar।** বিমান রাখার বড় ভবনকে ‘hangar’ বলে। সতর্কতা: ‘hanger’ (c) মানে জামা টাঙানোর হুক — বানানভেদে অর্থ ভিন্ন। terminal = যাত্রী টার্মিনাল, aerodrome = বিমানক্ষেত্র।
+
+    </blockquote>
+    </details>
+
+85. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
+    (a) nocturnal  
+    (b) diurnal  
+    (c) cathemeral  
+    (d) twilit
+
+    answer: d — twilit  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) twilit।** ‘crepuscular’ অর্থ গোধূলি/ভোর-সন্ধ্যা সম্পর্কিত, তাই এর সমার্থক ‘twilit’ (twilight-related)। nocturnal = রাত্রিচর, diurnal = দিবাচর, cathemeral = দিন-রাত উভয় সময়ে সক্রিয়।
+
+    </blockquote>
+    </details>
+
+86. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
+    (a) Gazete  
+    (b) Gazzete  
+    (c) Gaggete  
+    (d) Gazette
+
+    answer: d — Gazette  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Gazette।** শুদ্ধ বানান ‘Gazette’ — অর্থ সরকারি সংবাদপত্র/জার্নাল (noun), বা সরকারিভাবে প্রকাশ করা (verb)। বাকি তিনটি ভুল বানান।
+
+    </blockquote>
+    </details>
+
+87. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
+    (a) masculine  
+    (b) feminine  
+    (c) neuter  
+    (d) common
+
+    answer: d — common  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) common।** ‘monarch’ রাজা বা রানি — পুরুষ/নারী উভয়কেই বোঝাতে পারে, তাই এটি common gender। (king = masculine, queen = feminine হলেও monarch নিরপেক্ষ।)
+
+    </blockquote>
+    </details>
+
+88. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
+    (a) Conscintious  
+    (b) Consientious  
+    (c) concientious  
+    (d) conscientious
+
+    answer: d — conscientious  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) conscientious।** শুদ্ধ বানান ‘conscientious’ (উচ্চারণ: কনশিএনশাস), অর্থ— বিবেকবান, কর্তব্যনিষ্ঠ। মূল শব্দ conscience (বিবেক) থেকে এসেছে; খেয়াল রাখতে হবে ‘sci’ ও ‘ti’ অংশ দুটি।
+
+    বাকি তিনটি— Conscintious, Consientious, concientious— সবই ভুল বানান।
+
+    </blockquote>
+    </details>
+
+89. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
+    (a) immigrant  
+    (b) expatriate  
+    (c) emigrant  
+    (d) migrant
+
+    answer: c — emigrant  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) emigrant।** যে ব্যক্তি নিজ দেশ ছেড়ে স্থায়ীভাবে অন্য দেশে বসবাসের জন্য চলে যায় তাকে emigrant বলে (দেশ থেকে ‘বের হয়ে যাওয়া’)।
+
+    পার্থক্য: immigrant— যে অন্য দেশ থেকে এসে বসবাস করে (দেশে ‘প্রবেশকারী’); migrant— কাজ/মৌসুম অনুযায়ী স্থান পরিবর্তনকারী; expatriate— যে বিদেশে (প্রায়ই সাময়িকভাবে) বসবাস করে।
+
+    </blockquote>
+    </details>
+
+90. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
+    (a) placidity  
+    (b) composure  
+    (c) apprehension  
+    (d) equanimity
+
+    answer: c — apprehension  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) apprehension।** ‘fright’ অর্থ ভয়/আতঙ্ক; এর synonym ‘apprehension’ (আশঙ্কা, ভীতি)।
+
+    কেন বাকিগুলো নয়: placidity (শান্তভাব), composure (ধীরস্থিরতা) ও equanimity (মানসিক স্থৈর্য)— এগুলো সবই ভয়ের বিপরীত অর্থবোধক (antonym)।
+
+    </blockquote>
+    </details>
+
+91. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
+    (a) ugly  
+    (b) spacious  
+    (c) spatial  
+    (d) breathtaking
+
+    answer: d — breathtaking  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) breathtaking।** ‘spectacular’ অর্থ চমকপ্রদ/অত্যন্ত দর্শনীয়; এর synonym ‘breathtaking’ (নিঃশ্বাস কেড়ে নেওয়ার মতো সুন্দর)। ugly=কুৎসিত, spacious=প্রশস্ত, spatial=স্থান-সংক্রান্ত।
+
+    </blockquote>
+    </details>
+
+92. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
+    (a) Pneumonia  
+    (b) Dyspepsia  
+    (c) Gastitris  
+    (d) Diarrhoea
+
+    answer: c — Gastitris  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Gastitris।** এটি অশুদ্ধ বানান; শুদ্ধ রূপ ‘Gastritis’ (পাকস্থলীর প্রদাহ)। বাকি তিনটি— Pneumonia, Dyspepsia, Diarrhoea— শুদ্ধ বানান।
+
+    </blockquote>
+    </details>
+
+93. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
+    (a) Repeatition  
+    (b) Repeatation  
+    (c) Repetition  
+    (d) Ripitetion
+
+    answer: c — Repetition  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Repetition।** শুদ্ধ বানান ‘Repetition’ (অর্থ: পুনরাবৃত্তি); লক্ষণীয় যে ‘repeat’ থেকে এলেও বানানে ‘repe-ti-tion’ হয়, ‘repeati-’ নয়। বাকি তিনটি ভুল।
+
+    </blockquote>
+    </details>
+
+94. **A speech made without any previous thought, preparation or practice is called a/an ____.** *[47th BCS 2025-09-19]*  
+    (a) free speech  
+    (b) extempore speech  
+    (c) maiden speech  
+    (d) rousing speech
+
+    answer: b — extempore speech  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) extempore speech।** পূর্বপ্রস্তুতি ছাড়া তাৎক্ষণিকভাবে দেওয়া বক্তৃতাকে extempore speech বলে। (maiden speech = প্রথম বক্তৃতা; rousing speech = উদ্দীপক বক্তৃতা।)
+
+    </blockquote>
+    </details>
+
+95. **Find out the correctly spelt word:** *[47th BCS 2025-09-19]*  
+    (a) reminiscence  
+    (b) reminescence  
+    (c) reminicense  
+    (d) reminicence
+
+    answer: a — reminiscence  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) reminiscence।** শুদ্ধ বানান ‘reminiscence’ (অর্থ: স্মৃতিচারণ)। বাকি তিনটি ভুল বানান।
+
+    </blockquote>
+    </details>
+
+96. **Select the synonym for ‘inclement’:** *[47th BCS 2025-09-19]*  
+    (a) affable  
+    (b) mild  
+    (c) rough  
+    (d) genial
+
+    answer: c — rough  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) rough।** ‘inclement’ (বিশেষত আবহাওয়া সম্পর্কে) অর্থ— প্রতিকূল, রুক্ষ, খারাপ; এর synonym ‘rough’। (affable, mild, genial— বিপরীত অর্থবোধক।)
+
+    </blockquote>
+    </details>
+
+97. **Choose the antonym of ‘controversy:** *[47th BCS 2025-09-19]*  
+    (a) contention  
+    (b) bickering  
+    (c) unanimity  
+    (d) dispute
+
+    answer: c — unanimity  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) unanimity।** ‘controversy’ (বিতর্ক/মতবিরোধ)-এর বিপরীত ‘unanimity’ (ঐকমত্য)। contention, bickering, dispute— এগুলো সমার্থক (বিরোধ)।
+
+    </blockquote>
+    </details>
+
+98. **সঠিক বানান কোনটি, চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
+    (a) Consciencious  
+    (b) Conscienctious  
+    (c) Consciencitious  
+    (d) Conscientious
+
+    answer: d — Conscientious  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Conscientious।** শুদ্ধ বানান ‘Conscientious’ (অর্থ: বিবেকবান, কর্তব্যনিষ্ঠ)। বাকি তিনটি ভুল বানান।
+
+    </blockquote>
+    </details>
+
+99. **‘Ubiquitous’ সমার্থক শব্দ কোনটি চিহ্নিত করুন।** *[46th BCS 2024-04-26]*  
+    (a) Scarce  
+    (b) Abundant  
+    (c) Widespread  
+    (d) Limited
+
+    answer: c — Widespread  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Widespread।** ‘Ubiquitous’ অর্থ সর্বত্র বিরাজমান/সর্বব্যাপী; এর সমার্থক ‘Widespread’। (Scarce ও Limited বিপরীত অর্থ।)
+
+    </blockquote>
+    </details>
+
+100. **The antonym of ‘boisterous’ is -** *[46th BCS 2024-04-26]*  
+     (a) noisy  
+     (b) quit  
+     (c) unruly  
+     (d) cheerful
+
+     answer: b — quit  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) Common।** ‘sibling’ (ভাই বা বোন) পুরুষ ও স্ত্রী উভয়কেই বোঝায়, তাই Common Gender।
+     **সঠিক উত্তর: (b) quiet (অপশনে ‘quit’ ছাপার ভুল)।** ‘boisterous’ অর্থ হৈচৈপূর্ণ/উচ্ছৃঙ্খল; এর বিপরীত ‘quiet’ (শান্ত)। noisy ও unruly সমার্থক।
 
      </blockquote>
      </details>
 
-101. **The prefix ‘non’ can be added to____.** *[47th BCS 2025-09-19]*  
-     (a) office  
-     (b) regular  
-     (c) partisan  
-     (d) obey
+101. **‘Plagiarism’ means-** *[46th BCS 2024-04-26]*  
+     (a) the act of using someones else’s idea as one’s own.  
+     (b) the act of planning everything beforehand.  
+     (c) the act of playing a musical instrument.  
+     (d) the art of dealing with forgery.
 
-     answer: c — partisan  
+     answer: a — the act of using someones else’s idea as one’s own.  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) partisan।** ‘non-’ উপসর্গ যোগে ‘nonpartisan’ (নিরপেক্ষ) শুদ্ধ শব্দ গঠিত হয়। (regular-এ সাধারণত ‘ir-’, obey-তে ‘dis-’ ইত্যাদি বসে।)
+     **সঠিক উত্তর: (a) the act of using someone else’s idea as one’s own।** Plagiarism অর্থ কুম্ভীলকবৃত্তি— অন্যের লেখা/ধারণা নিজের নামে চালিয়ে দেওয়া।
 
      </blockquote>
      </details>
 
-102. **Which sentence is correct?** *[47th BCS 2025-09-19]*  
-     (a) One of my sisters are a nurse.  
-     (b) One of my sister is a nurse.  
-     (c) One of my sisters is a nurse.  
-     (d) One of my sister’s are a nurse.
+102. **Millennium is a period of–––** *[45th BCS 2023-05-19]*  
+     (a) 100 year  
+     (b) 1000 year  
+     (c) 1 million year  
+     (d) 1 million year
 
-     answer: c — One of my sisters is a nurse.  
+     answer: b — 1000 year  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) One of my sisters is a nurse.** ‘One of + plural noun (sisters)’ গঠনে মূল subject ‘One’ (singular), তাই verb singular ‘is’ হবে।
+     **সঠিক উত্তর: (b) 1000 year।** Millennium অর্থ সহস্রাব্দ, অর্থাৎ ১০০০ বছরের সময়কাল। (century = ১০০ বছর।)
 
      </blockquote>
      </details>
 
-103. **Select the right determiner: ‘She works as ____ FBI analyst.’** *[47th BCS 2025-09-19]*  
-     (a) a  
-     (b) an  
-     (c) the  
-     (d) none of the above
+103. **The synonyms of ‘altitude’ is–––** *[45th BCS 2023-05-19]*  
+     (a) height  
+     (b) width  
+     (c) length  
+     (d) depth
 
-     answer: b — an  
+     answer: a — height  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) an।** ‘FBI’-এর উচ্চারণ শুরু হয় স্বরধ্বনি ‘এফ’ (/ef/) দিয়ে, তাই আগে ‘an’ বসে— an FBI analyst। (বানান নয়, উচ্চারণই a/an নির্ধারণ করে।)
+     **সঠিক উত্তর: (a) height।** ‘altitude’ অর্থ উচ্চতা, সুতরাং এর সমার্থক শব্দ ‘height’।
 
      </blockquote>
      </details>
 
-104. **‘We met Medha carrying a bouquet of red roses.’ Here ‘carrying’ is a/an ____.** *[47th BCS 2025-09-19]*  
-     (a) gerund  
-     (b) infinitive  
-     (c) verbal noun  
-     (d) participle
+104. **What may be considered courteous in one culture may be arrogant in another. Here the underlined word “arrogant” means–––** *[45th BCS 2023-05-19]*  
+     (a) rude  
+     (b) gracious  
+     (c) coarse  
+     (d) pretentious
 
-     answer: d — participle  
+     answer: a — rude  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) participle।** এখানে ‘carrying’ noun ‘Medha’-কে বিশেষিত করছে (কে বহন করছিল), তাই এটি present participle (adjective-এর মতো কাজ করছে, noun-এর মতো নয়)।
+     **সঠিক উত্তর: (a) rude।** ‘arrogant’ অর্থ উদ্ধত/অভদ্র; প্রসঙ্গ অনুযায়ী এর নিকটতম অর্থ ‘rude’ (অভদ্র)। (pretentious = ভানকারী— ভিন্ন অর্থ।)
 
      </blockquote>
      </details>
 
-105. **Which of the following words can be used as a verb?** *[46th BCS 2024-04-26]*  
-     (a) mobile  
-     (b) sugar  
-     (c) media  
-     (d) sand
+105. **“Black Death” is the name of a ––** *[45th BCS 2023-05-19]*  
+     (a) fever  
+     (b) black fever  
+     (c) plague pandemic  
+     (d) death of black people
 
-     answer: d — sand  
+     answer: c — plague pandemic  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) sand।** ‘sand’ noun ছাড়াও verb হিসেবে ব্যবহৃত হয়— অর্থ ঘষে মসৃণ করা (যেমন: to sand the wood)। mobile ও media সাধারণত verb নয়।
+     **সঠিক উত্তর: (c) plague pandemic।** ‘Black Death’ হলো চতুর্দশ শতকে ইউরোপে ছড়িয়ে পড়া ভয়াবহ প্লেগ মহামারি, যাতে ইউরোপের বিপুল জনসংখ্যা মারা যায়।
 
      </blockquote>
      </details>
 
-106. **In which sentence ‘Like’ is used as a preposition?** *[46th BCS 2024-04-26]*  
-     (a) He likes to eat fish  
-     (b) he laughs like his father does  
-     (c) He climed the tree like a cat  
-     (d) Like minded people are necessary to start a business
+106. **No one can ––– that he is clever.** *[45th BCS 2023-05-19]*  
+     (a) defy  
+     (b) deny  
+     (c) admire  
+     (d) denounce
 
-     answer: c — He climed the tree like a cat  
+     answer: b — deny  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) He climbed the tree like a cat।** এখানে ‘like’ noun ‘a cat’-এর আগে বসে তুলনা বোঝাচ্ছে (বিড়ালের মতো), তাই preposition। (a)-তে verb, (b)-তে conjunction (like + clause), (d)-তে adjective (like-minded)।
+     **সঠিক উত্তর: (b) deny।** বাক্যের অর্থ— সে যে চতুর তা কেউ অস্বীকার করতে পারে না; ‘deny’ অর্থ অস্বীকার করা, যা প্রসঙ্গে মানানসই।
 
      </blockquote>
      </details>
 
-107. **He died following the incident. The underlined word (following) is a/an–** *[46th BCS 2024-04-26]*  
-     (a) adjective  
-     (b) adverb  
-     (c) noun  
-     (d) preposition
+107. **Antonym for Adieu–––** *[45th BCS 2023-05-19]*  
+     (a) Farewell  
+     (b) Good bye  
+     (c) Hello  
+     (d) Valediction
 
-     answer: d — preposition  
+     answer: c — Hello  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) preposition।** এখানে ‘following’ noun ‘the incident’-এর আগে বসে ‘পরে/অনুসরণ করে’ অর্থে সম্পর্ক বোঝাচ্ছে, তাই এটি preposition (= after)।
+     **সঠিক উত্তর: (c) Hello।** ‘Adieu’ অর্থ বিদায় (goodbye); এর বিপরীত শব্দ ‘Hello’ (অভিবাদন/স্বাগত)। (Farewell ও Valediction সমার্থক।)
 
      </blockquote>
      </details>
 
-108. **Writing a diary is a very good practice to develop the writing skill. The underlined word (Writing a diary) is a/an--** *[46th BCS 2024-04-26]*  
-     (a) noun phrase  
-     (b) verbal phrase  
-     (c) adjective phrase  
-     (d) adverbial phrase
+108. **A number of singers in a church is called––** *[45th BCS 2023-05-19]*  
+     (a) Choir  
+     (b) Cast  
+     (c) Claque  
+     (d) Clump
 
-     answer: a — noun phrase  
+     answer: a — Choir  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) noun phrase।** ‘Writing a diary’ পুরো অংশটি বাক্যের subject হিসেবে noun-এর কাজ করছে (gerund phrase), তাই এটি noun phrase।
+     **সঠিক উত্তর: (a) Choir।** গির্জায় সমবেত গানের দল/সংগীতশিল্পীদের দলকে ‘choir’ বলে।
 
      </blockquote>
      </details>
 
-109. **Fill in the blank with the correct word. ______ he lay on the ground groaning** *[46th BCS 2024-04-26]*  
-     (a) Injured  
-     (b) Injuring  
-     (c) having injured  
-     (d) Be injured
+109. **Put the right word in the blank. “He reached the ––– of his literary carrer.”** *[45th BCS 2023-05-19]*  
+     (a) abattoir  
+     (b) acme  
+     (c) admonish  
+     (d) abdicate
 
-     answer: a — Injured  
+     answer: b — acme  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) Injured।** past participle ‘Injured’ দিয়ে বাক্য শুরু করলে তা subject ‘he’-কে বিশেষিত করে (= As he was injured)— ‘Injured, he lay on the ground groaning’। এটি participle phrase গঠন।
+     **সঠিক উত্তর: (b) acme।** ‘acme’ অর্থ সর্বোচ্চ শিখর/চূড়া; তাই ‘reached the acme of his literary career’— সাহিত্যিক জীবনের শিখরে পৌঁছানো। (abattoir = কসাইখানা।)
 
      </blockquote>
      </details>
 
-110. **She insisted on ––– leaving the house.** *[45th BCS 2023-05-19]*  
-     (a) he  
-     (b) him  
-     (c) himself  
-     (d) his
+110. **Identify the correct spelt word.** *[45th BCS 2023-05-19]*  
+     (a) Horroscope  
+     (b) Pneumonia  
+     (c) Occasion  
+     (d) Embarass
 
-     answer: d — his  
+     answer: b — Pneumonia  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) his।** Preposition (on)-এর পরে gerund (leaving) থাকলে তার কর্তা possessive form-এ বসে— তাই ‘his leaving’ সঠিক।
+     **সঠিক উত্তর: (b) Pneumonia।** শুদ্ধ বানান Pneumonia। (Horroscope→Horoscope, Embarass→Embarrass ভুল।) *উৎসে (c) Occasion-ও শুদ্ধ বানান— ফলে প্রশ্নে দুটি শুদ্ধ অপশন থাকায় এটি বিতর্কিত; উৎসের নির্ধারিত উত্তর Pneumonia।*
 
      </blockquote>
      </details>
 
-111. **Choose the right form of verb: The boy (to lie) on the floor yesterday.** *[45th BCS 2023-05-19]*  
-     (a) lies  
-     (b) lied  
-     (c) lay  
-     (d) layed
+111. **Meteorology is related to––** *[45th BCS 2023-05-19]*  
+     (a) concrete slabs  
+     (b) motor vehicles  
+     (c) weather forecasting  
+     (d) motor neurone disease
 
-     answer: c — lay  
+     answer: c — weather forecasting  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) lay।** ‘lie’ (শোয়া) অকর্মক ক্রিয়ার past form ‘lay’। ‘yesterday’ থাকায় past tense দরকার— তাই ‘lay’। (‘lied’ হলো মিথ্যা বলার past।)
+     **সঠিক উত্তর: (c) weather forecasting।** Meteorology হলো আবহাওয়াবিজ্ঞান— বায়ুমণ্ডল ও আবহাওয়া পূর্বাভাস সংক্রান্ত বিদ্যা।
 
      </blockquote>
      </details>
 
-112. **Choose the correct sentence:** *[45th BCS 2023-05-19]*  
-     (a) He discussed the matter.  
-     (b) He discussed about the mater.  
-     (c) He discussed on the matter.  
-     (d) None of the above.
+112. **The synonym for ‘panoramic’ is-** *[44th BCS 2022-05-27]*  
+     (a) scenic  
+     (b) narrow  
+     (c) limited  
+     (d) restricted
 
-     answer: a — He discussed the matter.  
+     answer: a — scenic  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) He discussed the matter.** ‘discuss’ একটি সকর্মক (transitive) ক্রিয়া— এর পরে সরাসরি object বসে, কোনো preposition (about/on) লাগে না।
+     **সঠিক উত্তর: (a) scenic।** ‘panoramic’ (ব্যাপক/বিস্তৃত দৃশ্যময়) শব্দের সমার্থক ‘scenic’ (মনোরম দৃশ্যময়)।
 
      </blockquote>
      </details>
 
-113. **‘He could not win but learnt a lot’ Which part of speech is the word ‘but’?** *[44th BCS 2022-05-27]*  
-     (a) an adverb  
-     (b) a verb  
-     (c) an adjective  
-     (d) a conjunction
+113. **The antonym for ‘slothful’ is-** *[44th BCS 2022-05-27]*  
+     (a) playful  
+     (b) sluggish  
+     (c) energetic  
+     (d) quarrelsome
 
-     answer: d — a conjunction  
+     answer: c — energetic  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) a conjunction।** এখানে ‘but’ দুটি clause-কে যুক্ত করছে, তাই এটি সংযোজক অব্যয় (conjunction)।
+     **সঠিক উত্তর: (c) energetic।** ‘slothful’ অর্থ অলস/কুঁড়ে; এর বিপরীত ‘energetic’ (কর্মশক্তিপূর্ণ)। (sluggish সমার্থক।)
 
      </blockquote>
      </details>
 
-114. **What is the plural form of ‘sheep’?** *[44th BCS 2022-05-27]*  
-     (a) sheeps  
-     (b) sheep  
-     (c) shepes  
-     (d) sheepses
+114. **The word ‘equivocation’ refers to-** *[44th BCS 2022-05-27]*  
+     (a) stating like an author  
+     (b) two contradictory things in the same statement  
+     (c) free expression of opinions  
+     (d) a true statement
 
-     answer: b — sheep  
+     answer: b — two contradictory things in the same statement  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) sheep।** ‘sheep’ শব্দের একবচন ও বহুবচন অভিন্ন— বহুবচনেও ‘sheep’।
+     **সঠিক উত্তর: (b) two contradictory things in the same statement।** ‘equivocation’ অর্থ দ্ব্যর্থক/ধোঁয়াশাপূর্ণ উক্তি— একই বক্তব্যে পরস্পরবিরোধী দুই অর্থ রাখা।
 
      </blockquote>
      </details>
 
-115. **What is the verb form of the word ‘ability’?** *[44th BCS 2022-05-27]*  
-     (a) capable  
-     (b) inability  
-     (c) enable  
-     (d) unable
+115. **Which of the following words is spelt correctly?** *[44th BCS 2022-05-27]*  
+     (a) authoratative  
+     (b) autheritative  
+     (c) authoritative  
+     (d) authoratative
 
-     answer: c — enable  
+     answer: c — authoritative  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) enable।** ‘ability’ (বিশেষ্য)-এর ক্রিয়ারূপ ‘enable’ (সক্ষম করা)। (capable/unable বিশেষণ, inability বিশেষ্য।)
+     **সঠিক উত্তর: (c) authoritative।** শুদ্ধ বানান ‘authoritative’। অন্য অপশনগুলো ভুল বানান।
 
      </blockquote>
      </details>
 
-116. **What kind of noun is ‘river’?** *[44th BCS 2022-05-27]*  
-     (a) Material  
-     (b) Collective  
-     (c) Proper  
-     (d) Common
+116. **Which of the following words is spelt incorrectly?** *[44th BCS 2022-05-27]*  
+     (a) reminescence  
+     (b) glycerin  
+     (c) idiosyncrasy  
+     (d) lexicography
 
-     answer: d — Common  
+     answer: a — reminescence  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) Common।** ‘river’ একটি জাতিবাচক বিশেষ্য (common noun)— যা সব নদীকে বোঝায়।
+     **সঠিক উত্তর: (a) reminescence।** শুদ্ধ বানান ‘reminiscence’; প্রদত্ত ‘reminescence’ ভুল। বাকিগুলো শুদ্ধ।
 
      </blockquote>
      </details>
 
-117. **The Word ‘vital’ is a/an-** *[44th BCS 2022-05-27]*  
-     (a) noun  
-     (b) adverb  
-     (c) adjective  
-     (d) verb
+117. **The controlling sentence of a paragraph is known as-** *[44th BCS 2022-05-27]*  
+     (a) content modulator  
+     (b) terminator  
+     (c) thesis statement  
+     (d) topic sentence
 
-     answer: c — adjective  
+     answer: d — topic sentence  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) adjective।** ‘vital’ (অত্যাবশ্যক/অত্যন্ত জরুরি) একটি বিশেষণ (adjective)।
+     **সঠিক উত্তর: (d) topic sentence।** একটি অনুচ্ছেদের মূল ভাব নিয়ন্ত্রণকারী বাক্যকে ‘topic sentence’ বলে।
 
      </blockquote>
      </details>
 
-118. **Which gender is the word ‘orphan’?** *[43rd BCS 2021-10-29]*  
-     (a) neuter  
-     (b) feminine  
-     (c) common  
-     (d) masculine
+118. **Identify the word which is spelt incorrectly:** *[43rd BCS 2021-10-29]*  
+     (a) fluctuation  
+     (b) remission  
+     (c) ocassion  
+     (d) decision
 
-     answer: c — common  
+     answer: c — ocassion  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) common।** ‘orphan’ (এতিম) ছেলে ও মেয়ে উভয়কেই বোঝাতে পারে, তাই এটি common gender।
+     **সঠিক উত্তর: (c) ocassion।** শুদ্ধ বানান ‘occasion’; প্রদত্ত ‘ocassion’ ভুল।
 
      </blockquote>
      </details>
 
-119. **What is the noun form of the word ‘laugh’?** *[43rd BCS 2021-10-29]*  
-     (a) laughing  
-     (b) laughable  
-     (c) laughter  
-     (d) laughingly
+119. **A speech full of too many words is-** *[43rd BCS 2021-10-29]*  
+     (a) a big speech  
+     (b) maiden speech  
+     (c) a verbose speech  
+     (d) an unimportant speech
 
-     answer: c — laughter  
+     answer: c — a verbose speech  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) laughter।** ‘laugh’-এর বিশেষ্য রূপ ‘laughter’ (হাসি)।
+     **সঠিক উত্তর: (c) a verbose speech।** অপ্রয়োজনীয় বেশি শব্দে ভরা বক্তৃতাকে ‘verbose speech’ বলে।
 
      </blockquote>
      </details>
 
-120. **‘A herd of cattle is passing’ The underlined word is a/an-** *[43rd BCS 2021-10-29]*  
-     (a) adverb  
-     (b) adjective  
-     (c) collective noun  
-     (d) abstract noun
+120. **What is the antonym for the word ‘deformation’?** *[43rd BCS 2021-10-29]*  
+     (a) distortion  
+     (b) contortion  
+     (c) wholeness  
+     (d) disfigurement
 
-     answer: c — collective noun  
+     answer: c — wholeness  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) collective noun।** ‘herd’ (পাল) একটি সমষ্টিবাচক বিশেষ্য (collective noun)।
+     **সঠিক উত্তর: (c) wholeness।** ‘deformation’ (বিকৃতি) শব্দের বিপরীত ‘wholeness’ (সম্পূর্ণতা)। (distortion/contortion/disfigurement সমার্থক।)
 
      </blockquote>
      </details>
 
-121. **What is the adjective form of the word ‘people’?** *[43rd BCS 2021-10-29]*  
-     (a) populous  
-     (b) popular  
-     (c) popularity  
-     (d) popularize
+121. **Words inscribed on a tomb is an-** *[43rd BCS 2021-10-29]*  
+     (a) epitome  
+     (b) epithet  
+     (c) episode  
+     (d) epitaph
 
-     answer: a — populous  
+     answer: d — epitaph  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) populous।** ‘people’-এর বিশেষণ রূপ ‘populous’ (জনবহুল)। (popularity বিশেষ্য, popularize ক্রিয়া।)
+     **সঠিক উত্তর: (d) epitaph।** সমাধিফলকে উৎকীর্ণ লেখাকে ‘epitaph’ বলে।
 
      </blockquote>
      </details>
 
-122. **‘He contemplated marrying his cousin.’ Here ‘marrying’ is a/an-** *[43rd BCS 2021-10-29]*  
-     (a) present participle  
-     (b) gerund  
-     (c) verb  
-     (d) infinitive
+122. **The word ‘to genuflect’ means-** *[43rd BCS 2021-10-29]*  
+     (a) to be genuine  
+     (b) to reflect  
+     (c) to bend the knee  
+     (d) to be flexible
 
-     answer: b — gerund  
+     answer: c — to bend the knee  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) gerund।** এখানে ‘marrying’ ক্রিয়া ‘contemplated’-এর object হিসেবে বিশেষ্যের কাজ করছে, তাই এটি gerund।
+     **সঠিক উত্তর: (c) to bend the knee।** ‘genuflect’ অর্থ (শ্রদ্ধা/উপাসনায়) হাঁটু গেড়ে নত হওয়া।
 
      </blockquote>
      </details>
 
-123. **Identify the word that remains same in plural form:** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) deer  
-     (b) horse  
-     (c) elephant  
-     (d) tiger
+123. **Identify the correct synonym for the word ‘magnanimous’.** *[43rd BCS 2021-10-29]*  
+     (a) unkind  
+     (b) generous  
+     (c) revengeful  
+     (d) friendly
 
-     answer: a — deer  
+     answer: b — generous  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) deer।** ‘deer’ শব্দের একবচন ও বহুবচন অভিন্ন (one deer, many deer)।
+     **সঠিক উত্তর: (b) generous।** ‘magnanimous’ অর্থ উদার/মহানুভব, যার সমার্থক ‘generous’।
 
      </blockquote>
      </details>
 
-124. **Which word is correct?** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) Furnitures  
-     (b) Informations  
-     (c) Sceneries  
-     (d) Proceeds
+124. **To doctor an animal means:** *[42nd BCS (Special-Health) 2021-02-26]*  
+     (a) to treat it  
+     (b) to sterilize it  
+     (c) to poison it  
+     (d) to cure it
 
-     answer: d — Proceeds  
+     answer: b — to sterilize it  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) Proceeds।** furniture, information, scenery অগণনীয় (plural হয় না)। ‘proceeds’ (আয়) শব্দটি সঠিক ও বহুবচন রূপে ব্যবহৃত হয়।
+     **সঠিক উত্তর: (b) to sterilize it।** verb হিসেবে ‘to doctor an animal’ অর্থ প্রাণীটিকে বন্ধ্যা করা (sterilize/neuter)।
 
      </blockquote>
      </details>
 
-125. **The word “flying” in the sentence “Look at the flying bird” is a:** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) gerund  
-     (b) participle  
-     (c) verbal noun  
-     (d) gerundial infinitive
+125. **What is the meaning of musk?** *[42nd BCS (Special-Health) 2021-02-26]*  
+     (a) a form of drama  
+     (b) a face cover  
+     (c) a substance used making perfume  
+     (d) a disguise
 
-     answer: b — participle  
+     answer: c — a substance used making perfume  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) participle।** এখানে ‘flying’ বিশেষ্য ‘bird’-কে বিশেষিত করছে, অর্থাৎ এটি present participle (বিশেষণের কাজ করছে)।
+     **সঠিক উত্তর: (c) a substance used making perfume।** ‘musk’ (মৃগনাভি/কস্তুরী) সুগন্ধি তৈরিতে ব্যবহৃত একটি সুগন্ধ-দ্রব্য। (‘mask’— মুখোশ, ভিন্ন শব্দ।)
 
      </blockquote>
      </details>
 
-126. **Identify the determiner in the sentence “Bring me that book”** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) bring  
-     (b) me  
-     (c) that  
-     (d) book
+126. **অনুকম্পা শব্দের ইংরেজি কোনটি?** *[42nd BCS (Special-Health) 2021-02-26]*  
+     (a) Clemency  
+     (b) Enthral  
+     (c) Erudition  
+     (d) Fathom
 
-     answer: c — that  
+     answer: a — Clemency  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) that।** ‘that’ এখানে বিশেষ্য ‘book’-কে নির্দিষ্ট করছে, তাই এটি determiner (demonstrative)।
+     **সঠিক উত্তর: (a) Clemency।** ‘অনুকম্পা’ (দয়া/করুণা) শব্দের ইংরেজি Clemency। (Erudition— পাণ্ডিত্য, Fathom— অনুধাবন করা।)
 
      </blockquote>
      </details>
 
-127. **Go and catch the falling star. Here the “falling” is-** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) an adverb  
-     (b) a preposition  
-     (c) an adjective  
-     (d) a verb
+127. **Identify the correctly spelled one:** *[42nd BCS (Special-Health) 2021-02-26]*  
+     (a) Caesarean  
+     (b) caesarean  
+     (c) ciserian  
+     (d) scissorian
 
-     answer: c — an adjective  
+     answer: a — Caesarean  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) an adjective।** ‘falling’ এখানে ‘star’ বিশেষ্যকে বিশেষিত করছে (present participle বিশেষণরূপে), তাই adjective হিসেবে কাজ করছে।
+     **সঠিক উত্তর: (a) Caesarean।** শুদ্ধ বানান ‘Caesarean’ (বড় হাতের অক্ষরে শুরু)। বাকিগুলো ভুল/ছোট হাতের।
 
      </blockquote>
      </details>
 
-128. **Fill in the gap with the correct form of verb : The police ____ informed yesterday:** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) is  
-     (b) are  
-     (c) was  
-     (d) were
+128. **What is the function of a topic sentence?** *[42nd BCS (Special-Health) 2021-02-26]*  
+     (a) to introduce the topic  
+     (b) to analyse the topic  
+     (c) to present the main idea  
+     (d) to expand the idea
 
-     answer: d — were  
+     answer: c — to present the main idea  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) were।** ‘police’ সবসময় বহুবচন হিসেবে গণ্য; অতীতকাল হওয়ায় ‘were informed’।
+     **সঠিক উত্তর: (c) to present the main idea।** অনুচ্ছেদের topic sentence অনুচ্ছেদের মূল ভাব/কেন্দ্রীয় ধারণা উপস্থাপন করে।
 
      </blockquote>
      </details>
 
-129. **Liza had given me two:** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) pair of jean  
-     (b) pairs of jean  
-     (c) pair of jeans  
-     (d) pairs of jeans
+129. **Hasan has read most of the –––– of Shakespeare:** *[42nd BCS (Special-Health) 2021-02-26]*  
+     (a) poem  
+     (b) play  
+     (c) drama  
+     (d) works
 
-     answer: d — pairs of jeans  
+     answer: d — works  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) pairs of jeans।** ‘jeans’ সবসময় বহুবচন; একাধিক বোঝাতে ‘pairs of jeans’।
+     **সঠিক উত্তর: (d) works।** একজন লেখকের সমগ্র রচনা বোঝাতে ‘works’ (বহুবচন) ব্যবহৃত হয়; ‘most of the works of Shakespeare’।
 
      </blockquote>
      </details>
 
-130. **Identify the word that can be used as both singular and plural:** *[41st BCS 2021-03-19]*  
-     (a) wood  
-     (b) issue  
-     (c) fish  
-     (d) light
+130. **কোন বানানটি শুদ্ধ?** *[41st BCS 2021-03-19]*  
+     (a) Incyclopedia  
+     (b) Encyclopedia  
+     (c) Enciclopadia  
+     (d) Encyclopedea
 
-     answer: c — fish  
+     answer: b — Encyclopedia  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) fish।** ‘fish’ একবচন ও বহুবচন উভয় অর্থে একই রূপে ব্যবহৃত হতে পারে (one fish, many fish)।
+     **সঠিক উত্তর: (b) Encyclopedia।** শুদ্ধ বানান ‘Encyclopedia’ (বা Encyclopaedia)। বাকিগুলো ভুল।
 
      </blockquote>
      </details>
 
-131. **‘The old man was tired of walking.’ Here ‘walking’ is a/an-** *[41st BCS 2021-03-19]*  
-     (a) present participle  
-     (b) adjective  
-     (c) common noun  
-     (d) gerund
+131. **Choose the word opposite in meaning to ‘terse’:** *[41st BCS 2021-03-19]*  
+     (a) concise  
+     (b) detailed  
+     (c) expressive  
+     (d) descriptive
 
-     answer: d — gerund  
+     answer: b — detailed  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) gerund।** preposition ‘of’-এর পরে ‘walking’ বিশেষ্যের কাজ করছে, তাই এটি gerund।
+     **সঠিক উত্তর: (b) detailed।** ‘terse’ অর্থ সংক্ষিপ্ত/স্বল্পভাষী; এর বিপরীত ‘detailed’ (বিস্তারিত)। (concise সমার্থক।)
 
      </blockquote>
      </details>
 
-132. **‘I will not let you go.’ In this sentence ‘go’ is a/an-** *[41st BCS 2021-03-19]*  
-     (a) infinitive  
-     (b) gerund  
-     (c) participle  
-     (d) verbal noun
+132. **Identify the correct spelling:** *[41st BCS 2021-03-19]*  
+     (a) questionaire  
+     (b) questionoir  
+     (c) questionnaire  
+     (d) questionair
 
-     answer: a — infinitive  
+     answer: c — questionnaire  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) infinitive।** ‘let’-এর পরে ‘to’ ছাড়া মূল ক্রিয়া বসে— এটি bare infinitive (‘go’)।
+     **সঠিক উত্তর: (c) questionnaire।** শুদ্ধ বানান ‘questionnaire’ (দুটি n)।
 
      </blockquote>
      </details>
 
-133. **‘Come on, it’s time to go home.’ Here ‘home’ is a/an-** *[41st BCS 2021-03-19]*  
-     (a) noun  
-     (b) verb  
-     (c) adjective  
-     (d) adverb
+133. **One whose attitude is ‘eat, drink and be merry’ is-** *[41st BCS 2021-03-19]*  
+     (a) materialistic  
+     (b) epicurean  
+     (c) cynic  
+     (d) stoic
 
-     answer: d — adverb  
+     answer: b — epicurean  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) adverb।** ‘go home’-এ ‘home’ ক্রিয়া ‘go’-কে সংশোধন করছে (কোথায় যাওয়া), তাই এটি adverb।
+     **সঠিক উত্তর: (b) epicurean।** ভোগ-বিলাস ও ইন্দ্রিয়সুখে বিশ্বাসী ব্যক্তিকে ‘epicurean’ বলে। (stoic— সংযমী, cynic— নিন্দুক।)
 
      </blockquote>
      </details>
 
-134. **‘Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.’ In this sentence the verb ‘arrived’ is-** *[41st BCS 2021-03-19]*  
-     (a) intransitive  
-     (b) transitive  
-     (c) causative  
-     (d) defective
+134. **The word ‘sibling’ means –** *[40th BCS 2019-05-03]*  
+     (a) a brother  
+     (b) a sister  
+     (c) a brother or sister  
+     (d) an infant
 
-     answer: a — intransitive  
+     answer: c — a brother or sister  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) intransitive।** ‘arrived’-এর কোনো object নেই, এটি নিজে নিজেই অর্থ সম্পূর্ণ করছে— তাই অকর্মক (intransitive) ক্রিয়া।
+     **সঠিক উত্তর: (c) a brother or sister।** ‘Sibling’ শব্দের অর্থ সহোদর— ভাই অথবা বোন, লিঙ্গনিরপেক্ষভাবে।
 
      </blockquote>
      </details>
 
-135. **Which one of the following is common gender?** *[41st BCS 2021-03-19]*  
-     (a) king  
-     (b) sovereign  
-     (c) emperor  
-     (d) queen
+135. **Identify the word which is spelt incorrectly :** *[40th BCS 2019-05-03]*  
+     (a) Consciencious  
+     (b) Perseverance  
+     (c) Convalescence  
+     (d) Maintenance
 
-     answer: b — sovereign  
+     answer: a — Consciencious  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) sovereign।** ‘sovereign’ (রাজা বা রানি উভয়) পুরুষ-নারী উভয়কে বোঝায়, তাই common gender। king/emperor পুরুষবাচক, queen স্ত্রীবাচক।
+     **সঠিক উত্তর: (a) Consciencious।** শুদ্ধ বানান ‘Conscientious’ (বিবেকবান/যত্নশীল)। বাকি তিনটি শব্দের বানান শুদ্ধ।
 
      </blockquote>
      </details>
 
-136. **‘Who’s that?’ in this sentence ‘that’ is a/an-** *[41st BCS 2021-03-19]*  
-     (a) pronoun  
-     (b) conjunction  
-     (c) adjective  
-     (d) adverb
+136. **‘You look terrific in that dress!’ The word ‘terrific' in the above sentence means-** *[40th BCS 2019-05-03]*  
+     (a) excellent  
+     (b) funny  
+     (c) very ugly  
+     (d) horrible
 
-     answer: a — pronoun  
+     answer: a — excellent  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) pronoun।** এখানে ‘that’ কোনো ব্যক্তি/বস্তুর পরিবর্তে বসে নির্দেশ করছে, তাই এটি (demonstrative) pronoun।
+     **সঠিক উত্তর: (a) excellent।** কথ্য ইংরেজিতে প্রশংসাসূচক ‘terrific’ অর্থ চমৎকার/দারুণ। (মূল অর্থ ‘ভীতিজনক’ হলেও এখানে ইতিবাচক।)
 
      </blockquote>
      </details>
 
-137. **What is the noun form of the word ‘know’?** *[41st BCS 2021-03-19]*  
-     (a) knowing  
-     (b) knowledge  
-     (c) knowledgeable  
-     (d) known
+137. **Someone who is capricious is–** *[40th BCS 2019-05-03]*  
+     (a) easily irritated  
+     (b) wise and willing to cooperate  
+     (c) exceedingly conceited and arrogant  
+     (d) known for sudden changes in attitude or behaviour
 
-     answer: b — knowledge  
+     answer: d — known for sudden changes in attitude or behaviour  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) knowledge।** ‘know’-এর বিশেষ্য রূপ ‘knowledge’ (জ্ঞান)।
+     **সঠিক উত্তর: (d)।** ‘Capricious’ অর্থ খেয়ালি— হঠাৎ হঠাৎ মেজাজ বা আচরণ পাল্টে যায় এমন।
 
      </blockquote>
      </details>
 
-138. **‘I shall help you provided you obey me.’ Here the underlined word is a/an-** *[41st BCS 2021-03-19]*  
-     (a) adverb  
-     (b) adjective  
-     (c) conjunction  
-     (d) verb
+138. **Which one of the following words is masculine?** *[40th BCS 2019-05-03]*  
+     (a) Mare  
+     (b) Lad  
+     (c) Pillow  
+     (d) Pony
 
-     answer: c — conjunction  
+     answer: b — Lad  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) conjunction।** ‘provided’ (যদি/এই শর্তে) এখানে দুটি clause যুক্ত করছে— শর্তবাচক সংযোজক (conjunction)।
+     **সঠিক উত্তর: (b) Lad।** ‘Lad’ অর্থ কিশোর/বালক— পুরুষবাচক। (Mare=স্ত্রী ঘোড়া; Pillow ও Pony ক্লীব/সাধারণ লিঙ্গ।)
 
      </blockquote>
      </details>
 
-139. **Which ‘but’ is a preposition?** *[41st BCS 2021-03-19]*  
-     (a) It is but right to admit our faults.  
-     (b) What can we do but sit and wait?  
-     (c) We tried hard, But did not succeed.  
-     (d) There is no one but likes him.
+139. **A man whose wife has died is called a/an –** *[40th BCS 2019-05-03]*  
+     (a) Widow  
+     (b) Widower  
+     (c) Spinster  
+     (d) Bachelor
 
-     answer: b — What can we do but sit and wait?  
+     answer: b — Widower  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) What can we do but sit and wait?** এখানে ‘but’ অর্থ ‘except/ছাড়া’— preposition হিসেবে ব্যবহৃত।
+     **সঠিক উত্তর: (b) Widower।** যে পুরুষের স্ত্রী মারা গেছেন তিনি ‘Widower’ (বিপত্নীক); নারীর ক্ষেত্রে ‘Widow’ (বিধবা)।
 
      </blockquote>
      </details>
 
-140. **‘Please write to me at the above address.’ The word ‘above’ in this sentence is a/an-** *[40th BCS 2019-05-03]*  
-     (a) noun  
-     (b) adjective  
-     (c) pronoun  
-     (d) adverb
+140. **Which word is similar to ‘appal’?** *[40th BCS 2019-05-03]*  
+     (a) deceive  
+     (b) confuse  
+     (c) dismay  
+     (d) solicit
 
-     answer: b — adjective  
+     answer: c — dismay  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (b) adjective।** এখানে ‘above’ শব্দটি ‘address’ বিশেষ্যের আগে বসে তাকে বিশেষিত করছে (কোন ঠিকানা— উপরে উল্লিখিতটি), তাই এটি adjective।
+     **সঠিক উত্তর: (c) dismay।** ‘Appal’ অর্থ আতঙ্কিত/হতভম্ব করা, যার কাছাকাছি সমার্থক ‘dismay’ (হতাশ/বিহ্বল করা)।
 
      </blockquote>
      </details>
 
-141. **In which sentence is the word ‘past’ used as a preposition?** *[40th BCS 2019-05-03]*  
-     (a) Writing letters is a thing of the past.  
-     (b) I look back on the past without regret.  
-     (c) I called out to him as he ran past.  
-     (d) Tania was a wonderful singer, but she’s past her prime.
+141. **Which word means the opposite of ‘dearth’?** *[40th BCS 2019-05-03]*  
+     (a) lack  
+     (b) abundance  
+     (c) poverty  
+     (d) shortage
 
-     answer: d — Tania was a wonderful singer, but she’s past her prime.  
+     answer: b — abundance  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d)।** ‘past her prime’-এ ‘past’ noun ‘prime’-এর সঙ্গে সম্পর্ক স্থাপন করছে (beyond), তাই এখানে এটি preposition। (a,b-তে noun; c-তে adverb।)
+     **সঠিক উত্তর: (b) abundance।** ‘Dearth’ অর্থ অভাব/স্বল্পতা; এর বিপরীত ‘abundance’ (প্রাচুর্য)। বাকিগুলো প্রায় সমার্থক।
 
      </blockquote>
      </details>
 
-142. **Identify the word which remains the same in its plural form :** *[40th BCS 2019-05-03]*  
-     (a) aircraft  
-     (b) intention  
-     (c) mouse  
-     (d) thesis
+142. **An extra message added at the end of a letter after it is signed is called-** *[40th BCS 2019-05-03]*  
+     (a) Corrigendum  
+     (b) Postscript  
+     (c) NB  
+     (d) RSVP
 
-     answer: a — aircraft  
+     answer: b — Postscript  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) aircraft।** ‘aircraft’ শব্দের একবচন ও বহুবচন একই। (mouse→mice, thesis→theses, intention→intentions।)
+     **সঠিক উত্তর: (b) Postscript।** স্বাক্ষরের পর চিঠির শেষে যোগ করা বাড়তি বার্তাকে ‘Postscript’ (P.S.) বলা হয়।
 
      </blockquote>
      </details>
 
-143. **Identify the determiner in the following sentence : ‘I have no news for you.’** *[40th BCS 2019-05-03]*  
-     (a) have  
-     (b) news  
-     (c) no  
-     (d) for
+143. **A person who believes that laws and governments are not necessary is known as–** *[39th BCS 2018-08-03]*  
+     (a) a militant  
+     (b) an anarchist  
+     (c) a terrorist  
+     (d) an extremist
 
-     answer: c — no  
+     answer: b — an anarchist  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (c) no।** ‘no’ বিশেষ্য ‘news’-এর পরিমাণ/সংখ্যা নির্ধারণ করছে, তাই এটি determiner।
+     **সঠিক উত্তর: (b) an anarchist।** যিনি আইন ও সরকারকে অপ্রয়োজনীয় মনে করেন এবং রাষ্ট্রহীনতায় বিশ্বাস করেন তিনি ‘anarchist’ (নৈরাজ্যবাদী)।
 
      </blockquote>
      </details>
 
-144. **‘A lost opportunity never returns.’ Here ‘lost’ is a–** *[40th BCS 2019-05-03]*  
-     (a) gerund  
-     (b) verbal noun  
-     (c) gerundial infinitive  
-     (d) participle
+144. **The word ‘florid’ indicates-** *[39th BCS 2018-08-03]*  
+     (a) flour  
+     (b) foliage  
+     (c) floor  
+     (d) flower
 
-     answer: d — participle  
+     answer: d — flower  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) participle।** ‘lost’ এখানে past participle হিসেবে ‘opportunity’ বিশেষ্যকে বিশেষিত করছে (adjective-এর কাজ করছে)।
+     **সঠিক উত্তর: (d) flower।** ‘Florid’ শব্দটি ল্যাটিন ‘flos/floris’ (ফুল) থেকে উদ্ভূত; অর্থ ফুলেল/রঙচঙে/রক্তিম।
 
      </blockquote>
      </details>
 
-145. **He went to ___ hospital because he had ____ heart attack.** *[39th BCS 2018-08-03]*  
-     (a) no article, an  
-     (b) a, an  
-     (c) the, no article  
-     (d) no article, a
+145. **Cricket is a kind of play. It is also a kind of -** *[39th BCS 2018-08-03]*  
+     (a) insect  
+     (b) food  
+     (c) bird  
+     (d) flower
 
-     answer: d — no article, a  
+     answer: a — insect  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) no article, a।** চিকিৎসার উদ্দেশ্যে ‘went to hospital’-এ article লাগে না; আর ‘heart attack’ গণনাযোগ্য ও ব্যঞ্জনধ্বনি দিয়ে শুরু বলে ‘a’ বসে।
+     **সঠিক উত্তর: (a) insect।** ‘Cricket’ শব্দের একটি অর্থ খেলা, আরেকটি অর্থ ঝিঁঝিঁ পোকা (একটি পতঙ্গ)।
 
      </blockquote>
      </details>
 
-146. **The warning of the authority falls on deaf ears. Here warning does the function of–** *[39th BCS 2018-08-03]*  
-     (a) adverb  
-     (b) adjective  
-     (c) verb  
-     (d) noun
+146. **A soporific speech is likely to–** *[39th BCS 2018-08-03]*  
+     (a) be incomprehensible  
+     (b) appeal primarily to emotions  
+     (c) put one to sleep  
+     (d) stimulate action
 
-     answer: d — noun  
+     answer: c — put one to sleep  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) noun।** এখানে ‘The warning’ বাক্যের কর্তা (subject) হিসেবে বসেছে এবং ‘of the authority’ দিয়ে বিশেষিত— তাই এটি noun।
+     **সঠিক উত্তর: (c) put one to sleep।** ‘Soporific’ অর্থ ঘুম-উদ্রেককারী; এমন বক্তৃতা শ্রোতাকে ঘুম পাড়িয়ে দেওয়ার মতো একঘেয়ে।
 
      </blockquote>
      </details>
 
-147. **What is the plural number of ‘ovum’?** *[39th BCS 2018-08-03]*  
-     (a) ovams  
-     (b) ovumes  
-     (c) ovums  
-     (d) ova
+147. **Select the word with right spelling-** *[39th BCS 2018-08-03]*  
+     (a) Schizophrenia  
+     (b) Seizophrania  
+     (c) Scizophrenia  
+     (d) Schizophrania
 
-     answer: d — ova  
+     answer: a — Schizophrenia  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (d) ova।** ল্যাটিন শব্দ ‘ovum’ (ডিম্বাণু)-এর বহুবচন ‘ova’।
+     **সঠিক উত্তর: (a) Schizophrenia।** মানসিক রোগ ‘Schizophrenia’-র শুদ্ধ বানান; বাকিগুলো ভুল।
 
      </blockquote>
      </details>
 
-148. **‘There was a small reception following the wedding’. The word ‘following’ in the sentence above is a/an-** *[39th BCS 2018-08-03]*  
-     (a) preposition  
-     (b) adjective  
-     (c) adverb  
-     (d) noun
+148. **Love for the whole world is called-** *[39th BCS 2018-08-03]*  
+     (a) philanthropy  
+     (b) misogyny  
+     (c) benevolence  
+     (d) misanthropy
 
-     answer: a — preposition  
+     answer: a — philanthropy  
 
      <details>
      <summary><b>Explanation</b></summary>
      <blockquote>
 
-     **সঠিক উত্তর: (a) preposition।** এখানে ‘following’ = ‘after’ অর্থে ‘the wedding’ বিশেষ্যের সঙ্গে সম্পর্ক স্থাপন করছে, তাই এটি preposition।
+     **সঠিক উত্তর: (a) philanthropy।** ‘Philanthropy’ অর্থ মানবপ্রেম/গোটা বিশ্বের প্রতি ভালোবাসা ও কল্যাণকামিতা। (misanthropy=মানববিদ্বেষ, misogyny=নারীবিদ্বেষ।)
 
      </blockquote>
      </details>
 
-## Clause & Sentence Types (24)
+149. **When we want to mean a government by the richest class we use the term-** *[39th BCS 2018-08-03]*  
+     (a) Oligarchy  
+     (b) Plutocracy  
+     (c) Cryptocracy  
+     (d) Aristocracy
 
-149. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
+     answer: b — Plutocracy  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Plutocracy।** ধনিক শ্রেণির শাসনকে ‘Plutocracy’ বলে। (Oligarchy=গুটিকয়েকের শাসন, Aristocracy=অভিজাততন্ত্র।)
+
+     </blockquote>
+     </details>
+
+150. **Hospitals __ the sick.** *[39th BCS 2018-08-03]*  
+     (a) operate  
+     (b) treat  
+     (c) admit  
+     (d) nurse
+
+     answer: b — treat  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) treat।** ‘Hospitals treat the sick’— হাসপাতাল রোগীদের চিকিৎসা করে; বাক্যের সাধারণ অর্থে ‘treat’ সবচেয়ে উপযুক্ত।
+
+     </blockquote>
+     </details>
+
+151. **The world ‘culinary’ is related to** *[39th BCS 2018-08-03]*  
+     (a) printing  
+     (b) cooking  
+     (c) dress  
+     (d) musical instruments
+
+     answer: b — cooking  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) cooking।** ‘Culinary’ অর্থ রান্না/রন্ধন-সংক্রান্ত।
+
+     </blockquote>
+     </details>
+
+152. **‘Panacea’ means-** *[39th BCS 2018-08-03]*  
+     (a) Cure-all  
+     (b) Pancreatic  
+     (c) Widespread disease  
+     (d) Gland
+
+     answer: a — Cure-all  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Cure-all।** ‘Panacea’ অর্থ সর্বরোগহর ঔষধ— সব সমস্যার সমাধান।
+
+     </blockquote>
+     </details>
+
+153. **কোন শব্দযুগলটি ভিন্ন?** *[39th BCS 2018-08-03]*  
+     (a) False, True  
+     (b) Sharp, Blunt  
+     (c) Love, Affection  
+     (d) Abundance, Scarcity
+
+     answer: c — Love, Affection  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Love, Affection।** এই জোড়াটি সমার্থক; বাকি তিনটি জোড়া বিপরীতার্থক (antonym)। তাই ‘Love, Affection’ ভিন্ন।
+
+     </blockquote>
+     </details>
+
+154. **Which of the following words has been formed with a prefix?** *[39th BCS 2018-08-03]*  
+     (a) Amoral  
+     (b) Authentic  
+     (c) Amnesia  
+     (d) Aspersions
+
+     answer: a — Amoral  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Amoral।** ‘a-’ একটি নঞর্থক prefix (নেই/বিহীন অর্থে); ‘a + moral = Amoral’ (নীতিনিরপেক্ষ)। বাকিগুলোতে ‘a’ শব্দের অবিচ্ছেদ্য অংশ।
+
+     </blockquote>
+     </details>
+
+155. **লেফটেন্যান্ট জেনারেল শব্দের সঠিক ইংরেজি বানান কোনটি?** *[39th BCS 2018-08-03]*  
+     (a) Lieaftenant  
+     (b) Leaftenant  
+     (c) Leiftenant  
+     (d) Lieutenant
+
+     answer: d — Lieutenant  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Lieutenant।** ‘Lieutenant’-এর শুদ্ধ বানান; বাকিগুলো ভুল।
+
+     </blockquote>
+     </details>
+
+156. **‘Geriatrics’ is the branch of medicine concerned with the diseases and care of-** *[39th BCS 2018-08-03]*  
+     (a) newly-weds  
+     (b) old women  
+     (c) newborn babies  
+     (d) old people
+
+     answer: d — old people  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) old people।** ‘Geriatrics’ হলো বৃদ্ধদের রোগ ও সেবা-সংক্রান্ত চিকিৎসাশাস্ত্রের শাখা। (নবজাতক নিয়ে Pediatrics।)
+
+     </blockquote>
+     </details>
+
+157. **Which word is closest in meaning to ‘Franchise’?** *[38th BCS 2017-12-29]*  
+     (a) utility  
+     (b) frankness  
+     (c) privilege  
+     (d) superficial
+
+     answer: c — privilege  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) privilege।** ‘Franchise’ অর্থ বিশেষ অধিকার/ভোটাধিকার/সুবিধা, যার নিকটতম সমার্থক ‘privilege’।
+
+     </blockquote>
+     </details>
+
+158. **Which one is the correct antonym of ‘frugal’?** *[38th BCS 2017-12-29]*  
+     (a) Extraordinary  
+     (b) spendthrift  
+     (c) economical  
+     (d) authentic
+
+     answer: b — spendthrift  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) spendthrift।** ‘frugal’ অর্থ মিতব্যয়ী; এর বিপরীত ‘spendthrift’ (অপব্যয়ী)। (economical প্রায় সমার্থক।)
+
+     </blockquote>
+     </details>
+
+159. **A speech of too many word is called–** *[38th BCS 2017-12-29]*  
+     (a) A big speech  
+     (b) Maiden speech  
+     (c) An unimportant speech  
+     (d) A verbose speech
+
+     answer: d — A verbose speech  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) A verbose speech।** বাহুল্যপূর্ণ, বেশি শব্দের বক্তৃতাকে ‘verbose speech’ বলে।
+
+     </blockquote>
+     </details>
+
+160. **The word ‘Panegyric’ means -** *[38th BCS 2017-12-29]*  
+     (a) Criticism  
+     (b) Elaborate praise  
+     (c) Curse  
+     (d) High sound
+
+     answer: b — Elaborate praise  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Elaborate praise।** ‘Panegyric’ অর্থ উচ্চ প্রশংসা/স্তুতিবাক্য।
+
+     </blockquote>
+     </details>
+
+161. **Select the correctly spelt word:** *[38th BCS 2017-12-29]*  
+     (a) heterogeneous  
+     (b) hetarogeneous  
+     (c) hetrogeneous  
+     (d) hetroganeous
+
+     answer: a — heterogeneous  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) heterogeneous।** শুদ্ধ বানান ‘heterogeneous’ (বিষমজাতীয়); বাকিগুলো ভুল।
+
+     </blockquote>
+     </details>
+
+## Clause & Sentence Types (26)
+
+162. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
      (a) relative clause  
      (b) noun clause  
      (c) adverbial clause  
@@ -2573,7 +2794,7 @@
      </blockquote>
      </details>
 
-150. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
+163. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
      (a) transition sentence  
      (b) topic sentence  
      (c) supporting sentence  
@@ -2590,7 +2811,7 @@
      </blockquote>
      </details>
 
-151. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
+164. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
      (a) Eigher you do it or you will be fined  
      (b) Unless you do it, you will be fined  
      (c) Do it or I shall fine you  
@@ -2609,7 +2830,7 @@
      </blockquote>
      </details>
 
-152. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
+165. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
      (a) noun clause  
      (b) adverbial clause  
      (c) adjective clause  
@@ -2628,7 +2849,7 @@
      </blockquote>
      </details>
 
-153. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
+166. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
      (a) Complex  
      (b) Simple  
      (c) Compound  
@@ -2645,7 +2866,7 @@
      </blockquote>
      </details>
 
-154. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
+167. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
      (a) adjective clause  
      (b) noun clause  
      (c) adverbial clause  
@@ -2662,7 +2883,7 @@
      </blockquote>
      </details>
 
-155. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
+168. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
      (a) His father has died five years ago.  
      (b) His father died five years ago.  
      (c) His father has died for five years.  
@@ -2679,7 +2900,7 @@
      </blockquote>
      </details>
 
-156. **He is a man to depend on. The underlined part (to depend on) is ______ .** *[46th BCS 2024-04-26]*  
+169. **He is a man to depend on. The underlined part (to depend on) is ______ .** *[46th BCS 2024-04-26]*  
      (a) a noun phrase  
      (b) an adjective phrase  
      (c) an adverbial phrase  
@@ -2696,7 +2917,7 @@
      </blockquote>
      </details>
 
-157. **His dream that he will be a B.C.S cadre finally came true. The underlined part (that he will be a B.C.S cadre) is ---** *[46th BCS 2024-04-26]*  
+170. **His dream that he will be a B.C.S cadre finally came true. The underlined part (that he will be a B.C.S cadre) is ---** *[46th BCS 2024-04-26]*  
      (a) a noun clause  
      (b) an adjective clause  
      (c) an independent clause  
@@ -2713,7 +2934,7 @@
      </blockquote>
      </details>
 
-158. **Which of the following is a correct simple sentence?** *[46th BCS 2024-04-26]*  
+171. **Which of the following is a correct simple sentence?** *[46th BCS 2024-04-26]*  
      (a) All that glitters is not gold  
      (b) All’s well that ends well  
      (c) Do or die  
@@ -2730,7 +2951,7 @@
      </blockquote>
      </details>
 
-159. **Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’** *[46th BCS 2024-04-26]*  
+172. **Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’** *[46th BCS 2024-04-26]*  
      (a) A man who is corrupt cannot respect others  
      (b) A man does not respect others who are corrupt.  
      (c) A man who is corrupt cannot win the respect of others.  
@@ -2747,7 +2968,7 @@
      </blockquote>
      </details>
 
-160. **Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’** *[46th BCS 2024-04-26]*  
+173. **Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’** *[46th BCS 2024-04-26]*  
      (a) Is there any other player in this team who is as good as Zaman?  
      (b) Who is the best player than Zaman in this team?  
      (c) Is there any other players in this team who is as good as Zaman?  
@@ -2764,7 +2985,7 @@
      </blockquote>
      </details>
 
-161. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
+174. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
      (a) There are trees on the both sides of the road.  
      (b) There are trees on both the sides of the road.  
      (c) There are trees, on the side of the road.  
@@ -2781,7 +3002,7 @@
      </blockquote>
      </details>
 
-162. **Identify the correct sentence:** *[45th BCS 2023-05-19]*  
+175. **Identify the correct sentence:** *[45th BCS 2023-05-19]*  
      (a) She speaks English like English  
      (b) She speaks the English like English  
      (c) She speaks the English like the English  
@@ -2798,7 +3019,7 @@
      </blockquote>
      </details>
 
-163. **Identify the imperative sentence:** *[45th BCS 2023-05-19]*  
+176. **Identify the imperative sentence:** *[45th BCS 2023-05-19]*  
      (a) Shut up!  
      (b) Shahin is playing football.  
      (c) I shall cook dinner now.  
@@ -2815,7 +3036,7 @@
      </blockquote>
      </details>
 
-164. **‘Walk fast lest you should miss the train’. This is a––** *[45th BCS 2023-05-19]*  
+177. **‘Walk fast lest you should miss the train’. This is a––** *[45th BCS 2023-05-19]*  
      (a) Simple sentence  
      (b) Compound sentence  
      (c) Complex sentence  
@@ -2832,7 +3053,7 @@
      </blockquote>
      </details>
 
-165. **Sitting happily
+178. **Sitting happily
         _, the chicken laid eggs. The underlined part is a/an-** *[44th BCS 2022-05-27]*  
      (a) noun clause  
      (b) subordinate clause  
@@ -2850,7 +3071,7 @@
      </blockquote>
      </details>
 
-166. **Choose the correct comparative form of the sentence: ‘Very few boys are as industrious as Zaman.’** *[44th BCS 2022-05-27]*  
+179. **Choose the correct comparative form of the sentence: ‘Very few boys are as industrious as Zaman.’** *[44th BCS 2022-05-27]*  
      (a) Zaman is one of the most industrious boys.  
      (b) Zaman is more industrious than most other boys.  
      (c) Zaman is really industrious like other boys.  
@@ -2867,7 +3088,7 @@
      </blockquote>
      </details>
 
-167. **Identify the correct sentence:** *[43rd BCS 2021-10-29]*  
+180. **Identify the correct sentence:** *[43rd BCS 2021-10-29]*  
      (a) The girl burst out tears.  
      (b) The girl burst into tears.  
      (c) The girl burst with tears.  
@@ -2884,7 +3105,7 @@
      </blockquote>
      </details>
 
-168. **Which one is a correct sentence?** *[41st BCS 2021-03-19]*  
+181. **Which one is a correct sentence?** *[41st BCS 2021-03-19]*  
      (a) The doctor found my pulse.  
      (b) The doctor took my pulse.  
      (c) The doctor examined my pulse  
@@ -2901,7 +3122,7 @@
      </blockquote>
      </details>
 
-169. **Select the correct comparative form of the sentence ‘A string of pearls was not so bright as her teeth.’** *[41st BCS 2021-03-19]*  
+182. **Select the correct comparative form of the sentence ‘A string of pearls was not so bright as her teeth.’** *[41st BCS 2021-03-19]*  
      (a) Her teeth was more brighter than a string of pearls.  
      (b) Her teeth were brighter than a string of pearls.  
      (c) A string of pearls was brighter than her teeth.  
@@ -2918,7 +3139,7 @@
      </blockquote>
      </details>
 
-170. **‘To win a prize is my ambition.’ The underlined part of the sentence is a/an-** *[41st BCS 2021-03-19]*  
+183. **‘To win a prize is my ambition.’ The underlined part of the sentence is a/an-** *[41st BCS 2021-03-19]*  
      (a) adjective phrase  
      (b) noun phrase  
      (c) adverb phrase  
@@ -2935,7 +3156,7 @@
      </blockquote>
      </details>
 
-171. **‘He ran with great speed.’ The underlined part of the sentence is a–** *[40th BCS 2019-05-03]*  
+184. **‘He ran with great speed.’ The underlined part of the sentence is a–** *[40th BCS 2019-05-03]*  
      (a) noun phrase  
      (b) adverb phrase  
      (c) adjective phrase  
@@ -2952,7 +3173,7 @@
      </blockquote>
      </details>
 
-172. **‘We must not be late, else we will miss the train.’ This is a-** *[40th BCS 2019-05-03]*  
+185. **‘We must not be late, else we will miss the train.’ This is a-** *[40th BCS 2019-05-03]*  
      (a) compound sentence  
      (b) complex sentence  
      (c) simple sentence  
@@ -2969,9 +3190,43 @@
      </blockquote>
      </details>
 
-## Idioms, Phrases & Proverbs (22)
+186. **Select the right compound structure of the sentence: “Though he is poor, he is honest”.** *[38th BCS 2017-12-29]*  
+     (a) He is poor and honest  
+     (b) As he is poor, he is honest  
+     (c) He is poor but honest  
+     (d) Since he is poor, he is honest
 
-173. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
+     answer: c — He is poor but honest  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) He is poor but honest।** বিপরীত ভাব প্রকাশে complex ‘Though...’ কে compound-এ রূপান্তরে সংযোজক ‘but’ ব্যবহৃত হয়।
+
+     </blockquote>
+     </details>
+
+187. **‘Strike while the iron is hot’ is an example of –** *[38th BCS 2017-12-29]*  
+     (a) Noun clause  
+     (b) Adjective clause  
+     (c) Adverbial clause  
+     (d) Subordinate clause
+
+     answer: c — Adverbial clause  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Adverbial clause।** ‘while the iron is hot’ সময় নির্দেশ করে মূল ক্রিয়াকে বিশেষিত করছে, তাই এটি adverbial clause (of time)।
+
+     </blockquote>
+     </details>
+
+## Idioms, Phrases & Proverbs (24)
+
+188. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
      (a) bad weather is often replaced by good weather  
      (b) clouds often have shining surroundings  
      (c) every difficult situation has a more hopeful aspect though not apparent at the beginning  
@@ -2988,7 +3243,7 @@
      </blockquote>
      </details>
 
-174. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
+189. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
      (a) to open fire  
      (b) to take a photograph  
      (c) to make try  
@@ -3005,7 +3260,7 @@
      </blockquote>
      </details>
 
-175. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
+190. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
      (a) outside  
      (b) out of  
      (c) inside  
@@ -3022,7 +3277,7 @@
      </blockquote>
      </details>
 
-176. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
+191. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
      (a) a slice of the cake  
      (b) an attractive but unnecessary addition  
      (c) an attractive service  
@@ -3041,7 +3296,7 @@
      </blockquote>
      </details>
 
-177. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
+192. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
      (a) Leave on holidays  
      (b) Spending time in France  
      (c) Leave without permission  
@@ -3058,7 +3313,7 @@
      </blockquote>
      </details>
 
-178. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
+193. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
      (a) someone a task to do  
      (b) To praise someone for his task  
      (c) To rebuke someone  
@@ -3075,7 +3330,7 @@
      </blockquote>
      </details>
 
-179. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
+194. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
      (a) detect bad smell  
      (b) be in a bad mood  
      (c) suspect something wrong  
@@ -3092,7 +3347,7 @@
      </blockquote>
      </details>
 
-180. **Find out the meaning of the following phrase: By and large** *[46th BCS 2024-04-26]*  
+195. **Find out the meaning of the following phrase: By and large** *[46th BCS 2024-04-26]*  
      (a) very large  
      (b) on the whole  
      (c) far away  
@@ -3109,7 +3364,7 @@
      </blockquote>
      </details>
 
-181. **Choose the best alternative for the underlined. He went back on his promise of voting for me** *[46th BCS 2024-04-26]*  
+196. **Choose the best alternative for the underlined. He went back on his promise of voting for me** *[46th BCS 2024-04-26]*  
      (a) withdrew  
      (b) forgot  
      (c) reinforced  
@@ -3126,7 +3381,7 @@
      </blockquote>
      </details>
 
-182. **‘Let the cat out of the bag’ means ––** *[46th BCS 2024-04-26]*  
+197. **‘Let the cat out of the bag’ means ––** *[46th BCS 2024-04-26]*  
      (a) bring out a cat from a bag  
      (b) let a cat move at large  
      (c) reveal a secret carelessly  
@@ -3143,7 +3398,7 @@
      </blockquote>
      </details>
 
-183. **The phrase “Achilles’ heel” means––** *[45th BCS 2023-05-19]*  
+198. **The phrase “Achilles’ heel” means––** *[45th BCS 2023-05-19]*  
      (a) a strong point  
      (b) a strong solution  
      (c) a weak point  
@@ -3160,7 +3415,7 @@
      </blockquote>
      </details>
 
-184. **When one makes a promise, one must not go ––– on it.** *[45th BCS 2023-05-19]*  
+199. **When one makes a promise, one must not go ––– on it.** *[45th BCS 2023-05-19]*  
      (a) forward  
      (b) back  
      (c) by  
@@ -3177,7 +3432,7 @@
      </blockquote>
      </details>
 
-185. **I can’t put up with him any more. Here “put up with” means:** *[45th BCS 2023-05-19]*  
+200. **I can’t put up with him any more. Here “put up with” means:** *[45th BCS 2023-05-19]*  
      (a) To protect  
      (b) To terminate  
      (c) To tolerate  
@@ -3194,7 +3449,7 @@
      </blockquote>
      </details>
 
-186. **‘By and large’ means-** *[44th BCS 2022-05-27]*  
+201. **‘By and large’ means-** *[44th BCS 2022-05-27]*  
      (a) everywhere  
      (b) very large  
      (c) mostly  
@@ -3211,7 +3466,7 @@
      </blockquote>
      </details>
 
-187. **‘To get along with’ means-** *[44th BCS 2022-05-27]*  
+202. **‘To get along with’ means-** *[44th BCS 2022-05-27]*  
      (a) to adjust  
      (b) to interest  
      (c) to accompany  
@@ -3228,7 +3483,7 @@
      </blockquote>
      </details>
 
-188. **The phrase ‘dog days’ means-** *[43rd BCS 2021-10-29]*  
+203. **The phrase ‘dog days’ means-** *[43rd BCS 2021-10-29]*  
      (a) hot weather  
      (b) cold shower  
      (c) rain-soaked streets  
@@ -3245,7 +3500,7 @@
      </blockquote>
      </details>
 
-189. **Fill in the blank : ‘She went to New Market ––’** *[43rd BCS 2021-10-29]*  
+204. **Fill in the blank : ‘She went to New Market ––’** *[43rd BCS 2021-10-29]*  
      (a) on foot  
      (b) on feet  
      (c) by foot  
@@ -3262,7 +3517,7 @@
      </blockquote>
      </details>
 
-190. **Fill in the gap: Birds fly ____ in the sky.** *[43rd BCS 2021-10-29]*  
+205. **Fill in the gap: Birds fly ____ in the sky.** *[43rd BCS 2021-10-29]*  
      (a) random  
      (b) at large  
      (c) at a stitch  
@@ -3279,7 +3534,7 @@
      </blockquote>
      </details>
 
-191. **The phrase ‘sine die’ means-** *[43rd BCS 2021-10-29]*  
+206. **The phrase ‘sine die’ means-** *[43rd BCS 2021-10-29]*  
      (a) half-heartedly  
      (b) doubtfully  
      (c) fixed  
@@ -3296,7 +3551,7 @@
      </blockquote>
      </details>
 
-192. **“Giveing someone the cold should” means-** *[42nd BCS (Special-Health) 2021-02-26]*  
+207. **“Giveing someone the cold should” means-** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) to torture somebody  
      (b) to harm someone  
      (c) to appreciate someone  
@@ -3313,7 +3568,7 @@
      </blockquote>
      </details>
 
-193. **‘Give somebody a piece of you mind’ means to-** *[41st BCS 2021-03-19]*  
+208. **‘Give somebody a piece of you mind’ means to-** *[41st BCS 2021-03-19]*  
      (a) tell someone that you are very angry with them.  
      (b) say exactly what you feel or think.  
      (c) return or to help somebody return to a normal situation.  
@@ -3330,7 +3585,7 @@
      </blockquote>
      </details>
 
-194. **The saying ‘enough is enough’ is used when you want–** *[40th BCS 2019-05-03]*  
+209. **The saying ‘enough is enough’ is used when you want–** *[40th BCS 2019-05-03]*  
      (a) something to continue  
      (b) something to stop  
      (c) something to continue until it’s enough  
@@ -3347,9 +3602,43 @@
      </blockquote>
      </details>
 
-## Preposition (20)
+210. **‘Once in a blue moon’ means-** *[38th BCS 2017-12-29]*  
+     (a) always  
+     (b) very rarely  
+     (c) nearly  
+     (d) hourly
 
-195. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
+     answer: b — very rarely  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) very rarely।** ‘Once in a blue moon’ বাগধারার অর্থ খুব কদাচিৎ।
+
+     </blockquote>
+     </details>
+
+211. **Choose the meaning of the idiom- ‘Take the bull by the horns’.** *[38th BCS 2017-12-29]*  
+     (a) To challenge the enemy with courage  
+     (b) Force the enemy to submit  
+     (c) Out of one’s wit  
+     (d) Surrender before the enemy
+
+     answer: a — To challenge the enemy with courage  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a)।** ‘Take the bull by the horns’ অর্থ সাহসের সঙ্গে কঠিন পরিস্থিতির/শত্রুর মুখোমুখি হওয়া।
+
+     </blockquote>
+     </details>
+
+## Preposition (23)
+
+212. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
      (a) at  
      (b) to  
      (c) in  
@@ -3366,7 +3655,7 @@
      </blockquote>
      </details>
 
-196. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
+213. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
      (a) adjective  
      (b) noun  
      (c) preposition  
@@ -3383,7 +3672,7 @@
      </blockquote>
      </details>
 
-197. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
+214. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
      (a) because  
      (b) since  
      (c) because of  
@@ -3400,7 +3689,7 @@
      </blockquote>
      </details>
 
-198. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
+215. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
      (a) of  
      (b) for  
      (c) about  
@@ -3417,7 +3706,7 @@
      </blockquote>
      </details>
 
-199. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
+216. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
      (a) noun  
      (b) verb  
      (c) adverb  
@@ -3434,7 +3723,7 @@
      </blockquote>
      </details>
 
-200. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
+217. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
      (a) with  
      (b) to  
      (c) of  
@@ -3451,7 +3740,7 @@
      </blockquote>
      </details>
 
-201. **The snow swirls _____ the valley.** *[46th BCS 2024-04-26]*  
+218. **The snow swirls _____ the valley.** *[46th BCS 2024-04-26]*  
      (a) up  
      (b) in  
      (c) down  
@@ -3468,7 +3757,7 @@
      </blockquote>
      </details>
 
-202. **There is a coffee shop ____ the street.** *[46th BCS 2024-04-26]*  
+219. **There is a coffee shop ____ the street.** *[46th BCS 2024-04-26]*  
      (a) at  
      (b) on  
      (c) before  
@@ -3485,7 +3774,7 @@
      </blockquote>
      </details>
 
-203. **He does not adhere ––– any principle.** *[45th BCS 2023-05-19]*  
+220. **He does not adhere ––– any principle.** *[45th BCS 2023-05-19]*  
      (a) by  
      (b) in  
      (c) at  
@@ -3502,7 +3791,7 @@
      </blockquote>
      </details>
 
-204. **The train is running ––– forty miles an hour.** *[45th BCS 2023-05-19]*  
+221. **The train is running ––– forty miles an hour.** *[45th BCS 2023-05-19]*  
      (a) on  
      (b) to  
      (c) at  
@@ -3519,7 +3808,7 @@
      </blockquote>
      </details>
 
-205. **He divided the money ––– the two children.** *[45th BCS 2023-05-19]*  
+222. **He divided the money ––– the two children.** *[45th BCS 2023-05-19]*  
      (a) between  
      (b) over  
      (c) among  
@@ -3536,7 +3825,7 @@
      </blockquote>
      </details>
 
-206. **Anger may be compared ––– fire.** *[45th BCS 2023-05-19]*  
+223. **Anger may be compared ––– fire.** *[45th BCS 2023-05-19]*  
      (a) to  
      (b) within  
      (c) against  
@@ -3553,7 +3842,7 @@
      </blockquote>
      </details>
 
-207. **Select the appropriate preposition: ‘Are you doing’ anything special ____ the weekend?’** *[44th BCS 2022-05-27]*  
+224. **Select the appropriate preposition: ‘Are you doing’ anything special ____ the weekend?’** *[44th BCS 2022-05-27]*  
      (a) at  
      (b) with  
      (c) on  
@@ -3570,7 +3859,7 @@
      </blockquote>
      </details>
 
-208. **Identify the appropriate preposition: Your opinion is identical ____ mine.** *[44th BCS 2022-05-27]*  
+225. **Identify the appropriate preposition: Your opinion is identical ____ mine.** *[44th BCS 2022-05-27]*  
      (a) for  
      (b) in  
      (c) with  
@@ -3587,7 +3876,7 @@
      </blockquote>
      </details>
 
-209. **Do you have any money ___ you? Fill in the blank with appropriate preposition:** *[43rd BCS 2021-10-29]*  
+226. **Do you have any money ___ you? Fill in the blank with appropriate preposition:** *[43rd BCS 2021-10-29]*  
      (a) to  
      (b) over  
      (c) in  
@@ -3604,7 +3893,7 @@
      </blockquote>
      </details>
 
-210. **Would you please find out Bangladesh ––– the map.** *[42nd BCS (Special-Health) 2021-02-26]*  
+227. **Would you please find out Bangladesh ––– the map.** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) in  
      (b) on  
      (c) over  
@@ -3621,7 +3910,7 @@
      </blockquote>
      </details>
 
-211. **When Ushashi entered ––– the room everybody stopped talking.** *[41st BCS 2021-03-19]*  
+228. **When Ushashi entered ––– the room everybody stopped talking.** *[41st BCS 2021-03-19]*  
      (a) into  
      (b) in  
      (c) to  
@@ -3638,7 +3927,7 @@
      </blockquote>
      </details>
 
-212. **‘Call me if you have any problems regarding your work’. Here ‘regarding’ is a/an-** *[41st BCS 2021-03-19]*  
+229. **‘Call me if you have any problems regarding your work’. Here ‘regarding’ is a/an-** *[41st BCS 2021-03-19]*  
      (a) gerund  
      (b) apposition  
      (c) preposition  
@@ -3655,7 +3944,7 @@
      </blockquote>
      </details>
 
-213. **Fill in the blank: As she was talking he suddenly broke ___, saying, ‘That’s a lie’** *[40th BCS 2019-05-03]*  
+230. **Fill in the blank: As she was talking he suddenly broke ___, saying, ‘That’s a lie’** *[40th BCS 2019-05-03]*  
      (a) off  
      (b) in  
      (c) down  
@@ -3672,7 +3961,7 @@
      </blockquote>
      </details>
 
-214. **Fill in the blank : You may go for a walk if you feel __ it.** *[40th BCS 2019-05-03]*  
+231. **Fill in the blank : You may go for a walk if you feel __ it.** *[40th BCS 2019-05-03]*  
      (a) about  
      (b) on  
      (c) like  
@@ -3689,9 +3978,60 @@
      </blockquote>
      </details>
 
-## Voice (15)
+232. **Choose the correct sentence:** *[38th BCS 2017-12-29]*  
+     (a) He refrained to take any drastic action  
+     (b) He refrained on taking any drastic action  
+     (c) He refrained in taking any drastic action  
+     (d) He refrained from taking any drastic action
 
-215. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
+     answer: d — He refrained from taking any drastic action  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d)।** ‘refrain’-এর সঙ্গে preposition ‘from’ বসে এবং পরে gerund আসে— ‘refrained from taking’।
+
+     </blockquote>
+     </details>
+
+233. **Choose the appropriate preposition in the blank of the following sentence: Eight men were concerned ____ the plot.** *[38th BCS 2017-12-29]*  
+     (a) at  
+     (b) with  
+     (c) in  
+     (d) for
+
+     answer: c — in  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) in।** কোনো কাজ/ষড়যন্ত্রে জড়িত বোঝাতে ‘concerned in’ ব্যবহৃত হয়।
+
+     </blockquote>
+     </details>
+
+234. **‘Among’ is a preposition that is used when __ people are involved.** *[38th BCS 2017-12-29]*  
+     (a) two  
+     (b) more than two  
+     (c) two or more than two  
+     (d) four only
+
+     answer: b — more than two  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) more than two।** দুইয়ের অধিক ব্যক্তি/বস্তুর ক্ষেত্রে ‘among’ এবং কেবল দুইয়ের ক্ষেত্রে ‘between’ ব্যবহৃত হয়।
+
+     </blockquote>
+     </details>
+
+## Voice (16)
+
+235. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
      (a) He was believed to be an honest leader  
      (b) He was believed to have been an honest leader  
      (c) He has been believed to be an honest leader  
@@ -3708,7 +4048,7 @@
      </blockquote>
      </details>
 
-216. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
+236. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
      (a) The despot had been thought to be corrupt  
      (b) It was thought that the despot was corrupt  
      (c) The despot was thought to be corrupt  
@@ -3727,7 +4067,7 @@
      </blockquote>
      </details>
 
-217. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
+237. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
      (a) By whom the work was done?  
      (b) Whom had the work done by?  
      (c) By whom was the work done?  
@@ -3744,7 +4084,7 @@
      </blockquote>
      </details>
 
-218. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
+238. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
      (a) She was heard sing by me.  
      (b) She was heard to be sung by me.  
      (c) She was heard sung by me.  
@@ -3761,7 +4101,7 @@
      </blockquote>
      </details>
 
-219. **The submarine dipped to avoid ______ by the enemy plane.** *[46th BCS 2024-04-26]*  
+239. **The submarine dipped to avoid ______ by the enemy plane.** *[46th BCS 2024-04-26]*  
      (a) see  
      (b) seeing  
      (c) being seen  
@@ -3778,7 +4118,7 @@
      </blockquote>
      </details>
 
-220. **In fear of _____ he escaped elsewhere.** *[46th BCS 2024-04-26]*  
+240. **In fear of _____ he escaped elsewhere.** *[46th BCS 2024-04-26]*  
      (a) arresting  
      (b) arrested  
      (c) being arrested  
@@ -3795,7 +4135,7 @@
      </blockquote>
      </details>
 
-221. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
+241. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
      (a) The room was darkened by switching off all the lights.  
      (b) The room was darkened switching off all the lights.  
      (c) The room was darkened to switch off all the lights.  
@@ -3812,7 +4152,7 @@
      </blockquote>
      </details>
 
-222. **Identify the passive form of the following sentence : Who has broken this jug?** *[45th BCS 2023-05-19]*  
+242. **Identify the passive form of the following sentence : Who has broken this jug?** *[45th BCS 2023-05-19]*  
      (a) By whom has this jug been broken?  
      (b) By whom has this jug broken?  
      (c) By whom this jug has been broken?  
@@ -3829,7 +4169,7 @@
      </blockquote>
      </details>
 
-223. **She played on the flute. Passive form is –––** *[45th BCS 2023-05-19]*  
+243. **She played on the flute. Passive form is –––** *[45th BCS 2023-05-19]*  
      (a) The flute was played by ger.  
      (b) The flute was played on by her.  
      (c) The flute was played to her.  
@@ -3846,7 +4186,7 @@
      </blockquote>
      </details>
 
-224. **Find out the active form of the sentence: ‘By whom can our country be saved?’** *[44th BCS 2022-05-27]*  
+244. **Find out the active form of the sentence: ‘By whom can our country be saved?’** *[44th BCS 2022-05-27]*  
      (a) Who can save our country?  
      (b) Our country has been saved by who?  
      (c) Who save our country?  
@@ -3863,7 +4203,7 @@
      </blockquote>
      </details>
 
-225. **Identify the correct passive form: ‘Do not close the door.’** *[44th BCS 2022-05-27]*  
+245. **Identify the correct passive form: ‘Do not close the door.’** *[44th BCS 2022-05-27]*  
      (a) Let not the door close.  
      (b) Let not the door be closed.  
      (c) Let not the door close.  
@@ -3880,7 +4220,7 @@
      </blockquote>
      </details>
 
-226. **Change the voice: ‘Nobody trusts a traitor.’** *[43rd BCS 2021-10-29]*  
+246. **Change the voice: ‘Nobody trusts a traitor.’** *[43rd BCS 2021-10-29]*  
      (a) A traitor is trusted.  
      (b) A traitor should not be trusted.  
      (c) Everybody hates a traitor.  
@@ -3897,7 +4237,7 @@
      </blockquote>
      </details>
 
-227. **Find out the correct passive from of the sentence ‘Who taught you French?’** *[41st BCS 2021-03-19]*  
+247. **Find out the correct passive from of the sentence ‘Who taught you French?’** *[41st BCS 2021-03-19]*  
      (a) By whom you were taught French?  
      (b) By whom French was taught you?  
      (c) French was taught you by whom?  
@@ -3914,7 +4254,7 @@
      </blockquote>
      </details>
 
-228. **Change the voice : ‘Who is calling me?’** *[40th BCS 2019-05-03]*  
+248. **Change the voice : ‘Who is calling me?’** *[40th BCS 2019-05-03]*  
      (a) By whom am I called?  
      (b) By whom I am called?  
      (c) By whom am I being called?  
@@ -3931,7 +4271,7 @@
      </blockquote>
      </details>
 
-229. **Indentify the corrcet passive form of the sentence below: ‘Do you know them?’** *[39th BCS 2018-08-03]*  
+249. **Indentify the corrcet passive form of the sentence below: ‘Do you know them?’** *[39th BCS 2018-08-03]*  
      (a) Are they known by you?  
      (b) Would they be known by you?  
      (c) Are they known with you?  
@@ -3948,9 +4288,26 @@
      </blockquote>
      </details>
 
-## Tense ও Conditional (8)
+250. **Identify the right passive voice of ‘It is impossible to do this’.** *[38th BCS 2017-12-29]*  
+     (a) Doing this is impossible  
+     (b) This is impossible to be done  
+     (c) This is must be done  
+     (d) This can’t be done
 
-230. **I didn’t follow who passed by me. It____ Shajib.** *[46th BCS 2024-04-26]*  
+     answer: b — This is impossible to be done  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) This is impossible to be done।** ‘to do this’-কে passive করলে ‘to be done’ হয়— ‘This is impossible to be done’।
+
+     </blockquote>
+     </details>
+
+## Tense ও Conditional (10)
+
+251. **I didn’t follow who passed by me. It____ Shajib.** *[46th BCS 2024-04-26]*  
      (a) were  
      (b) must be  
      (c) might be  
@@ -3967,7 +4324,7 @@
      </blockquote>
      </details>
 
-231. **Samin is my colleague. I ___ him for ten years.** *[46th BCS 2024-04-26]*  
+252. **Samin is my colleague. I ___ him for ten years.** *[46th BCS 2024-04-26]*  
      (a) know  
      (b) knew  
      (c) have known  
@@ -3984,7 +4341,7 @@
      </blockquote>
      </details>
 
-232. **Identify the correct sentence (conditional):** *[46th BCS 2024-04-26]*  
+253. **Identify the correct sentence (conditional):** *[46th BCS 2024-04-26]*  
      (a) Had you been there on time, you could have had the information.  
      (b) If you had been there on time, you could have the information.  
      (c) If you have been there on time, you might get the information.  
@@ -4001,7 +4358,7 @@
      </blockquote>
      </details>
 
-233. **This could have worked if I ____ been more far- sighted.** *[45th BCS 2023-05-19]*  
+254. **This could have worked if I ____ been more far- sighted.** *[45th BCS 2023-05-19]*  
      (a) have  
      (b) had  
      (c) might  
@@ -4018,7 +4375,7 @@
      </blockquote>
      </details>
 
-234. **Identify the right tense: ‘My father ___ before I came’.** *[44th BCS 2022-05-27]*  
+255. **Identify the right tense: ‘My father ___ before I came’.** *[44th BCS 2022-05-27]*  
      (a) would be leaving  
      (b) had been leaving  
      (c) had left  
@@ -4035,7 +4392,7 @@
      </blockquote>
      </details>
 
-235. **Choose the right form of verb: It is high time we (act) on the matter.** *[43rd BCS 2021-10-29]*  
+256. **Choose the right form of verb: It is high time we (act) on the matter.** *[43rd BCS 2021-10-29]*  
      (a) are acting  
      (b) acted  
      (c) have acted  
@@ -4052,7 +4409,7 @@
      </blockquote>
      </details>
 
-236. **Complete the sentence: If I were you, I –––– take the money:** *[42nd BCS (Special-Health) 2021-02-26]*  
+257. **Complete the sentence: If I were you, I –––– take the money:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) shall  
      (b) will  
      (c) would  
@@ -4069,7 +4426,7 @@
      </blockquote>
      </details>
 
-237. **Complete the following sentence : ‘Had I known you were waiting outsides, I____** *[39th BCS 2018-08-03]*  
+258. **Complete the following sentence : ‘Had I known you were waiting outsides, I____** *[39th BCS 2018-08-03]*  
      (a) had invited you to come in  
      (b) would invite you to come in  
      (c) would be inviting you to come in  
@@ -4086,9 +4443,43 @@
      </blockquote>
      </details>
 
-## Narration (3)
+259. **Fill in the gap with the right tense: When water ___ it turns into ice.** *[38th BCS 2017-12-29]*  
+     (a) will freeze  
+     (b) freezes  
+     (c) would freeze  
+     (d) froze
 
-238. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
+     answer: b — freezes  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) freezes।** চিরন্তন সত্য/সাধারণ বাস্তবতা বোঝাতে present simple— ‘When water freezes, it turns into ice’।
+
+     </blockquote>
+     </details>
+
+260. **Fill in the blank: Tourists ___ their reservations well in advance if they want to fly to Cox’s Bazar.** *[38th BCS 2017-12-29]*  
+     (a) better to had get  
+     (b) had better to get  
+     (c) had better got  
+     (d) had better get
+
+     answer: d — had better get  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) had better get।** ‘had better’-এর পরে ‘to’ ছাড়া base form verb বসে— ‘had better get’।
+
+     </blockquote>
+     </details>
+
+## Narration (4)
+
+261. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
      (a) Helena said that she took the laptop home with her  
      (b) Helena said that she had taken the laptop home with her  
      (c) Helena confirmed that she has taken the laptop home with her  
@@ -4105,7 +4496,7 @@
      </blockquote>
      </details>
 
-239. **Identify the correct sentence (reported speech):** *[46th BCS 2024-04-26]*  
+262. **Identify the correct sentence (reported speech):** *[46th BCS 2024-04-26]*  
      (a) He has said to me that I will go but you will stay there in Dhaka.  
      (b) He has told me that he will go but I will stay here in Dhaka.  
      (c) He has told me that I would go but you would stay here in Dhaka.  
@@ -4122,7 +4513,7 @@
      </blockquote>
      </details>
 
-240. **What is the correct indirect form of : He said, “You had better see a doctor”** *[42nd BCS (Special-Health) 2021-02-26]*  
+263. **What is the correct indirect form of : He said, “You had better see a doctor”** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) He advised him to see a doctor  
      (b) He advised that he should see a doctor  
      (c) He suggested that he had seen a doctor  
@@ -4135,6 +4526,23 @@
      <blockquote>
 
      **সঠিক উত্তর: (a) He advised him to see a doctor।** ‘had better’ দিয়ে উপদেশ প্রকাশ পায়; indirect-এ তা ‘advised + object + to + verb’ গঠনে হয়।
+
+     </blockquote>
+     </details>
+
+264. **Which one in the correct indirect narration? “Why have you beaten my dog”? he said to me.** *[38th BCS 2017-12-29]*  
+     (a) He demanded me why had I beaten his dog  
+     (b) He asked me why I have had beaten his dog  
+     (c) He enquired me why had I had beaten his dog  
+     (d) He demanded of me why I had beaten his dog
+
+     answer: d — He demanded of me why I had beaten his dog  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d)।** প্রশ্নবোধক indirect-এ reporting verb ‘demanded of’, সরাসরি প্রশ্নক্রম বদলে বিবৃতিক্রম ও present perfect → past perfect (have beaten→had beaten)।
 
      </blockquote>
      </details>
