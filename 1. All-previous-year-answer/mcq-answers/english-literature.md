@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 16 questions
+**Table of Contents** — 5 subtopics · 21 questions
 
-- [Novel & Fiction (5)](#novel--fiction-5)
-- [Poetry (4)](#poetry-4)
-- [Drama (3)](#drama-3)
+- [Novel & Fiction (7)](#novel--fiction-7)
+- [Poetry (6)](#poetry-6)
+- [Drama (4)](#drama-4)
 - [Literary Movement & Criticism (2)](#literary-movement--criticism-2)
 - [Prose (2)](#prose-2)
 
@@ -11,7 +11,7 @@
 
 ---
 
-## Novel & Fiction (5)
+## Novel & Fiction (7)
 
 1. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
    (a) pride  
@@ -102,9 +102,43 @@
    </blockquote>
    </details>
 
-## Poetry (4)
+6. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
+   (a) poet  
+   (b) playwright  
+   (c) politician  
+   (d) novelist
 
-6. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
+   answer: d — novelist  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) novelist।** চার্লস ডিকেন্স ঊনবিংশ শতকের বিখ্যাত ইংরেজ ঔপন্যাসিক, যিনি সামাজিক বৈষম্য ও দারিদ্র্যকে উপন্যাসে তুলে ধরেন। বিখ্যাত উপন্যাস— Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।
+
+   </blockquote>
+   </details>
+
+7. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
+   (a) William Shakespeare  
+   (b) William Wordsworth  
+   (c) William Golding  
+   (d) T.S. Eliot
+
+   answer: c — William Golding  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (c) William Golding।** ‘Lord of the Flies’ (১৯৫৪) William Golding রচিত একটি রূপকধর্মী (allegorical) উপন্যাস, যেখানে একদল শিশু নির্জন দ্বীপে আটকা পড়ে মানব-প্রকৃতির আদিম হিংস্রতা প্রকাশ করে। Golding ১৯৮৩ সালে সাহিত্যে নোবেল পান।
+
+   </blockquote>
+   </details>
+
+## Poetry (6)
+
+8. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
    (a) Scholar Gipsy  
    (b) Dover Beach  
    (c) Rugby Chapel  
@@ -121,7 +155,7 @@
    </blockquote>
    </details>
 
-7. **The lines ‘A Book of Verses underneath the Bough,/ A Jug of Wine, a Loaf of Bread – and Thou/ Beside me singing in the Wilderness….’ are taken from a famous translation work by.** *[50th BCS 2026-01-30]*  
+9. **The lines ‘A Book of Verses underneath the Bough,/ A Jug of Wine, a Loaf of Bread – and Thou/ Beside me singing in the Wilderness….’ are taken from a famous translation work by.** *[50th BCS 2026-01-30]*  
    (a) Scott Fitzgerald  
    (b) Edward Fitzgerald  
    (c) William Fitzgerald  
@@ -138,45 +172,79 @@
    </blockquote>
    </details>
 
-8. **The killing of albatross in The Rime of the Ancient Mariner was indicative of-** *[50th BCS 2026-01-30]*  
-   (a) a trigger-happy Mariner  
-   (b) the essential irrationality of man  
-   (c) a superstitious Mariner  
-   (d) the Mariner as a skillful fowler
+10. **The killing of albatross in The Rime of the Ancient Mariner was indicative of-** *[50th BCS 2026-01-30]*  
+    (a) a trigger-happy Mariner  
+    (b) the essential irrationality of man  
+    (c) a superstitious Mariner  
+    (d) the Mariner as a skillful fowler
 
-   answer: b — the essential irrationality of man  
+    answer: b — the essential irrationality of man  
 
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-   **সঠিক উত্তর: (b) the essential irrationality of man।** S.T. Coleridge-এর *The Rime of the Ancient Mariner*-এ নাবিক বিনা কারণে শুভ-লক্ষণ Albatross পাখিটিকে হত্যা করে; এই অযাচিত, অযৌক্তিক কাজই মানুষের সহজাত অযৌক্তিকতার প্রতীক, যার ফল হিসেবে নেমে আসে ভয়াবহ দুর্দশা।
+    **সঠিক উত্তর: (b) the essential irrationality of man।** S.T. Coleridge-এর *The Rime of the Ancient Mariner*-এ নাবিক বিনা কারণে শুভ-লক্ষণ Albatross পাখিটিকে হত্যা করে; এই অযাচিত, অযৌক্তিক কাজই মানুষের সহজাত অযৌক্তিকতার প্রতীক, যার ফল হিসেবে নেমে আসে ভয়াবহ দুর্দশা।
 
-   </blockquote>
-   </details>
+    </blockquote>
+    </details>
 
-9. **“Rubiyat of Khayyam” is attributed to-** *[49th BCS 2025-10-10]*  
-   (a) Edward FitzGerald  
-   (b) Scott Fitzgerald  
-   (c) Thomas Fitzgerald  
-   (d) William Fitzgerald
+11. **“Rubiyat of Khayyam” is attributed to-** *[49th BCS 2025-10-10]*  
+    (a) Edward FitzGerald  
+    (b) Scott Fitzgerald  
+    (c) Thomas Fitzgerald  
+    (d) William Fitzgerald
 
-   answer: a — Edward FitzGerald  
+    answer: a — Edward FitzGerald  
 
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-   **সঠিক উত্তর: (a) Edward FitzGerald।** পারস্য কবি ওমর খৈয়ামের রুবাইয়াতের বিখ্যাত ইংরেজি অনুবাদ ‘The Rubáiyát of Omar Khayyám’ (১৮৫৯) করেন ইংরেজ কবি-অনুবাদক Edward FitzGerald; তাঁর অনুবাদের মাধ্যমেই খৈয়াম পাশ্চাত্যে সুপরিচিত হন।
+    **সঠিক উত্তর: (a) Edward FitzGerald।** পারস্য কবি ওমর খৈয়ামের রুবাইয়াতের বিখ্যাত ইংরেজি অনুবাদ ‘The Rubáiyát of Omar Khayyám’ (১৮৫৯) করেন ইংরেজ কবি-অনুবাদক Edward FitzGerald; তাঁর অনুবাদের মাধ্যমেই খৈয়াম পাশ্চাত্যে সুপরিচিত হন।
 
-   কেন বাকিগুলো নয়: Scott Fitzgerald (F. Scott Fitzgerald— ‘The Great Gatsby’-র ঔপন্যাসিক) ভিন্ন ব্যক্তি; Thomas ও William Fitzgerald এ প্রসঙ্গে অপ্রাসঙ্গিক।
+    কেন বাকিগুলো নয়: Scott Fitzgerald (F. Scott Fitzgerald— ‘The Great Gatsby’-র ঔপন্যাসিক) ভিন্ন ব্যক্তি; Thomas ও William Fitzgerald এ প্রসঙ্গে অপ্রাসঙ্গিক।
 
-   </blockquote>
-   </details>
+    </blockquote>
+    </details>
 
-## Drama (3)
+12. **John keats wrote ___** *[48th BCS 2025-07-18]*  
+    (a) Ode to the West Wind  
+    (b) Ode on a Grecian urn  
+    (c) Tinter Abbey  
+    (d) The Accient Mariner
 
-10. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+    answer: b — Ode on a Grecian urn  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Ode on a Grecian Urn।** রোমান্টিক কবি John Keats-এর বিখ্যাত ‘Ode on a Grecian Urn’; এতেই আছে বিখ্যাত পঙ্‌ক্তি “Beauty is truth, truth beauty”। কেন বাকিগুলো নয়: ‘Ode to the West Wind’ Shelley-র, ‘Tintern Abbey’ Wordsworth-এর, ‘The Ancient Mariner’ Coleridge-এর।
+
+    </blockquote>
+    </details>
+
+13. **Who composed ‘Paradise Lost’?** *[48th BCS 2025-07-18]*  
+    (a) John Donne  
+    (b) John Keats  
+    (c) John Dryden  
+    (d) John Milton
+
+    answer: d — John Milton  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) John Milton।** ‘Paradise Lost’ (১৬৬৭) John Milton রচিত ইংরেজি সাহিত্যের শ্রেষ্ঠ মহাকাব্যগুলোর একটি; এতে আদম-ইভের স্বর্গচ্যুতির কাহিনি বর্ণিত, মূল থিম ‘To justify the ways of God to men’। তাঁর অন্য রচনা— Paradise Regained, Samson Agonistes, Areopagitica।
+
+    </blockquote>
+    </details>
+
+## Drama (4)
+
+14. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
     (a) Pygmalion  
     (b) The Skin Game  
     (c) Waiting for Godot  
@@ -193,7 +261,7 @@
     </blockquote>
     </details>
 
-11. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+15. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
     (a) Oliver  
     (b) Orlando  
     (c) Jaques  
@@ -210,7 +278,7 @@
     </blockquote>
     </details>
 
-12. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+16. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
     (a) Christopher Marlowe  
     (b) Thomas Kyd  
     (c) William Haughton  
@@ -229,9 +297,26 @@
     </blockquote>
     </details>
 
+17. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
+    (a) a comedy  
+    (b) a tragedy  
+    (c) a historical novel  
+    (d) an absurd play
+
+    answer: b — a tragedy  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) a tragedy।** ‘Doctor Faustus’ (পূর্ণ নাম The Tragical History of the Life and Death of Doctor Faustus) Christopher Marlowe রচিত একটি ট্র্যাজেডি। অতিরিক্ত জ্ঞানলিপ্সা ও অহংকারে Faustus শয়তানের সঙ্গে চুক্তি করে শেষে আত্মা হারায়— এই পতনই ট্র্যাজেডির মূল সুর।
+
+    </blockquote>
+    </details>
+
 ## Literary Movement & Criticism (2)
 
-13. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+18. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
     (a) Ordinary life  
     (b) Everyday language  
     (c) Expression of feelings rather than action or plot  
@@ -248,7 +333,7 @@
     </blockquote>
     </details>
 
-14. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+19. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
     (a) Coleridge  
     (b) William Wordsworth  
     (c) TS Eliot  
@@ -267,7 +352,7 @@
 
 ## Prose (2)
 
-15. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+20. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
     (a) Holy Living and Holy Dying  
     (b) Areopagitica  
     (c) Religio Medici  
@@ -284,7 +369,7 @@
     </blockquote>
     </details>
 
-16. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+21. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
     (a) Claire Clairmont  
     (b) Marry Wollstonecraft  
     (c) Mary Wollstonecraft Godwin  
