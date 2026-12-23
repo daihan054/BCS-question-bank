@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 11 questions
+**Table of Contents** — 5 subtopics · 16 questions
 
-- [Novel & Fiction (3)](#novel--fiction-3)
-- [Poetry (3)](#poetry-3)
-- [Drama (2)](#drama-2)
+- [Novel & Fiction (5)](#novel--fiction-5)
+- [Poetry (4)](#poetry-4)
+- [Drama (3)](#drama-3)
 - [Literary Movement & Criticism (2)](#literary-movement--criticism-2)
-- [Prose (1)](#prose-1)
+- [Prose (2)](#prose-2)
 
 <!-- TOC END -->
 
 ---
 
-## Novel & Fiction (3)
+## Novel & Fiction (5)
 
 1. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
    (a) pride  
@@ -64,9 +64,47 @@
    </blockquote>
    </details>
 
-## Poetry (3)
+4. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
+   (a) Ellise Bellet  
+   (b) Ellis Belle  
+   (c) Ellis Bell  
+   (d) Una Elis
 
-4. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
+   answer: c — Ellis Bell  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (c) Ellis Bell।** ‘Wuthering Heights’ (১৮৪৭) উপন্যাসের লেখক Emily Brontë, যিনি ‘Ellis Bell’ পুরুষালি ছদ্মনামে লিখতেন। ঊনবিংশ শতকের ব্রিটেনে নারী-লেখকদের প্রতি সামাজিক বাধা এড়াতে ব্রন্টি তিন বোন পুরুষ ছদ্মনাম নেন— Charlotte = Currer Bell, Emily = Ellis Bell, Anne = Acton Bell।
+
+   কেন বাকিগুলো নয়: Ellise Bellet, Ellis Belle ও Una Elis— কোনোটিই Emily Brontë-এর প্রকৃত ছদ্মনাম নয়।
+
+   </blockquote>
+   </details>
+
+5. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
+   (a) Robinson Crusoe  
+   (b) A Doll’s House  
+   (c) Vanity Fair  
+   (d) Gulliver’s Travels
+
+   answer: d — Gulliver’s Travels  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) Gulliver’s Travels।** উক্তিটি Jonathan Swift-এর ব্যঙ্গ-উপন্যাস ‘Gulliver’s Travels’ (১৭২৬)-এর দ্বিতীয় পর্ব ‘A Voyage to Brobdingnag’-এ ব্রবডিংনাগের রাজা গালিভারের কাছে ইংরেজ জাতির বর্ণনা শুনে মন্তব্যটি করেন— এটি তৎকালীন ইউরোপীয় সমাজ ও রাজনীতির প্রতি সুইফটের তীব্র ব্যঙ্গ।
+
+   কেন বাকিগুলো নয়: ‘Robinson Crusoe’ (Daniel Defoe), ‘A Doll’s House’ (Ibsen-এর নাটক) ও ‘Vanity Fair’ (Thackeray)— এই উক্তির উৎস নয়।
+
+   </blockquote>
+   </details>
+
+## Poetry (4)
+
+6. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
    (a) Scholar Gipsy  
    (b) Dover Beach  
    (c) Rugby Chapel  
@@ -83,7 +121,7 @@
    </blockquote>
    </details>
 
-5. **The lines ‘A Book of Verses underneath the Bough,/ A Jug of Wine, a Loaf of Bread – and Thou/ Beside me singing in the Wilderness….’ are taken from a famous translation work by.** *[50th BCS 2026-01-30]*  
+7. **The lines ‘A Book of Verses underneath the Bough,/ A Jug of Wine, a Loaf of Bread – and Thou/ Beside me singing in the Wilderness….’ are taken from a famous translation work by.** *[50th BCS 2026-01-30]*  
    (a) Scott Fitzgerald  
    (b) Edward Fitzgerald  
    (c) William Fitzgerald  
@@ -100,7 +138,7 @@
    </blockquote>
    </details>
 
-6. **The killing of albatross in The Rime of the Ancient Mariner was indicative of-** *[50th BCS 2026-01-30]*  
+8. **The killing of albatross in The Rime of the Ancient Mariner was indicative of-** *[50th BCS 2026-01-30]*  
    (a) a trigger-happy Mariner  
    (b) the essential irrationality of man  
    (c) a superstitious Mariner  
@@ -117,62 +155,100 @@
    </blockquote>
    </details>
 
-## Drama (2)
+9. **“Rubiyat of Khayyam” is attributed to-** *[49th BCS 2025-10-10]*  
+   (a) Edward FitzGerald  
+   (b) Scott Fitzgerald  
+   (c) Thomas Fitzgerald  
+   (d) William Fitzgerald
 
-7. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
-   (a) Pygmalion  
-   (b) The Skin Game  
-   (c) Waiting for Godot  
-   (d) Candida
-
-   answer: c — Waiting for Godot  
+   answer: a — Edward FitzGerald  
 
    <details>
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **সঠিক উত্তর: (c) Waiting for Godot।** Samuel Beckett-এর *Waiting for Godot* ‘Theatre of the Absurd’ ধারার অগ্রগণ্য নাটক। দুই চরিত্র Vladimir ও Estragon অর্থহীন কথোপকথনে Godot-এর জন্য অপেক্ষা করে এবং নিজেদের কথা-উদ্দেশ্য বারবার ভুলে যায় — যা মানুষের অস্তিত্বের অর্থহীনতা তুলে ধরে।
+   **সঠিক উত্তর: (a) Edward FitzGerald।** পারস্য কবি ওমর খৈয়ামের রুবাইয়াতের বিখ্যাত ইংরেজি অনুবাদ ‘The Rubáiyát of Omar Khayyám’ (১৮৫৯) করেন ইংরেজ কবি-অনুবাদক Edward FitzGerald; তাঁর অনুবাদের মাধ্যমেই খৈয়াম পাশ্চাত্যে সুপরিচিত হন।
+
+   কেন বাকিগুলো নয়: Scott Fitzgerald (F. Scott Fitzgerald— ‘The Great Gatsby’-র ঔপন্যাসিক) ভিন্ন ব্যক্তি; Thomas ও William Fitzgerald এ প্রসঙ্গে অপ্রাসঙ্গিক।
 
    </blockquote>
    </details>
 
-8. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
-   (a) Oliver  
-   (b) Orlando  
-   (c) Jaques  
-   (d) Rosalind
+## Drama (3)
 
-   answer: c — Jaques  
+10. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+    (a) Pygmalion  
+    (b) The Skin Game  
+    (c) Waiting for Godot  
+    (d) Candida
 
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
+    answer: c — Waiting for Godot  
 
-   **সঠিক উত্তর: (c) Jaques।** Shakespeare-এর *As You Like It*-এর Act II, Scene VII-এ বিখ্যাত “All the world’s a stage…” তথা Seven Ages of Man বক্তৃতাটি দেন বিষণ্ন-দার্শনিক চরিত্র Jaques।
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-   </blockquote>
-   </details>
+    **সঠিক উত্তর: (c) Waiting for Godot।** Samuel Beckett-এর *Waiting for Godot* ‘Theatre of the Absurd’ ধারার অগ্রগণ্য নাটক। দুই চরিত্র Vladimir ও Estragon অর্থহীন কথোপকথনে Godot-এর জন্য অপেক্ষা করে এবং নিজেদের কথা-উদ্দেশ্য বারবার ভুলে যায় — যা মানুষের অস্তিত্বের অর্থহীনতা তুলে ধরে।
+
+    </blockquote>
+    </details>
+
+11. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+    (a) Oliver  
+    (b) Orlando  
+    (c) Jaques  
+    (d) Rosalind
+
+    answer: c — Jaques  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Jaques।** Shakespeare-এর *As You Like It*-এর Act II, Scene VII-এ বিখ্যাত “All the world’s a stage…” তথা Seven Ages of Man বক্তৃতাটি দেন বিষণ্ন-দার্শনিক চরিত্র Jaques।
+
+    </blockquote>
+    </details>
+
+12. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+    (a) Christopher Marlowe  
+    (b) Thomas Kyd  
+    (c) William Haughton  
+    (d) Ben Johnson
+
+    answer: c — William Haughton  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) William Haughton।** ‘Englishmen for My Money, or A Woman Will Have Her Will’ (১৫৯৮) এলিজাবেথীয় যুগের নাট্যকার William Haughton-এর রচিত কমেডি; এটিকে ইংরেজি সাহিত্যের প্রথম ‘সিটি কমেডি’ হিসেবে গণ্য করা হয়।
+
+    কেন বাকিগুলো নয়: Christopher Marlowe (‘Doctor Faustus’), Thomas Kyd (‘The Spanish Tragedy’) ও Ben Jonson (‘Volpone’)— এঁরা ভিন্ন নাট্যকার, এই নাটকের রচয়িতা নন।
+
+    </blockquote>
+    </details>
 
 ## Literary Movement & Criticism (2)
 
-9. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
-   (a) Ordinary life  
-   (b) Everyday language  
-   (c) Expression of feelings rather than action or plot  
-   (d) Inane and gaudy phraseology
+13. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+    (a) Ordinary life  
+    (b) Everyday language  
+    (c) Expression of feelings rather than action or plot  
+    (d) Inane and gaudy phraseology
 
-   answer: d — Inane and gaudy phraseology  
+    answer: d — Inane and gaudy phraseology  
 
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-   **সঠিক উত্তর: (d) Inane and gaudy phraseology।** Romantic কবিতা সাধারণ জীবন, প্রাত্যহিক ভাষা ও ব্যক্তিগত অনুভূতির প্রকাশকে গুরুত্ব দেয় (বিশেষত Wordsworth)। ফাঁপা, অতিঅলংকারপূর্ণ ভাষা (inane and gaudy phraseology) তারা পরিহার করেছেন — এটি Romantic-দের বৈশিষ্ট্য নয়, বরং অষ্টাদশ শতকের কৃত্রিম কাব্যভাষার দোষ।
+    **সঠিক উত্তর: (d) Inane and gaudy phraseology।** Romantic কবিতা সাধারণ জীবন, প্রাত্যহিক ভাষা ও ব্যক্তিগত অনুভূতির প্রকাশকে গুরুত্ব দেয় (বিশেষত Wordsworth)। ফাঁপা, অতিঅলংকারপূর্ণ ভাষা (inane and gaudy phraseology) তারা পরিহার করেছেন — এটি Romantic-দের বৈশিষ্ট্য নয়, বরং অষ্টাদশ শতকের কৃত্রিম কাব্যভাষার দোষ।
 
-   </blockquote>
-   </details>
+    </blockquote>
+    </details>
 
-10. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+14. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
     (a) Coleridge  
     (b) William Wordsworth  
     (c) TS Eliot  
@@ -189,9 +265,9 @@
     </blockquote>
     </details>
 
-## Prose (1)
+## Prose (2)
 
-11. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+15. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
     (a) Holy Living and Holy Dying  
     (b) Areopagitica  
     (c) Religio Medici  
@@ -204,6 +280,25 @@
     <blockquote>
 
     **সঠিক উত্তর: (b) Areopagitica।** John Milton-এর গদ্যরচনা *Areopagitica* (১৬৪৪) মুদ্রণ/বাক্‌স্বাধীনতার পক্ষে লেখা এক বিখ্যাত যুক্তিপূর্ণ প্রবন্ধ, যা সেন্সরশিপের বিরুদ্ধে রচিত। বাকি রচনাগুলো ধর্মীয়/দার্শনিক বিষয়ভিত্তিক।
+
+    </blockquote>
+    </details>
+
+16. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+    (a) Claire Clairmont  
+    (b) Marry Wollstonecraft  
+    (c) Mary Wollstonecraft Godwin  
+    (d) Mary Shelley
+
+    answer: b — Marry Wollstonecraft  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Marry Wollstonecraft।** নারীবাদী দর্শনের অন্যতম ভিত্তিগ্রন্থ ‘A Vindication of the Rights of Woman’ (১৭৯২) রচনা করেন Mary Wollstonecraft (অপশনে বানান ‘Marry’ ভুলভাবে ছাপা হয়েছে)। এতে তিনি নারীশিক্ষা ও সমান অধিকারের পক্ষে যুক্তি দেন।
+
+    কেন বাকিগুলো নয়: ‘Mary Wollstonecraft Godwin’ ও ‘Mary Shelley’ আসলে তাঁর কন্যা (‘Frankenstein’-এর লেখিকা); Claire Clairmont ছিলেন Mary Shelley-র সৎবোন— কেউই এই গ্রন্থের লেখক নন।
 
     </blockquote>
     </details>
