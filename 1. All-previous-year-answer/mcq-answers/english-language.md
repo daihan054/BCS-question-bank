@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 508 questions
+**Table of Contents** — 9 subtopics · 528 questions
 
-- [Vocabulary (synonym, antonym, spelling, meaning) (180)](#vocabulary-synonym-antonym-spelling-meaning-180)
-- [Parts of Speech (108)](#parts-of-speech-108)
-- [Preposition (58)](#preposition-58)
-- [Clause & Sentence Types (52)](#clause--sentence-types-52)
+- [Vocabulary (synonym, antonym, spelling, meaning) (191)](#vocabulary-synonym-antonym-spelling-meaning-191)
+- [Parts of Speech (110)](#parts-of-speech-110)
+- [Preposition (61)](#preposition-61)
+- [Clause & Sentence Types (53)](#clause--sentence-types-53)
 - [Idioms, Phrases & Proverbs (29)](#idioms-phrases--proverbs-29)
-- [Idioms Phrases & Proverbs (26)](#idioms-phrases--proverbs-26)
-- [Tense ও Conditional (25)](#tense-ও-conditional-25)
+- [Idioms Phrases & Proverbs (27)](#idioms-phrases--proverbs-27)
+- [Tense ও Conditional (27)](#tense-ও-conditional-27)
 - [Voice (23)](#voice-23)
 - [Narration (7)](#narration-7)
 
@@ -15,7 +15,7 @@
 
 ---
 
-## Vocabulary (synonym, antonym, spelling, meaning) (180)
+## Vocabulary (synonym, antonym, spelling, meaning) (191)
 
 1. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
    (a) shrewdness  
@@ -3091,9 +3091,196 @@
      </blockquote>
      </details>
 
-## Parts of Speech (108)
+181. **Stockings are ____ socks.** *[25th BCS 2004-03-09]*  
+     (a) long  
+     (b) small  
+     (c) big  
+     (d) short
 
-181. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
+     answer: a — long  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) long।** ‘Stockings’ হলো লম্বা মোজা; অর্থাৎ stockings are long socks।
+
+     </blockquote>
+     </details>
+
+182. **Many students will now be starting to –––– about their exams result.** *[25th BCS 2004-03-09]*  
+     (a) worry  
+     (b) reflect  
+     (c) inquire  
+     (d) comment
+
+     answer: a — worry  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) worry।** ফলাফল নিয়ে দুশ্চিন্তা করা অর্থে ‘worry about’ উপযুক্ত।
+
+     </blockquote>
+     </details>
+
+183. **Climate is a –––– of the environment.** *[25th BCS 2004-03-09]*  
+     (a) state  
+     (b) situation  
+     (c) rank  
+     (d) size
+
+     answer: a — state  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) state।** জলবায়ু পরিবেশের একটি ‘state’ (অবস্থা)— অর্থগত দিক থেকে উপযুক্ত শব্দ।
+
+     </blockquote>
+     </details>
+
+184. **We must look pleased or else he’ll be ––––.** *[25th BCS 2004-03-09]*  
+     (a) dissatisfied  
+     (b) cross  
+     (c) happy  
+     (d) delighted
+
+     answer: b — cross  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) cross।** বাক্যের বিপরীত ভাবের সঙ্গে সঙ্গতি রেখে ‘cross’ (রাগান্বিত) উপযুক্ত— খুশি না দেখালে সে রেগে যাবে।
+
+     </blockquote>
+     </details>
+
+185. **He intends to –––– in the country for two months.** *[25th BCS 2004-03-09]*  
+     (a) live  
+     (b) stay  
+     (c) stop  
+     (d) halt
+
+     answer: b — stay  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) stay।** অস্থায়ীভাবে কিছুদিন অবস্থান বোঝাতে ‘stay’ উপযুক্ত— দুই মাস দেশে থাকার ইচ্ছা।
+
+     </blockquote>
+     </details>
+
+186. **The parents became extremely––––when their son had not returned by eleven o’clock.** *[25th BCS 2004-03-09]*  
+     (a) angry  
+     (b) annoyed  
+     (c) disturbed  
+     (d) anxious
+
+     answer: d — anxious  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) anxious।** ছেলে সময়মতো না ফেরায় মা-বাবা উদ্‌বিগ্ন হয়ে পড়েন— প্রেক্ষাপটে ‘anxious’ উপযুক্ত।
+
+     </blockquote>
+     </details>
+
+187. **‘I –––– remember the holiday I spent in your home’, she said.** *[25th BCS 2004-03-09]*  
+     (a) ever  
+     (b) hardly  
+     (c) usually  
+     (d) always
+
+     answer: d — always  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) always।** ইতিবাচক স্মৃতির প্রেক্ষাপটে ‘always remember’ (সবসময় মনে রাখি) উপযুক্ত।
+
+     </blockquote>
+     </details>
+
+188. **He knew it was a very –––– operation but he was determined to carry it out.** *[25th BCS 2004-03-09]*  
+     (a) difficult  
+     (b) dangerous  
+     (c) risky  
+     (d) troublesome
+
+     answer: c — risky  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) risky।** ঝুঁকিপূর্ণ হলেও সে করতে দৃঢ়প্রতিজ্ঞ— প্রেক্ষাপটে ‘risky’ সবচেয়ে উপযুক্ত।
+
+     </blockquote>
+     </details>
+
+189. **Misanthropist means ––––.** *[25th BCS 2004-03-09]*  
+     (a) One who flirts with ladies  
+     (b) A person of narrow views  
+     (c) A hater of mankind  
+     (d) One who believe that God is in everything
+
+     answer: c — A hater of mankind  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) A hater of mankind।** ‘Misanthropist’ অর্থ মানবজাতিকে ঘৃণাকারী ব্যক্তি।
+
+     </blockquote>
+     </details>
+
+190. **First language means the –––– language.** *[25th BCS 2004-03-09]*  
+     (a) important  
+     (b) main  
+     (c) natural  
+     (d) official
+
+     answer: b — main  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) main।** উৎস অনুযায়ী ‘first language’ বলতে কারো প্রধান (main) ভাষা বোঝানো হয়েছে।
+
+     </blockquote>
+     </details>
+
+191. **She has –––– her hair a beautiful shade of brown.** *[25th BCS 2004-03-09]*  
+     (a) colored  
+     (b) given  
+     (c) dried  
+     (d) dyed
+
+     answer: d — dyed  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) dyed।** চুলে রং করা বোঝাতে ‘dye’ (dyed) উপযুক্ত— একটি সুন্দর বাদামি শেডে চুল রাঙানো।
+
+     </blockquote>
+     </details>
+
+## Parts of Speech (110)
+
+192. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
      (a) sleep  
      (b) arrive  
      (c) break  
@@ -3110,7 +3297,7 @@
      </blockquote>
      </details>
 
-182. **Which one is a coordinating conjunction?** *[50th BCS 2026-01-30]*  
+193. **Which one is a coordinating conjunction?** *[50th BCS 2026-01-30]*  
      (a) since  
      (b) lest  
      (c) as  
@@ -3127,7 +3314,7 @@
      </blockquote>
      </details>
 
-183. **Identify the sentence where ‘up’ functions as a noun-** *[50th BCS 2026-01-30]*  
+194. **Identify the sentence where ‘up’ functions as a noun-** *[50th BCS 2026-01-30]*  
      (a) He turned the volume up  
      (b) Business confidence is on the up  
      (c) We live just up the road  
@@ -3144,7 +3331,7 @@
      </blockquote>
      </details>
 
-184. **You will need a variety of skills, including leadership, endurance etc. ‘In this sentence the word including’ is a -** *[50th BCS 2026-01-30]*  
+195. **You will need a variety of skills, including leadership, endurance etc. ‘In this sentence the word including’ is a -** *[50th BCS 2026-01-30]*  
      (a) conjunction  
      (b) gerund  
      (c) participle  
@@ -3161,7 +3348,7 @@
      </blockquote>
      </details>
 
-185. **‘It is no good falling in love at first sight’. Here the word “falling” is a/an-** *[50th BCS 2026-01-30]*  
+196. **‘It is no good falling in love at first sight’. Here the word “falling” is a/an-** *[50th BCS 2026-01-30]*  
      (a) participle  
      (b) infinitive  
      (c) gerund  
@@ -3178,7 +3365,7 @@
      </blockquote>
      </details>
 
-186. **‘They talked about going on a vacation’. Here ‘going’ is a/an-** *[49th BCS 2025-10-10]*  
+197. **‘They talked about going on a vacation’. Here ‘going’ is a/an-** *[49th BCS 2025-10-10]*  
      (a) participle  
      (b) infinitive  
      (c) verbal noun  
@@ -3197,7 +3384,7 @@
      </blockquote>
      </details>
 
-187. **Which gender is the noun ‘neighbour’?** *[49th BCS 2025-10-10]*  
+198. **Which gender is the noun ‘neighbour’?** *[49th BCS 2025-10-10]*  
      (a) Masculin  
      (b) Feminine  
      (c) Neuter  
@@ -3216,7 +3403,7 @@
      </blockquote>
      </details>
 
-188. **‘Someone sneezed loudly at the back of the hall.’ In this sentence the verb ‘sneezed’ is -** *[49th BCS 2025-10-10]*  
+199. **‘Someone sneezed loudly at the back of the hall.’ In this sentence the verb ‘sneezed’ is -** *[49th BCS 2025-10-10]*  
      (a) causative  
      (b) intransitive  
      (c) transitive  
@@ -3235,7 +3422,7 @@
      </blockquote>
      </details>
 
-189. **Identify the word that can be used as both singular and plural-** *[49th BCS 2025-10-10]*  
+200. **Identify the word that can be used as both singular and plural-** *[49th BCS 2025-10-10]*  
      (a) light  
      (b) shot  
      (c) criterion  
@@ -3254,7 +3441,7 @@
      </blockquote>
      </details>
 
-190. **After lunch we went for a leisurely stroll Here ‘leisurely’ is a /an-** *[49th BCS 2025-10-10]*  
+201. **After lunch we went for a leisurely stroll Here ‘leisurely’ is a /an-** *[49th BCS 2025-10-10]*  
      (a) adverb  
      (b) adjective  
      (c) noun  
@@ -3273,7 +3460,7 @@
      </blockquote>
      </details>
 
-191. **Select the sentence in which ‘better’ is an adverb-** *[49th BCS 2025-10-10]*  
+202. **Select the sentence in which ‘better’ is an adverb-** *[49th BCS 2025-10-10]*  
      (a) We’re helping for better weather tomorrow  
      (b) Sound travels better in water than in air  
      (c) It’s hard to decide which one is better  
@@ -3292,7 +3479,7 @@
      </blockquote>
      </details>
 
-192. **Which sentence is correct?** *[49th BCS 2025-10-10]*  
+203. **Which sentence is correct?** *[49th BCS 2025-10-10]*  
      (a) The picture was hanged on the wall  
      (b) The picture was hung on the wall  
      (c) The picture was hunged on the wall  
@@ -3311,7 +3498,7 @@
      </blockquote>
      </details>
 
-193. **Choose the correct sentence.** *[48th BCS 2025-07-18]*  
+204. **Choose the correct sentence.** *[48th BCS 2025-07-18]*  
      (a) He resembles like his father.  
      (b) He resembles with his father.  
      (c) He resembles his father.  
@@ -3328,7 +3515,7 @@
      </blockquote>
      </details>
 
-194. **She works hard. What part of speech is the underlined word?** *[48th BCS 2025-07-18]*  
+205. **She works hard. What part of speech is the underlined word?** *[48th BCS 2025-07-18]*  
      (a) Adjective  
      (b) Adverb  
      (c) Verb  
@@ -3345,7 +3532,7 @@
      </blockquote>
      </details>
 
-195. **He as well as his parents ____ spending vacation abroad.** *[48th BCS 2025-07-18]*  
+206. **He as well as his parents ____ spending vacation abroad.** *[48th BCS 2025-07-18]*  
      (a) are  
      (b) is  
      (c) will  
@@ -3362,7 +3549,7 @@
      </blockquote>
      </details>
 
-196. **These books ___ me.** *[48th BCS 2025-07-18]*  
+207. **These books ___ me.** *[48th BCS 2025-07-18]*  
      (a) belongs to  
      (b) belong to  
      (c) are belonged by  
@@ -3379,7 +3566,7 @@
      </blockquote>
      </details>
 
-197. **_____ others is a great deed.** *[48th BCS 2025-07-18]*  
+208. **_____ others is a great deed.** *[48th BCS 2025-07-18]*  
      (a) To help  
      (b) Help  
      (c) To helping  
@@ -3396,7 +3583,7 @@
      </blockquote>
      </details>
 
-198. **I love reading books and ___ football.** *[48th BCS 2025-07-18]*  
+209. **I love reading books and ___ football.** *[48th BCS 2025-07-18]*  
      (a) to play  
      (b) play  
      (c) playing  
@@ -3413,7 +3600,7 @@
      </blockquote>
      </details>
 
-199. **Choose the correct sentecnce.** *[48th BCS 2025-07-18]*  
+210. **Choose the correct sentecnce.** *[48th BCS 2025-07-18]*  
      (a) Where have you born?  
      (b) Where are you born?  
      (c) Where were you born  
@@ -3430,7 +3617,7 @@
      </blockquote>
      </details>
 
-200. **Which one has the identical singular and plural form?** *[47th BCS 2025-09-19]*  
+211. **Which one has the identical singular and plural form?** *[47th BCS 2025-09-19]*  
      (a) Memorandum  
      (b) Stimulus  
      (c) Dice  
@@ -3447,7 +3634,7 @@
      </blockquote>
      </details>
 
-201. **Select the sentence in which ‘fast’ is an adverb:** *[47th BCS 2025-09-19]*  
+212. **Select the sentence in which ‘fast’ is an adverb:** *[47th BCS 2025-09-19]*  
      (a) Don’t drive so fast!  
      (b) Technology is expanding at a fast pace.  
      (c) Muslims fast during Ramadan.  
@@ -3464,7 +3651,7 @@
      </blockquote>
      </details>
 
-202. **‘It was a cowardly attack on a defenceless man.’ Here ‘cowardly’ is/an _____.** *[47th BCS 2025-09-19]*  
+213. **‘It was a cowardly attack on a defenceless man.’ Here ‘cowardly’ is/an _____.** *[47th BCS 2025-09-19]*  
      (a) adverb  
      (b) adjective  
      (c) noun  
@@ -3481,7 +3668,7 @@
      </blockquote>
      </details>
 
-203. **‘Ihana sleeps only for four hours a night.’ In this sentence the verb ‘sleeps’ is____.** *[47th BCS 2025-09-19]*  
+214. **‘Ihana sleeps only for four hours a night.’ In this sentence the verb ‘sleeps’ is____.** *[47th BCS 2025-09-19]*  
      (a) causative  
      (b) intransitive  
      (c) transitive  
@@ -3498,7 +3685,7 @@
      </blockquote>
      </details>
 
-204. **‘He started teaching Hamlet.’ Here ‘teaching’ is a/an-** *[47th BCS 2025-09-19]*  
+215. **‘He started teaching Hamlet.’ Here ‘teaching’ is a/an-** *[47th BCS 2025-09-19]*  
      (a) participle  
      (b) infinitive  
      (c) verbal noun  
@@ -3515,7 +3702,7 @@
      </blockquote>
      </details>
 
-205. **Which gender is the word ‘sibling’?** *[47th BCS 2025-09-19]*  
+216. **Which gender is the word ‘sibling’?** *[47th BCS 2025-09-19]*  
      (a) Masculine  
      (b) Feminine  
      (c) Neuter  
@@ -3532,7 +3719,7 @@
      </blockquote>
      </details>
 
-206. **The prefix ‘non’ can be added to____.** *[47th BCS 2025-09-19]*  
+217. **The prefix ‘non’ can be added to____.** *[47th BCS 2025-09-19]*  
      (a) office  
      (b) regular  
      (c) partisan  
@@ -3549,7 +3736,7 @@
      </blockquote>
      </details>
 
-207. **Which sentence is correct?** *[47th BCS 2025-09-19]*  
+218. **Which sentence is correct?** *[47th BCS 2025-09-19]*  
      (a) One of my sisters are a nurse.  
      (b) One of my sister is a nurse.  
      (c) One of my sisters is a nurse.  
@@ -3566,7 +3753,7 @@
      </blockquote>
      </details>
 
-208. **Select the right determiner: ‘She works as ____ FBI analyst.’** *[47th BCS 2025-09-19]*  
+219. **Select the right determiner: ‘She works as ____ FBI analyst.’** *[47th BCS 2025-09-19]*  
      (a) a  
      (b) an  
      (c) the  
@@ -3583,7 +3770,7 @@
      </blockquote>
      </details>
 
-209. **‘We met Medha carrying a bouquet of red roses.’ Here ‘carrying’ is a/an ____.** *[47th BCS 2025-09-19]*  
+220. **‘We met Medha carrying a bouquet of red roses.’ Here ‘carrying’ is a/an ____.** *[47th BCS 2025-09-19]*  
      (a) gerund  
      (b) infinitive  
      (c) verbal noun  
@@ -3600,7 +3787,7 @@
      </blockquote>
      </details>
 
-210. **Which of the following words can be used as a verb?** *[46th BCS 2024-04-26]*  
+221. **Which of the following words can be used as a verb?** *[46th BCS 2024-04-26]*  
      (a) mobile  
      (b) sugar  
      (c) media  
@@ -3617,7 +3804,7 @@
      </blockquote>
      </details>
 
-211. **In which sentence ‘Like’ is used as a preposition?** *[46th BCS 2024-04-26]*  
+222. **In which sentence ‘Like’ is used as a preposition?** *[46th BCS 2024-04-26]*  
      (a) He likes to eat fish  
      (b) he laughs like his father does  
      (c) He climed the tree like a cat  
@@ -3634,7 +3821,7 @@
      </blockquote>
      </details>
 
-212. **He died following the incident. The underlined word (following) is a/an–** *[46th BCS 2024-04-26]*  
+223. **He died following the incident. The underlined word (following) is a/an–** *[46th BCS 2024-04-26]*  
      (a) adjective  
      (b) adverb  
      (c) noun  
@@ -3651,7 +3838,7 @@
      </blockquote>
      </details>
 
-213. **Writing a diary is a very good practice to develop the writing skill. The underlined word (Writing a diary) is a/an--** *[46th BCS 2024-04-26]*  
+224. **Writing a diary is a very good practice to develop the writing skill. The underlined word (Writing a diary) is a/an--** *[46th BCS 2024-04-26]*  
      (a) noun phrase  
      (b) verbal phrase  
      (c) adjective phrase  
@@ -3668,7 +3855,7 @@
      </blockquote>
      </details>
 
-214. **Fill in the blank with the correct word. ______ he lay on the ground groaning** *[46th BCS 2024-04-26]*  
+225. **Fill in the blank with the correct word. ______ he lay on the ground groaning** *[46th BCS 2024-04-26]*  
      (a) Injured  
      (b) Injuring  
      (c) having injured  
@@ -3685,7 +3872,7 @@
      </blockquote>
      </details>
 
-215. **She insisted on ––– leaving the house.** *[45th BCS 2023-05-19]*  
+226. **She insisted on ––– leaving the house.** *[45th BCS 2023-05-19]*  
      (a) he  
      (b) him  
      (c) himself  
@@ -3702,7 +3889,7 @@
      </blockquote>
      </details>
 
-216. **Choose the right form of verb: The boy (to lie) on the floor yesterday.** *[45th BCS 2023-05-19]*  
+227. **Choose the right form of verb: The boy (to lie) on the floor yesterday.** *[45th BCS 2023-05-19]*  
      (a) lies  
      (b) lied  
      (c) lay  
@@ -3719,7 +3906,7 @@
      </blockquote>
      </details>
 
-217. **Choose the correct sentence:** *[45th BCS 2023-05-19]*  
+228. **Choose the correct sentence:** *[45th BCS 2023-05-19]*  
      (a) He discussed the matter.  
      (b) He discussed about the mater.  
      (c) He discussed on the matter.  
@@ -3736,7 +3923,7 @@
      </blockquote>
      </details>
 
-218. **‘He could not win but learnt a lot’ Which part of speech is the word ‘but’?** *[44th BCS 2022-05-27]*  
+229. **‘He could not win but learnt a lot’ Which part of speech is the word ‘but’?** *[44th BCS 2022-05-27]*  
      (a) an adverb  
      (b) a verb  
      (c) an adjective  
@@ -3753,7 +3940,7 @@
      </blockquote>
      </details>
 
-219. **What is the plural form of ‘sheep’?** *[44th BCS 2022-05-27]*  
+230. **What is the plural form of ‘sheep’?** *[44th BCS 2022-05-27]*  
      (a) sheeps  
      (b) sheep  
      (c) shepes  
@@ -3770,7 +3957,7 @@
      </blockquote>
      </details>
 
-220. **What is the verb form of the word ‘ability’?** *[44th BCS 2022-05-27]*  
+231. **What is the verb form of the word ‘ability’?** *[44th BCS 2022-05-27]*  
      (a) capable  
      (b) inability  
      (c) enable  
@@ -3787,7 +3974,7 @@
      </blockquote>
      </details>
 
-221. **What kind of noun is ‘river’?** *[44th BCS 2022-05-27]*  
+232. **What kind of noun is ‘river’?** *[44th BCS 2022-05-27]*  
      (a) Material  
      (b) Collective  
      (c) Proper  
@@ -3804,7 +3991,7 @@
      </blockquote>
      </details>
 
-222. **The Word ‘vital’ is a/an-** *[44th BCS 2022-05-27]*  
+233. **The Word ‘vital’ is a/an-** *[44th BCS 2022-05-27]*  
      (a) noun  
      (b) adverb  
      (c) adjective  
@@ -3821,7 +4008,7 @@
      </blockquote>
      </details>
 
-223. **Which gender is the word ‘orphan’?** *[43rd BCS 2021-10-29]*  
+234. **Which gender is the word ‘orphan’?** *[43rd BCS 2021-10-29]*  
      (a) neuter  
      (b) feminine  
      (c) common  
@@ -3838,7 +4025,7 @@
      </blockquote>
      </details>
 
-224. **What is the noun form of the word ‘laugh’?** *[43rd BCS 2021-10-29]*  
+235. **What is the noun form of the word ‘laugh’?** *[43rd BCS 2021-10-29]*  
      (a) laughing  
      (b) laughable  
      (c) laughter  
@@ -3855,7 +4042,7 @@
      </blockquote>
      </details>
 
-225. **‘A herd of cattle is passing’ The underlined word is a/an-** *[43rd BCS 2021-10-29]*  
+236. **‘A herd of cattle is passing’ The underlined word is a/an-** *[43rd BCS 2021-10-29]*  
      (a) adverb  
      (b) adjective  
      (c) collective noun  
@@ -3872,7 +4059,7 @@
      </blockquote>
      </details>
 
-226. **What is the adjective form of the word ‘people’?** *[43rd BCS 2021-10-29]*  
+237. **What is the adjective form of the word ‘people’?** *[43rd BCS 2021-10-29]*  
      (a) populous  
      (b) popular  
      (c) popularity  
@@ -3889,7 +4076,7 @@
      </blockquote>
      </details>
 
-227. **‘He contemplated marrying his cousin.’ Here ‘marrying’ is a/an-** *[43rd BCS 2021-10-29]*  
+238. **‘He contemplated marrying his cousin.’ Here ‘marrying’ is a/an-** *[43rd BCS 2021-10-29]*  
      (a) present participle  
      (b) gerund  
      (c) verb  
@@ -3906,7 +4093,7 @@
      </blockquote>
      </details>
 
-228. **Identify the word that remains same in plural form:** *[42nd BCS (Special-Health) 2021-02-26]*  
+239. **Identify the word that remains same in plural form:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) deer  
      (b) horse  
      (c) elephant  
@@ -3923,7 +4110,7 @@
      </blockquote>
      </details>
 
-229. **Which word is correct?** *[42nd BCS (Special-Health) 2021-02-26]*  
+240. **Which word is correct?** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) Furnitures  
      (b) Informations  
      (c) Sceneries  
@@ -3940,7 +4127,7 @@
      </blockquote>
      </details>
 
-230. **The word “flying” in the sentence “Look at the flying bird” is a:** *[42nd BCS (Special-Health) 2021-02-26]*  
+241. **The word “flying” in the sentence “Look at the flying bird” is a:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) gerund  
      (b) participle  
      (c) verbal noun  
@@ -3957,7 +4144,7 @@
      </blockquote>
      </details>
 
-231. **Identify the determiner in the sentence “Bring me that book”** *[42nd BCS (Special-Health) 2021-02-26]*  
+242. **Identify the determiner in the sentence “Bring me that book”** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) bring  
      (b) me  
      (c) that  
@@ -3974,7 +4161,7 @@
      </blockquote>
      </details>
 
-232. **Go and catch the falling star. Here the “falling” is-** *[42nd BCS (Special-Health) 2021-02-26]*  
+243. **Go and catch the falling star. Here the “falling” is-** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) an adverb  
      (b) a preposition  
      (c) an adjective  
@@ -3991,7 +4178,7 @@
      </blockquote>
      </details>
 
-233. **Fill in the gap with the correct form of verb : The police ____ informed yesterday:** *[42nd BCS (Special-Health) 2021-02-26]*  
+244. **Fill in the gap with the correct form of verb : The police ____ informed yesterday:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) is  
      (b) are  
      (c) was  
@@ -4008,7 +4195,7 @@
      </blockquote>
      </details>
 
-234. **Liza had given me two:** *[42nd BCS (Special-Health) 2021-02-26]*  
+245. **Liza had given me two:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) pair of jean  
      (b) pairs of jean  
      (c) pair of jeans  
@@ -4025,7 +4212,7 @@
      </blockquote>
      </details>
 
-235. **Identify the word that can be used as both singular and plural:** *[41st BCS 2021-03-19]*  
+246. **Identify the word that can be used as both singular and plural:** *[41st BCS 2021-03-19]*  
      (a) wood  
      (b) issue  
      (c) fish  
@@ -4042,7 +4229,7 @@
      </blockquote>
      </details>
 
-236. **‘The old man was tired of walking.’ Here ‘walking’ is a/an-** *[41st BCS 2021-03-19]*  
+247. **‘The old man was tired of walking.’ Here ‘walking’ is a/an-** *[41st BCS 2021-03-19]*  
      (a) present participle  
      (b) adjective  
      (c) common noun  
@@ -4059,7 +4246,7 @@
      </blockquote>
      </details>
 
-237. **‘I will not let you go.’ In this sentence ‘go’ is a/an-** *[41st BCS 2021-03-19]*  
+248. **‘I will not let you go.’ In this sentence ‘go’ is a/an-** *[41st BCS 2021-03-19]*  
      (a) infinitive  
      (b) gerund  
      (c) participle  
@@ -4076,7 +4263,7 @@
      </blockquote>
      </details>
 
-238. **‘Come on, it’s time to go home.’ Here ‘home’ is a/an-** *[41st BCS 2021-03-19]*  
+249. **‘Come on, it’s time to go home.’ Here ‘home’ is a/an-** *[41st BCS 2021-03-19]*  
      (a) noun  
      (b) verb  
      (c) adjective  
@@ -4093,7 +4280,7 @@
      </blockquote>
      </details>
 
-239. **‘Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.’ In this sentence the verb ‘arrived’ is-** *[41st BCS 2021-03-19]*  
+250. **‘Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.’ In this sentence the verb ‘arrived’ is-** *[41st BCS 2021-03-19]*  
      (a) intransitive  
      (b) transitive  
      (c) causative  
@@ -4110,7 +4297,7 @@
      </blockquote>
      </details>
 
-240. **Which one of the following is common gender?** *[41st BCS 2021-03-19]*  
+251. **Which one of the following is common gender?** *[41st BCS 2021-03-19]*  
      (a) king  
      (b) sovereign  
      (c) emperor  
@@ -4127,7 +4314,7 @@
      </blockquote>
      </details>
 
-241. **‘Who’s that?’ in this sentence ‘that’ is a/an-** *[41st BCS 2021-03-19]*  
+252. **‘Who’s that?’ in this sentence ‘that’ is a/an-** *[41st BCS 2021-03-19]*  
      (a) pronoun  
      (b) conjunction  
      (c) adjective  
@@ -4144,7 +4331,7 @@
      </blockquote>
      </details>
 
-242. **What is the noun form of the word ‘know’?** *[41st BCS 2021-03-19]*  
+253. **What is the noun form of the word ‘know’?** *[41st BCS 2021-03-19]*  
      (a) knowing  
      (b) knowledge  
      (c) knowledgeable  
@@ -4161,7 +4348,7 @@
      </blockquote>
      </details>
 
-243. **‘I shall help you provided you obey me.’ Here the underlined word is a/an-** *[41st BCS 2021-03-19]*  
+254. **‘I shall help you provided you obey me.’ Here the underlined word is a/an-** *[41st BCS 2021-03-19]*  
      (a) adverb  
      (b) adjective  
      (c) conjunction  
@@ -4178,7 +4365,7 @@
      </blockquote>
      </details>
 
-244. **Which ‘but’ is a preposition?** *[41st BCS 2021-03-19]*  
+255. **Which ‘but’ is a preposition?** *[41st BCS 2021-03-19]*  
      (a) It is but right to admit our faults.  
      (b) What can we do but sit and wait?  
      (c) We tried hard, But did not succeed.  
@@ -4195,7 +4382,7 @@
      </blockquote>
      </details>
 
-245. **‘Please write to me at the above address.’ The word ‘above’ in this sentence is a/an-** *[40th BCS 2019-05-03]*  
+256. **‘Please write to me at the above address.’ The word ‘above’ in this sentence is a/an-** *[40th BCS 2019-05-03]*  
      (a) noun  
      (b) adjective  
      (c) pronoun  
@@ -4212,7 +4399,7 @@
      </blockquote>
      </details>
 
-246. **In which sentence is the word ‘past’ used as a preposition?** *[40th BCS 2019-05-03]*  
+257. **In which sentence is the word ‘past’ used as a preposition?** *[40th BCS 2019-05-03]*  
      (a) Writing letters is a thing of the past.  
      (b) I look back on the past without regret.  
      (c) I called out to him as he ran past.  
@@ -4229,7 +4416,7 @@
      </blockquote>
      </details>
 
-247. **Identify the word which remains the same in its plural form :** *[40th BCS 2019-05-03]*  
+258. **Identify the word which remains the same in its plural form :** *[40th BCS 2019-05-03]*  
      (a) aircraft  
      (b) intention  
      (c) mouse  
@@ -4246,7 +4433,7 @@
      </blockquote>
      </details>
 
-248. **Identify the determiner in the following sentence : ‘I have no news for you.’** *[40th BCS 2019-05-03]*  
+259. **Identify the determiner in the following sentence : ‘I have no news for you.’** *[40th BCS 2019-05-03]*  
      (a) have  
      (b) news  
      (c) no  
@@ -4263,7 +4450,7 @@
      </blockquote>
      </details>
 
-249. **‘A lost opportunity never returns.’ Here ‘lost’ is a–** *[40th BCS 2019-05-03]*  
+260. **‘A lost opportunity never returns.’ Here ‘lost’ is a–** *[40th BCS 2019-05-03]*  
      (a) gerund  
      (b) verbal noun  
      (c) gerundial infinitive  
@@ -4280,7 +4467,7 @@
      </blockquote>
      </details>
 
-250. **He went to ___ hospital because he had ____ heart attack.** *[39th BCS 2018-08-03]*  
+261. **He went to ___ hospital because he had ____ heart attack.** *[39th BCS 2018-08-03]*  
      (a) no article, an  
      (b) a, an  
      (c) the, no article  
@@ -4297,7 +4484,7 @@
      </blockquote>
      </details>
 
-251. **The warning of the authority falls on deaf ears. Here warning does the function of–** *[39th BCS 2018-08-03]*  
+262. **The warning of the authority falls on deaf ears. Here warning does the function of–** *[39th BCS 2018-08-03]*  
      (a) adverb  
      (b) adjective  
      (c) verb  
@@ -4314,7 +4501,7 @@
      </blockquote>
      </details>
 
-252. **What is the plural number of ‘ovum’?** *[39th BCS 2018-08-03]*  
+263. **What is the plural number of ‘ovum’?** *[39th BCS 2018-08-03]*  
      (a) ovams  
      (b) ovumes  
      (c) ovums  
@@ -4331,7 +4518,7 @@
      </blockquote>
      </details>
 
-253. **‘There was a small reception following the wedding’. The word ‘following’ in the sentence above is a/an-** *[39th BCS 2018-08-03]*  
+264. **‘There was a small reception following the wedding’. The word ‘following’ in the sentence above is a/an-** *[39th BCS 2018-08-03]*  
      (a) preposition  
      (b) adjective  
      (c) adverb  
@@ -4348,7 +4535,7 @@
      </blockquote>
      </details>
 
-254. **What is the plural form of the word ‘louse’?** *[38th BCS 2017-12-29]*  
+265. **What is the plural form of the word ‘louse’?** *[38th BCS 2017-12-29]*  
      (a) louses  
      (b) lice  
      (c) lices  
@@ -4365,7 +4552,7 @@
      </blockquote>
      </details>
 
-255. **A retired officer lives nest door. Here, The underlined word is used as a/an:** *[38th BCS 2017-12-29]*  
+266. **A retired officer lives nest door. Here, The underlined word is used as a/an:** *[38th BCS 2017-12-29]*  
      (a) Gerund  
      (b) adverb  
      (c) Preposition  
@@ -4382,7 +4569,7 @@
      </blockquote>
      </details>
 
-256. **Fill in the blank with the correct quantifier. I still have ____ money.** *[38th BCS 2017-12-29]*  
+267. **Fill in the blank with the correct quantifier. I still have ____ money.** *[38th BCS 2017-12-29]*  
      (a) a few  
      (b) quite a few  
      (c) many  
@@ -4399,7 +4586,7 @@
      </blockquote>
      </details>
 
-257. **The sun went down. The underlined word is used here as a/an:** *[38th BCS 2017-12-29]*  
+268. **The sun went down. The underlined word is used here as a/an:** *[38th BCS 2017-12-29]*  
      (a) Preposition  
      (b) Adverb  
      (c) Noun  
@@ -4416,7 +4603,7 @@
      </blockquote>
      </details>
 
-258. **Which one of the following words is in singular form?** *[38th BCS 2017-12-29]*  
+269. **Which one of the following words is in singular form?** *[38th BCS 2017-12-29]*  
      (a) agenda  
      (b) oases  
      (c) radius  
@@ -4433,7 +4620,7 @@
      </blockquote>
      </details>
 
-259. **‘Mutton’ is a/an -** *[38th BCS 2017-12-29]*  
+270. **‘Mutton’ is a/an -** *[38th BCS 2017-12-29]*  
      (a) Common noun  
      (b) Abstract noun  
      (c) Material noun  
@@ -4450,7 +4637,7 @@
      </blockquote>
      </details>
 
-260. **Reading is an excellent habit. Here, The underlined word is a−** *[38th BCS 2017-12-29]*  
+271. **Reading is an excellent habit. Here, The underlined word is a−** *[38th BCS 2017-12-29]*  
      (a) Verbal noun  
      (b) Participle  
      (c) Verb  
@@ -4467,7 +4654,7 @@
      </blockquote>
      </details>
 
-261. **Which one of the following words is an example of a distributive pronoun?** *[38th BCS 2017-12-29]*  
+272. **Which one of the following words is an example of a distributive pronoun?** *[38th BCS 2017-12-29]*  
      (a) such  
      (b) either  
      (c) that  
@@ -4484,7 +4671,7 @@
      </blockquote>
      </details>
 
-262. **Which of the following words is in singular form?** *[37th BCS 2016-09-30]*  
+273. **Which of the following words is in singular form?** *[37th BCS 2016-09-30]*  
      (a) formulae  
      (b) agenda  
      (c) oases  
@@ -4501,7 +4688,7 @@
      </blockquote>
      </details>
 
-263. **Choose the correct sentence :** *[37th BCS 2016-09-30]*  
+274. **Choose the correct sentence :** *[37th BCS 2016-09-30]*  
      (a) All of it depend on you  
      (b) All of it are depending on you  
      (c) All of it depends on you  
@@ -4518,7 +4705,7 @@
      </blockquote>
      </details>
 
-264. **The mother sat vigilantly beside the sick baby. Here 'vigilantly' is–** *[37th BCS 2016-09-30]*  
+275. **The mother sat vigilantly beside the sick baby. Here 'vigilantly' is–** *[37th BCS 2016-09-30]*  
      (a) a noun  
      (b) an adverb  
      (c) an adjective  
@@ -4535,7 +4722,7 @@
      </blockquote>
      </details>
 
-265. **Fraility the name is women. Here ‘Fraility’ is :** *[37th BCS 2016-09-30]*  
+276. **Fraility the name is women. Here ‘Fraility’ is :** *[37th BCS 2016-09-30]*  
      (a) A noun  
      (b) An adjective  
      (c) An adverb  
@@ -4552,7 +4739,7 @@
      </blockquote>
      </details>
 
-266. **Education is enlightening. Here ‘enlightening’ is–:** *[37th BCS 2016-09-30]*  
+277. **Education is enlightening. Here ‘enlightening’ is–:** *[37th BCS 2016-09-30]*  
      (a) A gerund  
      (b) A participle  
      (c) An infinitive  
@@ -4569,7 +4756,7 @@
      </blockquote>
      </details>
 
-267. **Use the appropriate article – I saw __ one-eyed man when I was walking on the road.** *[37th BCS 2016-09-30]*  
+278. **Use the appropriate article – I saw __ one-eyed man when I was walking on the road.** *[37th BCS 2016-09-30]*  
      (a) a  
      (b) an  
      (c) the  
@@ -4586,7 +4773,7 @@
      </blockquote>
      </details>
 
-268. **Verb of ‘Number’ is–** *[36th BCS 2016-01-08]*  
+279. **Verb of ‘Number’ is–** *[36th BCS 2016-01-08]*  
      (a) number  
      (b) enumerate  
      (c) numbering  
@@ -4603,7 +4790,7 @@
      </blockquote>
      </details>
 
-269. **Slow and steady ____ the race. (Fill in the gap)** *[36th BCS 2016-01-08]*  
+280. **Slow and steady ____ the race. (Fill in the gap)** *[36th BCS 2016-01-08]*  
      (a) win  
      (b) wins  
      (c) has won  
@@ -4620,7 +4807,7 @@
      </blockquote>
      </details>
 
-270. **Cricket enjoys a huge ____ in Bangladesh.** *[35th BCS 2015-03-06]*  
+281. **Cricket enjoys a huge ____ in Bangladesh.** *[35th BCS 2015-03-06]*  
      (a) follow on  
      (b) fall out  
      (c) follow  
@@ -4637,7 +4824,7 @@
      </blockquote>
      </details>
 
-271. **Which of the following words can be used as a verb?** *[35th BCS 2015-03-06]*  
+282. **Which of the following words can be used as a verb?** *[35th BCS 2015-03-06]*  
      (a) Mister  
      (b) Master  
      (c) Mistress  
@@ -4654,7 +4841,7 @@
      </blockquote>
      </details>
 
-272. **Which word is the determiner in the sentence "Will it take much time?"** *[35th BCS 2015-03-06]*  
+283. **Which word is the determiner in the sentence "Will it take much time?"** *[35th BCS 2015-03-06]*  
      (a) will  
      (b) take  
      (c) much  
@@ -4671,7 +4858,7 @@
      </blockquote>
      </details>
 
-273. **‘He was a rather disagreeable man.’ Here the underlined word is a/an-** *[35th BCS 2015-03-06]*  
+284. **‘He was a rather disagreeable man.’ Here the underlined word is a/an-** *[35th BCS 2015-03-06]*  
      (a) Noun  
      (b) Adjective  
      (c) Adverb  
@@ -4688,7 +4875,7 @@
      </blockquote>
      </details>
 
-274. **____ amazing song haunted me for a long time.** *[35th BCS 2015-03-06]*  
+285. **____ amazing song haunted me for a long time.** *[35th BCS 2015-03-06]*  
      (a) These  
      (b) Those  
      (c) Thus  
@@ -4705,7 +4892,7 @@
      </blockquote>
      </details>
 
-275. **I am in the process of collecting material for my story. The underlined word is a/an-** *[35th BCS 2015-03-06]*  
+286. **I am in the process of collecting material for my story. The underlined word is a/an-** *[35th BCS 2015-03-06]*  
      (a) Verb  
      (b) Adjective  
      (c) Adverb  
@@ -4722,7 +4909,7 @@
      </blockquote>
      </details>
 
-276. **Depression is often hereditary. The underlined word is a/an-** *[35th BCS 2015-03-06]*  
+287. **Depression is often hereditary. The underlined word is a/an-** *[35th BCS 2015-03-06]*  
      (a) Adverb  
      (b) Adjective  
      (c) Noun  
@@ -4739,7 +4926,7 @@
      </blockquote>
      </details>
 
-277. **Each of the sons followed ____ father’s trade.** *[33rd BCS 2012-06-01]*  
+288. **Each of the sons followed ____ father’s trade.** *[33rd BCS 2012-06-01]*  
      (a) their  
      (b) her  
      (c) whose  
@@ -4756,7 +4943,7 @@
      </blockquote>
      </details>
 
-278. **‘The French’ refers to–** *[33rd BCS 2012-06-01]*  
+289. **‘The French’ refers to–** *[33rd BCS 2012-06-01]*  
      (a) the French people  
      (b) the French language  
      (c) the French manners  
@@ -4773,7 +4960,7 @@
      </blockquote>
      </details>
 
-279. **Every man or woman should vote for the candidate of their choice.** *[32nd BCS 2012-03-03]*  
+290. **Every man or woman should vote for the candidate of their choice.** *[32nd BCS 2012-03-03]*  
      (a) Every  
      (b) should vote  
      (c) for  
@@ -4790,7 +4977,7 @@
      </blockquote>
      </details>
 
-280. **A doctor may be able to diagnose a problem, perfect, but he may not be able to find a drug to which the patient will respond.** *[32nd BCS 2012-03-03]*  
+291. **A doctor may be able to diagnose a problem, perfect, but he may not be able to find a drug to which the patient will respond.** *[32nd BCS 2012-03-03]*  
      (a) to diagnose  
      (b) perfect  
      (c) to which  
@@ -4807,7 +4994,7 @@
      </blockquote>
      </details>
 
-281. **According to experts a good way to improve listening skills is by watch television, specially news and documentaries.** *[32nd BCS 2012-03-03]*  
+292. **According to experts a good way to improve listening skills is by watch television, specially news and documentaries.** *[32nd BCS 2012-03-03]*  
      (a) to  
      (b) improve  
      (c) by  
@@ -4824,7 +5011,7 @@
      </blockquote>
      </details>
 
-282. **Honey is _____ sweet.** *[29th BCS 2009-08-14]*  
+293. **Honey is _____ sweet.** *[29th BCS 2009-08-14]*  
      (a) very  
      (b) too much  
      (c) much too  
@@ -4841,7 +5028,7 @@
      </blockquote>
      </details>
 
-283. **He watched the boat ____ down the river.** *[29th BCS 2009-08-14]*  
+294. **He watched the boat ____ down the river.** *[29th BCS 2009-08-14]*  
      (a) to float  
      (b) floating  
      (c) was floating  
@@ -4858,7 +5045,7 @@
      </blockquote>
      </details>
 
-284. **Dhaka is becoming one of the ____ cities in Asia.** *[28th BCS 2008-11-28]*  
+295. **Dhaka is becoming one of the ____ cities in Asia.** *[28th BCS 2008-11-28]*  
      (a) more busy  
      (b) busy  
      (c) busiest  
@@ -4875,7 +5062,7 @@
      </blockquote>
      </details>
 
-285. **The prices of rice are -** *[28th BCS 2008-11-28]*  
+296. **The prices of rice are -** *[28th BCS 2008-11-28]*  
      (a) raising  
      (b) risen  
      (c) rising  
@@ -4892,7 +5079,7 @@
      </blockquote>
      </details>
 
-286. **The verb of the word 'short' is -** *[28th BCS 2008-11-28]*  
+297. **The verb of the word 'short' is -** *[28th BCS 2008-11-28]*  
      (a) enshort  
      (b) shorten  
      (c) shorted  
@@ -4909,7 +5096,7 @@
      </blockquote>
      </details>
 
-287. **Which is the noun of the word ‘beautiful’.** *[27th BCS 2005-11-18]*  
+298. **Which is the noun of the word ‘beautiful’.** *[27th BCS 2005-11-18]*  
      (a) Beauty  
      (b) Beautify  
      (c) Beauteous  
@@ -4926,7 +5113,7 @@
      </blockquote>
      </details>
 
-288. **He gave up ––– football when he got married.** *[26th BCS 2004-12-13]*  
+299. **He gave up ––– football when he got married.** *[26th BCS 2004-12-13]*  
      (a) Of playing  
      (b) To play  
      (c) Playing  
@@ -4943,9 +5130,43 @@
      </blockquote>
      </details>
 
-## Preposition (58)
+300. **He advised me –––– smoking.** *[25th BCS 2004-03-09]*  
+     (a) giving up  
+     (b) to give up  
+     (c) in giving up  
+     (d) from giving up
 
-289. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
+     answer: b — to give up  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) to give up।** ‘advise + object + to + verb’ গঠনে infinitive বসে— ‘advised me to give up smoking’।
+
+     </blockquote>
+     </details>
+
+301. **The day of my sister’s marriage is drawing near’ The underlined word is a/an** *[25th BCS 2004-03-09]*  
+     (a) adjective  
+     (b) verb  
+     (c) preposition  
+     (d) adverb
+
+     answer: d — adverb  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) adverb।** এখানে ‘near’ ক্রিয়া ‘drawing’-কে বিশেষিত করছে (কীভাবে/কোথায় এগিয়ে আসছে)— তাই এটি adverb।
+
+     </blockquote>
+     </details>
+
+## Preposition (61)
+
+302. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
      (a) at  
      (b) to  
      (c) in  
@@ -4962,7 +5183,7 @@
      </blockquote>
      </details>
 
-290. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
+303. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
      (a) adjective  
      (b) noun  
      (c) preposition  
@@ -4979,7 +5200,7 @@
      </blockquote>
      </details>
 
-291. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
+304. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
      (a) because  
      (b) since  
      (c) because of  
@@ -4996,7 +5217,7 @@
      </blockquote>
      </details>
 
-292. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
+305. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
      (a) of  
      (b) for  
      (c) about  
@@ -5013,7 +5234,7 @@
      </blockquote>
      </details>
 
-293. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
+306. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
      (a) noun  
      (b) verb  
      (c) adverb  
@@ -5030,7 +5251,7 @@
      </blockquote>
      </details>
 
-294. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
+307. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
      (a) with  
      (b) to  
      (c) of  
@@ -5047,7 +5268,7 @@
      </blockquote>
      </details>
 
-295. **The snow swirls _____ the valley.** *[46th BCS 2024-04-26]*  
+308. **The snow swirls _____ the valley.** *[46th BCS 2024-04-26]*  
      (a) up  
      (b) in  
      (c) down  
@@ -5064,7 +5285,7 @@
      </blockquote>
      </details>
 
-296. **There is a coffee shop ____ the street.** *[46th BCS 2024-04-26]*  
+309. **There is a coffee shop ____ the street.** *[46th BCS 2024-04-26]*  
      (a) at  
      (b) on  
      (c) before  
@@ -5081,7 +5302,7 @@
      </blockquote>
      </details>
 
-297. **He does not adhere ––– any principle.** *[45th BCS 2023-05-19]*  
+310. **He does not adhere ––– any principle.** *[45th BCS 2023-05-19]*  
      (a) by  
      (b) in  
      (c) at  
@@ -5098,7 +5319,7 @@
      </blockquote>
      </details>
 
-298. **The train is running ––– forty miles an hour.** *[45th BCS 2023-05-19]*  
+311. **The train is running ––– forty miles an hour.** *[45th BCS 2023-05-19]*  
      (a) on  
      (b) to  
      (c) at  
@@ -5115,7 +5336,7 @@
      </blockquote>
      </details>
 
-299. **He divided the money ––– the two children.** *[45th BCS 2023-05-19]*  
+312. **He divided the money ––– the two children.** *[45th BCS 2023-05-19]*  
      (a) between  
      (b) over  
      (c) among  
@@ -5132,7 +5353,7 @@
      </blockquote>
      </details>
 
-300. **Anger may be compared ––– fire.** *[45th BCS 2023-05-19]*  
+313. **Anger may be compared ––– fire.** *[45th BCS 2023-05-19]*  
      (a) to  
      (b) within  
      (c) against  
@@ -5149,7 +5370,7 @@
      </blockquote>
      </details>
 
-301. **Select the appropriate preposition: ‘Are you doing’ anything special ____ the weekend?’** *[44th BCS 2022-05-27]*  
+314. **Select the appropriate preposition: ‘Are you doing’ anything special ____ the weekend?’** *[44th BCS 2022-05-27]*  
      (a) at  
      (b) with  
      (c) on  
@@ -5166,7 +5387,7 @@
      </blockquote>
      </details>
 
-302. **Identify the appropriate preposition: Your opinion is identical ____ mine.** *[44th BCS 2022-05-27]*  
+315. **Identify the appropriate preposition: Your opinion is identical ____ mine.** *[44th BCS 2022-05-27]*  
      (a) for  
      (b) in  
      (c) with  
@@ -5183,7 +5404,7 @@
      </blockquote>
      </details>
 
-303. **Do you have any money ___ you? Fill in the blank with appropriate preposition:** *[43rd BCS 2021-10-29]*  
+316. **Do you have any money ___ you? Fill in the blank with appropriate preposition:** *[43rd BCS 2021-10-29]*  
      (a) to  
      (b) over  
      (c) in  
@@ -5200,7 +5421,7 @@
      </blockquote>
      </details>
 
-304. **Would you please find out Bangladesh ––– the map.** *[42nd BCS (Special-Health) 2021-02-26]*  
+317. **Would you please find out Bangladesh ––– the map.** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) in  
      (b) on  
      (c) over  
@@ -5217,7 +5438,7 @@
      </blockquote>
      </details>
 
-305. **When Ushashi entered ––– the room everybody stopped talking.** *[41st BCS 2021-03-19]*  
+318. **When Ushashi entered ––– the room everybody stopped talking.** *[41st BCS 2021-03-19]*  
      (a) into  
      (b) in  
      (c) to  
@@ -5234,7 +5455,7 @@
      </blockquote>
      </details>
 
-306. **‘Call me if you have any problems regarding your work’. Here ‘regarding’ is a/an-** *[41st BCS 2021-03-19]*  
+319. **‘Call me if you have any problems regarding your work’. Here ‘regarding’ is a/an-** *[41st BCS 2021-03-19]*  
      (a) gerund  
      (b) apposition  
      (c) preposition  
@@ -5251,7 +5472,7 @@
      </blockquote>
      </details>
 
-307. **Fill in the blank: As she was talking he suddenly broke ___, saying, ‘That’s a lie’** *[40th BCS 2019-05-03]*  
+320. **Fill in the blank: As she was talking he suddenly broke ___, saying, ‘That’s a lie’** *[40th BCS 2019-05-03]*  
      (a) off  
      (b) in  
      (c) down  
@@ -5268,7 +5489,7 @@
      </blockquote>
      </details>
 
-308. **Fill in the blank : You may go for a walk if you feel __ it.** *[40th BCS 2019-05-03]*  
+321. **Fill in the blank : You may go for a walk if you feel __ it.** *[40th BCS 2019-05-03]*  
      (a) about  
      (b) on  
      (c) like  
@@ -5285,7 +5506,7 @@
      </blockquote>
      </details>
 
-309. **Choose the correct sentence:** *[38th BCS 2017-12-29]*  
+322. **Choose the correct sentence:** *[38th BCS 2017-12-29]*  
      (a) He refrained to take any drastic action  
      (b) He refrained on taking any drastic action  
      (c) He refrained in taking any drastic action  
@@ -5302,7 +5523,7 @@
      </blockquote>
      </details>
 
-310. **Choose the appropriate preposition in the blank of the following sentence: Eight men were concerned ____ the plot.** *[38th BCS 2017-12-29]*  
+323. **Choose the appropriate preposition in the blank of the following sentence: Eight men were concerned ____ the plot.** *[38th BCS 2017-12-29]*  
      (a) at  
      (b) with  
      (c) in  
@@ -5319,7 +5540,7 @@
      </blockquote>
      </details>
 
-311. **‘Among’ is a preposition that is used when __ people are involved.** *[38th BCS 2017-12-29]*  
+324. **‘Among’ is a preposition that is used when __ people are involved.** *[38th BCS 2017-12-29]*  
      (a) two  
      (b) more than two  
      (c) two or more than two  
@@ -5336,7 +5557,7 @@
      </blockquote>
      </details>
 
-312. **Choose the appropriate prepositions in the blank of the following sentence: The family doesn't fell__ going outing this season.** *[37th BCS 2016-09-30]*  
+325. **Choose the appropriate prepositions in the blank of the following sentence: The family doesn't fell__ going outing this season.** *[37th BCS 2016-09-30]*  
      (a) in  
      (b) on  
      (c) like  
@@ -5353,7 +5574,7 @@
      </blockquote>
      </details>
 
-313. **Professor Razzak was a scholar ____ refute. (Fill in the gap)** *[36th BCS 2016-01-08]*  
+326. **Professor Razzak was a scholar ____ refute. (Fill in the gap)** *[36th BCS 2016-01-08]*  
      (a) in  
      (b) of  
      (c) after  
@@ -5370,7 +5591,7 @@
      </blockquote>
      </details>
 
-314. **John Smith is good ____ Mathematics. (Fill in the gap)** *[36th BCS 2016-01-08]*  
+327. **John Smith is good ____ Mathematics. (Fill in the gap)** *[36th BCS 2016-01-08]*  
      (a) at  
      (b) in  
      (c) of  
@@ -5387,7 +5608,7 @@
      </blockquote>
      </details>
 
-315. **He insisted ____ there. (Fill in the gap)** *[36th BCS 2016-01-08]*  
+328. **He insisted ____ there. (Fill in the gap)** *[36th BCS 2016-01-08]*  
      (a) on my going  
      (b) is to go  
      (c) over going  
@@ -5404,7 +5625,7 @@
      </blockquote>
      </details>
 
-316. **I have been living in Dhaka ____ 2000.** *[36th BCS 2016-01-08]*  
+329. **I have been living in Dhaka ____ 2000.** *[36th BCS 2016-01-08]*  
      (a) since  
      (b) from  
      (c) after  
@@ -5421,7 +5642,7 @@
      </blockquote>
      </details>
 
-317. **Credit tk 5000 ____ my account.** *[36th BCS 2016-01-08]*  
+330. **Credit tk 5000 ____ my account.** *[36th BCS 2016-01-08]*  
      (a) in  
      (b) with  
      (c) against  
@@ -5438,7 +5659,7 @@
      </blockquote>
      </details>
 
-318. **Which one is a correct sentence?** *[36th BCS 2016-01-08]*  
+331. **Which one is a correct sentence?** *[36th BCS 2016-01-08]*  
      (a) paper is made of wood  
      (b) paper is made from wood  
      (c) paper is made by wood  
@@ -5455,7 +5676,7 @@
      </blockquote>
      </details>
 
-319. **Which is the correct sentence?** *[35th BCS 2015-03-06]*  
+332. **Which is the correct sentence?** *[35th BCS 2015-03-06]*  
      (a) He insisted on seeing her  
      (b) He insisted for seeing her  
      (c) He insisted in seeing her  
@@ -5472,7 +5693,7 @@
      </blockquote>
      </details>
 
-320. **Noureen will discuss the issue with Nasir __ phone.** *[33rd BCS 2012-06-01]*  
+333. **Noureen will discuss the issue with Nasir __ phone.** *[33rd BCS 2012-06-01]*  
      (a) in  
      (b) over  
      (c) by  
@@ -5489,7 +5710,7 @@
      </blockquote>
      </details>
 
-321. **Put appropriate preposition for the sentence below: Some writers sink __ oblivion in course of time.** *[33rd BCS 2012-06-01]*  
+334. **Put appropriate preposition for the sentence below: Some writers sink __ oblivion in course of time.** *[33rd BCS 2012-06-01]*  
      (a) on  
      (b) from  
      (c) under  
@@ -5506,7 +5727,7 @@
      </blockquote>
      </details>
 
-322. **We look forward ____ a response from you.** *[33rd BCS 2012-06-01]*  
+335. **We look forward ____ a response from you.** *[33rd BCS 2012-06-01]*  
      (a) to receiving  
      (b) to receive  
      (c) in receiving  
@@ -5523,7 +5744,7 @@
      </blockquote>
      </details>
 
-323. **Wordsworth introduced the readers ____ a new kind of poetry.** *[31st BCS 2011-05-27]*  
+336. **Wordsworth introduced the readers ____ a new kind of poetry.** *[31st BCS 2011-05-27]*  
      (a) with  
      (b) at  
      (c) to  
@@ -5540,7 +5761,7 @@
      </blockquote>
      </details>
 
-324. **____ his earlier study, the professor's new study indicates a general warning trend in global weather.** *[31st BCS 2011-05-27]*  
+337. **____ his earlier study, the professor's new study indicates a general warning trend in global weather.** *[31st BCS 2011-05-27]*  
      (a) In contrast of  
      (b) In contrast to  
      (c) In contrast by  
@@ -5557,7 +5778,7 @@
      </blockquote>
      </details>
 
-325. **I have not heard from him -** *[29th BCS 2009-08-14]*  
+338. **I have not heard from him -** *[29th BCS 2009-08-14]*  
      (a) long since  
      (b) for a long time  
      (c) since long  
@@ -5574,7 +5795,7 @@
      </blockquote>
      </details>
 
-326. **Your conduct admits ____ no excuse.** *[29th BCS 2009-08-14]*  
+339. **Your conduct admits ____ no excuse.** *[29th BCS 2009-08-14]*  
      (a) to  
      (b) for  
      (c) of  
@@ -5591,7 +5812,7 @@
      </blockquote>
      </details>
 
-327. **They travelled to Savar-** *[29th BCS 2009-08-14]*  
+340. **They travelled to Savar-** *[29th BCS 2009-08-14]*  
      (a) on foot  
      (b) by walking  
      (c) on their feet  
@@ -5608,7 +5829,7 @@
      </blockquote>
      </details>
 
-328. **Rizvi requested Rini ____ telephone to attend the meeting.** *[28th BCS 2008-11-28]*  
+341. **Rizvi requested Rini ____ telephone to attend the meeting.** *[28th BCS 2008-11-28]*  
      (a) over  
      (b) through  
      (c) with  
@@ -5625,7 +5846,7 @@
      </blockquote>
      </details>
 
-329. **Many prefer donating money ___ distributing clothes.** *[28th BCS 2008-11-28]*  
+342. **Many prefer donating money ___ distributing clothes.** *[28th BCS 2008-11-28]*  
      (a) than  
      (b) but  
      (c) to  
@@ -5642,7 +5863,7 @@
      </blockquote>
      </details>
 
-330. **Julia has been ill ____ three months.** *[28th BCS 2008-11-28]*  
+343. **Julia has been ill ____ three months.** *[28th BCS 2008-11-28]*  
      (a) since  
      (b) about  
      (c) in  
@@ -5659,7 +5880,7 @@
      </blockquote>
      </details>
 
-331. **There is no alternative ____ training.** *[28th BCS 2008-11-28]*  
+344. **There is no alternative ____ training.** *[28th BCS 2008-11-28]*  
      (a) to  
      (b) for  
      (c) than  
@@ -5676,7 +5897,7 @@
      </blockquote>
      </details>
 
-332. **Which of the following sentences is the correct one?** *[27th BCS 2005-11-18]*  
+345. **Which of the following sentences is the correct one?** *[27th BCS 2005-11-18]*  
      (a) Paper is made of wood  
      (b) Paper is made from wood  
      (c) Paper is made by wood  
@@ -5693,7 +5914,7 @@
      </blockquote>
      </details>
 
-333. **What will be the correct preposition to complete the sentence? ‘I am not good ___ translation’** *[27th BCS 2005-11-18]*  
+346. **What will be the correct preposition to complete the sentence? ‘I am not good ___ translation’** *[27th BCS 2005-11-18]*  
      (a) in  
      (b) about  
      (c) with  
@@ -5710,7 +5931,7 @@
      </blockquote>
      </details>
 
-334. **Fill in the blank with appropriate preposition. ‘Hurry up! we have to go ___ five minutes.’** *[27th BCS 2005-11-18]*  
+347. **Fill in the blank with appropriate preposition. ‘Hurry up! we have to go ___ five minutes.’** *[27th BCS 2005-11-18]*  
      (a) in  
      (b) on  
      (c) by  
@@ -5727,7 +5948,7 @@
      </blockquote>
      </details>
 
-335. **Choose the correct alternative and mark its letter on your answer sheet. The rich should not look down ___ the poor.** *[27th BCS 2005-11-18]*  
+348. **Choose the correct alternative and mark its letter on your answer sheet. The rich should not look down ___ the poor.** *[27th BCS 2005-11-18]*  
      (a) at  
      (b) for  
      (c) towards  
@@ -5744,7 +5965,7 @@
      </blockquote>
      </details>
 
-336. **Every driver must be held ___ his own actions.** *[27th BCS 2005-11-18]*  
+349. **Every driver must be held ___ his own actions.** *[27th BCS 2005-11-18]*  
      (a) responsible for  
      (b) responsible to  
      (c) liable to  
@@ -5761,7 +5982,7 @@
      </blockquote>
      </details>
 
-337. **Choose the correct sentence.** *[26th BCS 2004-12-13]*  
+350. **Choose the correct sentence.** *[26th BCS 2004-12-13]*  
      (a) The train is running in time  
      (b) The train is running on time  
      (c) The train is running with time  
@@ -5778,7 +5999,7 @@
      </blockquote>
      </details>
 
-338. **Choose the correct preposition. My brother has no interest ––– music.** *[26th BCS 2004-12-13]*  
+351. **Choose the correct preposition. My brother has no interest ––– music.** *[26th BCS 2004-12-13]*  
      (a) for  
      (b) in  
      (c) with  
@@ -5795,7 +6016,7 @@
      </blockquote>
      </details>
 
-339. **Fill in the blank with right option. I am looking forward ––– you.** *[26th BCS 2004-12-13]*  
+352. **Fill in the blank with right option. I am looking forward ––– you.** *[26th BCS 2004-12-13]*  
      (a) to seeing  
      (b) seeing  
      (c) to see  
@@ -5812,7 +6033,7 @@
      </blockquote>
      </details>
 
-340. **Fill in the blank with correct preposition. He is devoid –––– commonsense.** *[26th BCS 2004-12-13]*  
+353. **Fill in the blank with correct preposition. He is devoid –––– commonsense.** *[26th BCS 2004-12-13]*  
      (a) of  
      (b) from  
      (c) introduction  
@@ -5829,7 +6050,7 @@
      </blockquote>
      </details>
 
-341. **Choose the correct preposition. The police is looking ––– the case.** *[26th BCS 2004-12-13]*  
+354. **Choose the correct preposition. The police is looking ––– the case.** *[26th BCS 2004-12-13]*  
      (a) after  
      (b) on  
      (c) up  
@@ -5846,7 +6067,7 @@
      </blockquote>
      </details>
 
-342. **Choose the correct preposition. The tree has been blown –––– by the storm.** *[26th BCS 2004-12-13]*  
+355. **Choose the correct preposition. The tree has been blown –––– by the storm.** *[26th BCS 2004-12-13]*  
      (a) away  
      (b) up  
      (c) off  
@@ -5863,7 +6084,7 @@
      </blockquote>
      </details>
 
-343. **Choose the right word to fill the blank: I should appreciate it if you could complete this work ––––Thursday.** *[26th BCS 2004-12-13]*  
+356. **Choose the right word to fill the blank: I should appreciate it if you could complete this work ––––Thursday.** *[26th BCS 2004-12-13]*  
      (a) till  
      (b) untill  
      (c) upto  
@@ -5880,7 +6101,7 @@
      </blockquote>
      </details>
 
-344. **The lights have been blown-by the strong wind.** *[26th BCS 2004-12-13]*  
+357. **The lights have been blown-by the strong wind.** *[26th BCS 2004-12-13]*  
      (a) Out  
      (b) Away  
      (c) Up  
@@ -5897,7 +6118,7 @@
      </blockquote>
      </details>
 
-345. **He divided the money –––– the two children.** *[26th BCS 2004-12-13]*  
+358. **He divided the money –––– the two children.** *[26th BCS 2004-12-13]*  
      (a) over  
      (b) In between  
      (c) Among  
@@ -5914,7 +6135,7 @@
      </blockquote>
      </details>
 
-346. **He has been ill ––– Friday last.** *[26th BCS 2004-12-13]*  
+359. **He has been ill ––– Friday last.** *[26th BCS 2004-12-13]*  
      (a) From  
      (b) On  
      (c) In  
@@ -5931,9 +6152,60 @@
      </blockquote>
      </details>
 
-## Clause & Sentence Types (52)
+360. **I finally killed the fly ____ a rolled-up newspaper.** *[25th BCS 2004-03-09]*  
+     (a) by  
+     (b) with  
+     (c) through  
+     (d) from
 
-347. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
+     answer: b — with  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) with।** যন্ত্র/উপকরণ দিয়ে কাজ করা বোঝাতে ‘with’ বসে— ‘killed the fly with a newspaper’।
+
+     </blockquote>
+     </details>
+
+361. **The man died –––– over eating.** *[25th BCS 2004-03-09]*  
+     (a) by  
+     (b) of  
+     (c) for  
+     (d) from
+
+     answer: d — from  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) from।** বাহ্যিক/পরোক্ষ কারণে মৃত্যু বোঝাতে ‘die from’ বসে— অতিভোজনজনিত কারণে মৃত্যু।
+
+     </blockquote>
+     </details>
+
+362. **What are you so angry––––?** *[25th BCS 2004-03-09]*  
+     (a) about  
+     (b) at  
+     (c) with  
+     (d) for
+
+     answer: a — about  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) about।** কোনো বিষয়/ঘটনার জন্য রাগ বোঝাতে ‘angry about (something)’ বসে।
+
+     </blockquote>
+     </details>
+
+## Clause & Sentence Types (53)
+
+363. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
      (a) relative clause  
      (b) noun clause  
      (c) adverbial clause  
@@ -5950,7 +6222,7 @@
      </blockquote>
      </details>
 
-348. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
+364. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
      (a) transition sentence  
      (b) topic sentence  
      (c) supporting sentence  
@@ -5967,7 +6239,7 @@
      </blockquote>
      </details>
 
-349. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
+365. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
      (a) Eigher you do it or you will be fined  
      (b) Unless you do it, you will be fined  
      (c) Do it or I shall fine you  
@@ -5986,7 +6258,7 @@
      </blockquote>
      </details>
 
-350. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
+366. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
      (a) noun clause  
      (b) adverbial clause  
      (c) adjective clause  
@@ -6005,7 +6277,7 @@
      </blockquote>
      </details>
 
-351. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
+367. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
      (a) Complex  
      (b) Simple  
      (c) Compound  
@@ -6022,7 +6294,7 @@
      </blockquote>
      </details>
 
-352. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
+368. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
      (a) adjective clause  
      (b) noun clause  
      (c) adverbial clause  
@@ -6039,7 +6311,7 @@
      </blockquote>
      </details>
 
-353. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
+369. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
      (a) His father has died five years ago.  
      (b) His father died five years ago.  
      (c) His father has died for five years.  
@@ -6056,7 +6328,7 @@
      </blockquote>
      </details>
 
-354. **He is a man to depend on. The underlined part (to depend on) is ______ .** *[46th BCS 2024-04-26]*  
+370. **He is a man to depend on. The underlined part (to depend on) is ______ .** *[46th BCS 2024-04-26]*  
      (a) a noun phrase  
      (b) an adjective phrase  
      (c) an adverbial phrase  
@@ -6073,7 +6345,7 @@
      </blockquote>
      </details>
 
-355. **His dream that he will be a B.C.S cadre finally came true. The underlined part (that he will be a B.C.S cadre) is ---** *[46th BCS 2024-04-26]*  
+371. **His dream that he will be a B.C.S cadre finally came true. The underlined part (that he will be a B.C.S cadre) is ---** *[46th BCS 2024-04-26]*  
      (a) a noun clause  
      (b) an adjective clause  
      (c) an independent clause  
@@ -6090,7 +6362,7 @@
      </blockquote>
      </details>
 
-356. **Which of the following is a correct simple sentence?** *[46th BCS 2024-04-26]*  
+372. **Which of the following is a correct simple sentence?** *[46th BCS 2024-04-26]*  
      (a) All that glitters is not gold  
      (b) All’s well that ends well  
      (c) Do or die  
@@ -6107,7 +6379,7 @@
      </blockquote>
      </details>
 
-357. **Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’** *[46th BCS 2024-04-26]*  
+373. **Which is the correct complex form of the sentence? ‘A corrupt man cannot win the respect of others’** *[46th BCS 2024-04-26]*  
      (a) A man who is corrupt cannot respect others  
      (b) A man does not respect others who are corrupt.  
      (c) A man who is corrupt cannot win the respect of others.  
@@ -6124,7 +6396,7 @@
      </blockquote>
      </details>
 
-358. **Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’** *[46th BCS 2024-04-26]*  
+374. **Find out the correct positive form of the sentence: ‘Who else is the better player than Zaman in the team?’** *[46th BCS 2024-04-26]*  
      (a) Is there any other player in this team who is as good as Zaman?  
      (b) Who is the best player than Zaman in this team?  
      (c) Is there any other players in this team who is as good as Zaman?  
@@ -6141,7 +6413,7 @@
      </blockquote>
      </details>
 
-359. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
+375. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
      (a) There are trees on the both sides of the road.  
      (b) There are trees on both the sides of the road.  
      (c) There are trees, on the side of the road.  
@@ -6158,7 +6430,7 @@
      </blockquote>
      </details>
 
-360. **Identify the correct sentence:** *[45th BCS 2023-05-19]*  
+376. **Identify the correct sentence:** *[45th BCS 2023-05-19]*  
      (a) She speaks English like English  
      (b) She speaks the English like English  
      (c) She speaks the English like the English  
@@ -6175,7 +6447,7 @@
      </blockquote>
      </details>
 
-361. **Identify the imperative sentence:** *[45th BCS 2023-05-19]*  
+377. **Identify the imperative sentence:** *[45th BCS 2023-05-19]*  
      (a) Shut up!  
      (b) Shahin is playing football.  
      (c) I shall cook dinner now.  
@@ -6192,7 +6464,7 @@
      </blockquote>
      </details>
 
-362. **‘Walk fast lest you should miss the train’. This is a––** *[45th BCS 2023-05-19]*  
+378. **‘Walk fast lest you should miss the train’. This is a––** *[45th BCS 2023-05-19]*  
      (a) Simple sentence  
      (b) Compound sentence  
      (c) Complex sentence  
@@ -6209,7 +6481,7 @@
      </blockquote>
      </details>
 
-363. **Sitting happily
+379. **Sitting happily
         _, the chicken laid eggs. The underlined part is a/an-** *[44th BCS 2022-05-27]*  
      (a) noun clause  
      (b) subordinate clause  
@@ -6227,7 +6499,7 @@
      </blockquote>
      </details>
 
-364. **Choose the correct comparative form of the sentence: ‘Very few boys are as industrious as Zaman.’** *[44th BCS 2022-05-27]*  
+380. **Choose the correct comparative form of the sentence: ‘Very few boys are as industrious as Zaman.’** *[44th BCS 2022-05-27]*  
      (a) Zaman is one of the most industrious boys.  
      (b) Zaman is more industrious than most other boys.  
      (c) Zaman is really industrious like other boys.  
@@ -6244,7 +6516,7 @@
      </blockquote>
      </details>
 
-365. **Identify the correct sentence:** *[43rd BCS 2021-10-29]*  
+381. **Identify the correct sentence:** *[43rd BCS 2021-10-29]*  
      (a) The girl burst out tears.  
      (b) The girl burst into tears.  
      (c) The girl burst with tears.  
@@ -6261,7 +6533,7 @@
      </blockquote>
      </details>
 
-366. **Which one is a correct sentence?** *[41st BCS 2021-03-19]*  
+382. **Which one is a correct sentence?** *[41st BCS 2021-03-19]*  
      (a) The doctor found my pulse.  
      (b) The doctor took my pulse.  
      (c) The doctor examined my pulse  
@@ -6278,7 +6550,7 @@
      </blockquote>
      </details>
 
-367. **Select the correct comparative form of the sentence ‘A string of pearls was not so bright as her teeth.’** *[41st BCS 2021-03-19]*  
+383. **Select the correct comparative form of the sentence ‘A string of pearls was not so bright as her teeth.’** *[41st BCS 2021-03-19]*  
      (a) Her teeth was more brighter than a string of pearls.  
      (b) Her teeth were brighter than a string of pearls.  
      (c) A string of pearls was brighter than her teeth.  
@@ -6295,7 +6567,7 @@
      </blockquote>
      </details>
 
-368. **‘To win a prize is my ambition.’ The underlined part of the sentence is a/an-** *[41st BCS 2021-03-19]*  
+384. **‘To win a prize is my ambition.’ The underlined part of the sentence is a/an-** *[41st BCS 2021-03-19]*  
      (a) adjective phrase  
      (b) noun phrase  
      (c) adverb phrase  
@@ -6312,7 +6584,7 @@
      </blockquote>
      </details>
 
-369. **‘He ran with great speed.’ The underlined part of the sentence is a–** *[40th BCS 2019-05-03]*  
+385. **‘He ran with great speed.’ The underlined part of the sentence is a–** *[40th BCS 2019-05-03]*  
      (a) noun phrase  
      (b) adverb phrase  
      (c) adjective phrase  
@@ -6329,7 +6601,7 @@
      </blockquote>
      </details>
 
-370. **‘We must not be late, else we will miss the train.’ This is a-** *[40th BCS 2019-05-03]*  
+386. **‘We must not be late, else we will miss the train.’ This is a-** *[40th BCS 2019-05-03]*  
      (a) compound sentence  
      (b) complex sentence  
      (c) simple sentence  
@@ -6346,7 +6618,7 @@
      </blockquote>
      </details>
 
-371. **Select the right compound structure of the sentence: “Though he is poor, he is honest”.** *[38th BCS 2017-12-29]*  
+387. **Select the right compound structure of the sentence: “Though he is poor, he is honest”.** *[38th BCS 2017-12-29]*  
      (a) He is poor and honest  
      (b) As he is poor, he is honest  
      (c) He is poor but honest  
@@ -6363,7 +6635,7 @@
      </blockquote>
      </details>
 
-372. **‘Strike while the iron is hot’ is an example of –** *[38th BCS 2017-12-29]*  
+388. **‘Strike while the iron is hot’ is an example of –** *[38th BCS 2017-12-29]*  
      (a) Noun clause  
      (b) Adjective clause  
      (c) Adverbial clause  
@@ -6380,7 +6652,7 @@
      </blockquote>
      </details>
 
-373. **"A rolling stone gathers no moss" The complex form of the sentence is–** *[37th BCS 2016-09-30]*  
+389. **"A rolling stone gathers no moss" The complex form of the sentence is–** *[37th BCS 2016-09-30]*  
      (a) Since a stone is rolling, it gathers no moss.  
      (b) Though a stone rolls, it gathers no moss.  
      (c) A stone what rolls gathers no moss.  
@@ -6397,7 +6669,7 @@
      </blockquote>
      </details>
 
-374. **He worked with all sincerity. The underlined phrase is–** *[37th BCS 2016-09-30]*  
+390. **He worked with all sincerity. The underlined phrase is–** *[37th BCS 2016-09-30]*  
      (a) A noun phrase  
      (b) An adjective phrase  
      (c) An infinitive phrase  
@@ -6414,7 +6686,7 @@
      </blockquote>
      </details>
 
-375. **This is the book I lost. Here ‘I lost’ is–** *[37th BCS 2016-09-30]*  
+391. **This is the book I lost. Here ‘I lost’ is–** *[37th BCS 2016-09-30]*  
      (a) A noun clause  
      (b) An adverbial clause  
      (c) An adjective clause  
@@ -6431,7 +6703,7 @@
      </blockquote>
      </details>
 
-376. **In English grammar, ____ deals with formation of sentences.** *[36th BCS 2016-01-08]*  
+392. **In English grammar, ____ deals with formation of sentences.** *[36th BCS 2016-01-08]*  
      (a) Morphology  
      (b) Etymology  
      (c) Syntax  
@@ -6448,7 +6720,7 @@
      </blockquote>
      </details>
 
-377. **‘Subject-Verb Agreement’ refers to –** *[33rd BCS 2012-06-01]*  
+393. **‘Subject-Verb Agreement’ refers to –** *[33rd BCS 2012-06-01]*  
      (a) person only  
      (b) number, person and gender  
      (c) number and person  
@@ -6465,7 +6737,7 @@
      </blockquote>
      </details>
 
-378. **The only error in the sentence “One of the recommendation made by the committee was accepted by the authorities” is–** *[33rd BCS 2012-06-01]*  
+394. **The only error in the sentence “One of the recommendation made by the committee was accepted by the authorities” is–** *[33rd BCS 2012-06-01]*  
      (a) recommendation  
      (b) was  
      (c) accepted by  
@@ -6482,7 +6754,7 @@
      </blockquote>
      </details>
 
-379. **In many ways, riding a bicycle is similar to-** *[33rd BCS 2012-06-01]*  
+395. **In many ways, riding a bicycle is similar to-** *[33rd BCS 2012-06-01]*  
      (a) driving a car  
      (b) when one drives a car  
      (c) the driving of a car  
@@ -6499,7 +6771,7 @@
      </blockquote>
      </details>
 
-380. **“We were no more surprised than Rahman.”** *[32nd BCS 2012-03-03]*  
+396. **“We were no more surprised than Rahman.”** *[32nd BCS 2012-03-03]*  
      (a) We were less surprised than Rahman.  
      (b) We were all surprised.  
      (c) Rahman was less surprised than us.  
@@ -6516,7 +6788,7 @@
      </blockquote>
      </details>
 
-381. **“Not once has our neighbour invited us into his house.”** *[32nd BCS 2012-03-03]*  
+397. **“Not once has our neighbour invited us into his house.”** *[32nd BCS 2012-03-03]*  
      (a) Our neighbour has invited us into his house not once but many times.  
      (b) Our neighbour has never invited us into his house.  
      (c) Occasionally our neighbour has invited us into his house  
@@ -6533,7 +6805,7 @@
      </blockquote>
      </details>
 
-382. **After food has been dried or canned __ for later consumption.** *[32nd BCS 2012-03-03]*  
+398. **After food has been dried or canned __ for later consumption.** *[32nd BCS 2012-03-03]*  
      (a) it should be stored  
      (b) that it should be stored  
      (c) should be stored  
@@ -6550,7 +6822,7 @@
      </blockquote>
      </details>
 
-383. **The sentence 'Who would have thought Shylock was so unkind' expresses–.** *[32nd BCS 2012-03-03]*  
+399. **The sentence 'Who would have thought Shylock was so unkind' expresses–.** *[32nd BCS 2012-03-03]*  
      (a) hyperbole  
      (b) interrogation  
      (c) command  
@@ -6567,7 +6839,7 @@
      </blockquote>
      </details>
 
-384. **The suffered much ____ tornado had hit their village.** *[31st BCS 2011-05-27]*  
+400. **The suffered much ____ tornado had hit their village.** *[31st BCS 2011-05-27]*  
      (a) until  
      (b) since  
      (c) as if  
@@ -6584,7 +6856,7 @@
      </blockquote>
      </details>
 
-385. **Choose the Wrong sentence?** *[31st BCS 2011-05-27]*  
+401. **Choose the Wrong sentence?** *[31st BCS 2011-05-27]*  
      (a) The land is belonged to an old lady.  
      (b) They parted from one another suddenly.  
      (c) The leader expressed himself forcibly.  
@@ -6601,7 +6873,7 @@
      </blockquote>
      </details>
 
-386. **Choose the Wrong sentence?** *[31st BCS 2011-05-27]*  
+402. **Choose the Wrong sentence?** *[31st BCS 2011-05-27]*  
      (a) He was always arguing with his brother.  
      (b) His failure resulted for lack of attention.  
      (c) When will you write to him about your plan?  
@@ -6618,7 +6890,7 @@
      </blockquote>
      </details>
 
-387. **One of the four sentences given in each question is grammatically wrong.
+403. **One of the four sentences given in each question is grammatically wrong.
      That alternative is your answer:–** *[30th BCS 2010-07-30]*  
      (a) Neither you nor I am in a sound position.  
      (b) Laziness is detrimental for success.  
@@ -6636,7 +6908,7 @@
      </blockquote>
      </details>
 
-388. **Which sentence is incorrect?** *[30th BCS 2010-07-30]*  
+404. **Which sentence is incorrect?** *[30th BCS 2010-07-30]*  
      (a) He has no desire for fame.  
      (b) I intend going to Rajshahi.  
      (c) He is too miserly to part with his money.  
@@ -6653,7 +6925,7 @@
      </blockquote>
      </details>
 
-389. **Neither Rini nor Simi ____ qualified for the job.** *[29th BCS 2009-08-14]*  
+405. **Neither Rini nor Simi ____ qualified for the job.** *[29th BCS 2009-08-14]*  
      (a) are  
      (b) is  
      (c) were  
@@ -6670,7 +6942,7 @@
      </blockquote>
      </details>
 
-390. **We were waiting for the bus. The underlined part is-** *[28th BCS 2008-11-28]*  
+406. **We were waiting for the bus. The underlined part is-** *[28th BCS 2008-11-28]*  
      (a) a noun phrase  
      (b) an infinitive phrase  
      (c) a prepositional phrase  
@@ -6687,7 +6959,7 @@
      </blockquote>
      </details>
 
-391. **Which sentence is correct?** *[28th BCS 2008-11-28]*  
+407. **Which sentence is correct?** *[28th BCS 2008-11-28]*  
      (a) This is an unique case  
      (b) This is a unique case  
      (c) This is a very unique case  
@@ -6704,7 +6976,7 @@
      </blockquote>
      </details>
 
-392. **Only after I ____ home, did I remember my doctor's appointment.** *[28th BCS 2008-11-28]*  
+408. **Only after I ____ home, did I remember my doctor's appointment.** *[28th BCS 2008-11-28]*  
      (a) going  
      (b) go  
      (c) went  
@@ -6721,7 +6993,7 @@
      </blockquote>
      </details>
 
-393. **Which of the following sentences is correct?** *[27th BCS 2005-11-18]*  
+409. **Which of the following sentences is correct?** *[27th BCS 2005-11-18]*  
      (a) Why have you done this?  
      (b) Why you had done this?  
      (c) Why you have done this?  
@@ -6738,7 +7010,7 @@
      </blockquote>
      </details>
 
-394. **Identify the imperative sentence.** *[27th BCS 2005-11-18]*  
+410. **Identify the imperative sentence.** *[27th BCS 2005-11-18]*  
      (a) I shall go to college  
      (b) Matin is singing a song  
      (c) Stand up  
@@ -6755,7 +7027,7 @@
      </blockquote>
      </details>
 
-395. **Choose the correct sentence.** *[26th BCS 2004-12-13]*  
+411. **Choose the correct sentence.** *[26th BCS 2004-12-13]*  
      (a) Everybody have gone there.  
      (b) Everybody are gone there  
      (c) Everybody has gone there.  
@@ -6772,7 +7044,7 @@
      </blockquote>
      </details>
 
-396. **Select the right word. He ran fast lest he –– miss the train.** *[26th BCS 2004-12-13]*  
+412. **Select the right word. He ran fast lest he –– miss the train.** *[26th BCS 2004-12-13]*  
      (a) can  
      (b) should  
      (c) could  
@@ -6789,7 +7061,7 @@
      </blockquote>
      </details>
 
-397. **The Arabian Nights –––– still a great favourite.** *[26th BCS 2004-12-13]*  
+413. **The Arabian Nights –––– still a great favourite.** *[26th BCS 2004-12-13]*  
      (a) has  
      (b) are  
      (c) is  
@@ -6806,7 +7078,7 @@
      </blockquote>
      </details>
 
-398. **Select the correct sentence.** *[26th BCS 2004-12-13]*  
+414. **Select the correct sentence.** *[26th BCS 2004-12-13]*  
      (a) The man was tall who stole my bag.  
      (b) The man stole my bag who was tall.  
      (c) The man who stole my bag was tall.  
@@ -6823,9 +7095,26 @@
      </blockquote>
      </details>
 
+415. **Which of the following sentences is the correct one?** *[25th BCS 2004-03-09]*  
+     (a) My father was in hospital during six weeks in summer  
+     (b) In summer during six weeks my father was in hospital  
+     (c) My father was in a hospital during six weeks in summer  
+     (d) My father was in hospital for six weeks during the summer
+
+     answer: d — My father was in hospital for six weeks during the summer  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) My father was in hospital for six weeks during the summer।** সময়ের ব্যাপ্তি বোঝাতে ‘for six weeks’ এবং নির্দিষ্ট সময়কাল বোঝাতে ‘during the summer’ শুদ্ধ; চিকিৎসার অর্থে ‘in hospital’ (article ছাড়া) সঠিক।
+
+     </blockquote>
+     </details>
+
 ## Idioms, Phrases & Proverbs (29)
 
-399. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
+416. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
      (a) bad weather is often replaced by good weather  
      (b) clouds often have shining surroundings  
      (c) every difficult situation has a more hopeful aspect though not apparent at the beginning  
@@ -6842,7 +7131,7 @@
      </blockquote>
      </details>
 
-400. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
+417. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
      (a) to open fire  
      (b) to take a photograph  
      (c) to make try  
@@ -6859,7 +7148,7 @@
      </blockquote>
      </details>
 
-401. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
+418. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
      (a) outside  
      (b) out of  
      (c) inside  
@@ -6876,7 +7165,7 @@
      </blockquote>
      </details>
 
-402. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
+419. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
      (a) a slice of the cake  
      (b) an attractive but unnecessary addition  
      (c) an attractive service  
@@ -6895,7 +7184,7 @@
      </blockquote>
      </details>
 
-403. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
+420. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
      (a) Leave on holidays  
      (b) Spending time in France  
      (c) Leave without permission  
@@ -6912,7 +7201,7 @@
      </blockquote>
      </details>
 
-404. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
+421. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
      (a) someone a task to do  
      (b) To praise someone for his task  
      (c) To rebuke someone  
@@ -6929,7 +7218,7 @@
      </blockquote>
      </details>
 
-405. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
+422. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
      (a) detect bad smell  
      (b) be in a bad mood  
      (c) suspect something wrong  
@@ -6946,7 +7235,7 @@
      </blockquote>
      </details>
 
-406. **Find out the meaning of the following phrase: By and large** *[46th BCS 2024-04-26]*  
+423. **Find out the meaning of the following phrase: By and large** *[46th BCS 2024-04-26]*  
      (a) very large  
      (b) on the whole  
      (c) far away  
@@ -6963,7 +7252,7 @@
      </blockquote>
      </details>
 
-407. **Choose the best alternative for the underlined. He went back on his promise of voting for me** *[46th BCS 2024-04-26]*  
+424. **Choose the best alternative for the underlined. He went back on his promise of voting for me** *[46th BCS 2024-04-26]*  
      (a) withdrew  
      (b) forgot  
      (c) reinforced  
@@ -6980,7 +7269,7 @@
      </blockquote>
      </details>
 
-408. **‘Let the cat out of the bag’ means ––** *[46th BCS 2024-04-26]*  
+425. **‘Let the cat out of the bag’ means ––** *[46th BCS 2024-04-26]*  
      (a) bring out a cat from a bag  
      (b) let a cat move at large  
      (c) reveal a secret carelessly  
@@ -6997,7 +7286,7 @@
      </blockquote>
      </details>
 
-409. **The phrase “Achilles’ heel” means––** *[45th BCS 2023-05-19]*  
+426. **The phrase “Achilles’ heel” means––** *[45th BCS 2023-05-19]*  
      (a) a strong point  
      (b) a strong solution  
      (c) a weak point  
@@ -7014,7 +7303,7 @@
      </blockquote>
      </details>
 
-410. **When one makes a promise, one must not go ––– on it.** *[45th BCS 2023-05-19]*  
+427. **When one makes a promise, one must not go ––– on it.** *[45th BCS 2023-05-19]*  
      (a) forward  
      (b) back  
      (c) by  
@@ -7031,7 +7320,7 @@
      </blockquote>
      </details>
 
-411. **I can’t put up with him any more. Here “put up with” means:** *[45th BCS 2023-05-19]*  
+428. **I can’t put up with him any more. Here “put up with” means:** *[45th BCS 2023-05-19]*  
      (a) To protect  
      (b) To terminate  
      (c) To tolerate  
@@ -7048,7 +7337,7 @@
      </blockquote>
      </details>
 
-412. **‘By and large’ means-** *[44th BCS 2022-05-27]*  
+429. **‘By and large’ means-** *[44th BCS 2022-05-27]*  
      (a) everywhere  
      (b) very large  
      (c) mostly  
@@ -7065,7 +7354,7 @@
      </blockquote>
      </details>
 
-413. **‘To get along with’ means-** *[44th BCS 2022-05-27]*  
+430. **‘To get along with’ means-** *[44th BCS 2022-05-27]*  
      (a) to adjust  
      (b) to interest  
      (c) to accompany  
@@ -7082,7 +7371,7 @@
      </blockquote>
      </details>
 
-414. **The phrase ‘dog days’ means-** *[43rd BCS 2021-10-29]*  
+431. **The phrase ‘dog days’ means-** *[43rd BCS 2021-10-29]*  
      (a) hot weather  
      (b) cold shower  
      (c) rain-soaked streets  
@@ -7099,7 +7388,7 @@
      </blockquote>
      </details>
 
-415. **Fill in the blank : ‘She went to New Market ––’** *[43rd BCS 2021-10-29]*  
+432. **Fill in the blank : ‘She went to New Market ––’** *[43rd BCS 2021-10-29]*  
      (a) on foot  
      (b) on feet  
      (c) by foot  
@@ -7116,7 +7405,7 @@
      </blockquote>
      </details>
 
-416. **Fill in the gap: Birds fly ____ in the sky.** *[43rd BCS 2021-10-29]*  
+433. **Fill in the gap: Birds fly ____ in the sky.** *[43rd BCS 2021-10-29]*  
      (a) random  
      (b) at large  
      (c) at a stitch  
@@ -7133,7 +7422,7 @@
      </blockquote>
      </details>
 
-417. **The phrase ‘sine die’ means-** *[43rd BCS 2021-10-29]*  
+434. **The phrase ‘sine die’ means-** *[43rd BCS 2021-10-29]*  
      (a) half-heartedly  
      (b) doubtfully  
      (c) fixed  
@@ -7150,7 +7439,7 @@
      </blockquote>
      </details>
 
-418. **“Giveing someone the cold should” means-** *[42nd BCS (Special-Health) 2021-02-26]*  
+435. **“Giveing someone the cold should” means-** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) to torture somebody  
      (b) to harm someone  
      (c) to appreciate someone  
@@ -7167,7 +7456,7 @@
      </blockquote>
      </details>
 
-419. **‘Give somebody a piece of you mind’ means to-** *[41st BCS 2021-03-19]*  
+436. **‘Give somebody a piece of you mind’ means to-** *[41st BCS 2021-03-19]*  
      (a) tell someone that you are very angry with them.  
      (b) say exactly what you feel or think.  
      (c) return or to help somebody return to a normal situation.  
@@ -7184,7 +7473,7 @@
      </blockquote>
      </details>
 
-420. **The saying ‘enough is enough’ is used when you want–** *[40th BCS 2019-05-03]*  
+437. **The saying ‘enough is enough’ is used when you want–** *[40th BCS 2019-05-03]*  
      (a) something to continue  
      (b) something to stop  
      (c) something to continue until it’s enough  
@@ -7201,7 +7490,7 @@
      </blockquote>
      </details>
 
-421. **‘Once in a blue moon’ means-** *[38th BCS 2017-12-29]*  
+438. **‘Once in a blue moon’ means-** *[38th BCS 2017-12-29]*  
      (a) always  
      (b) very rarely  
      (c) nearly  
@@ -7218,7 +7507,7 @@
      </blockquote>
      </details>
 
-422. **Choose the meaning of the idiom- ‘Take the bull by the horns’.** *[38th BCS 2017-12-29]*  
+439. **Choose the meaning of the idiom- ‘Take the bull by the horns’.** *[38th BCS 2017-12-29]*  
      (a) To challenge the enemy with courage  
      (b) Force the enemy to submit  
      (c) Out of one’s wit  
@@ -7235,7 +7524,7 @@
      </blockquote>
      </details>
 
-423. **Complete the following sentence choosing the appropriate option : It's raining cats and dogs, so–** *[37th BCS 2016-09-30]*  
+440. **Complete the following sentence choosing the appropriate option : It's raining cats and dogs, so–** *[37th BCS 2016-09-30]*  
      (a) Watch out for falling animals.  
      (b) Make sure you take an umbrella.  
      (c) Keep your pets inside.  
@@ -7252,7 +7541,7 @@
      </blockquote>
      </details>
 
-424. **The phrase ‘Achilles’ heel means :** *[37th BCS 2016-09-30]*  
+441. **The phrase ‘Achilles’ heel means :** *[37th BCS 2016-09-30]*  
      (a) A strong point  
      (b) A weak point  
      (c) A permanent solution  
@@ -7269,7 +7558,7 @@
      </blockquote>
      </details>
 
-425. **The idiom ‘A stitch in time saves nine’–refers to the importance of–** *[36th BCS 2016-01-08]*  
+442. **The idiom ‘A stitch in time saves nine’–refers to the importance of–** *[36th BCS 2016-01-08]*  
      (a) Saving lives  
      (b) timely action  
      (c) saving time  
@@ -7286,7 +7575,7 @@
      </blockquote>
      </details>
 
-426. **‘To do away with’ means–** *[36th BCS 2016-01-08]*  
+443. **‘To do away with’ means–** *[36th BCS 2016-01-08]*  
      (a) to repeat  
      (b) to start  
      (c) to get rid of  
@@ -7303,7 +7592,7 @@
      </blockquote>
      </details>
 
-427. **The idiom "A stitch in time saves nine" refers the importance of-** *[35th BCS 2015-03-06]*  
+444. **The idiom "A stitch in time saves nine" refers the importance of-** *[35th BCS 2015-03-06]*  
      (a) saving lives  
      (b) timely action  
      (c) saving time  
@@ -7320,9 +7609,9 @@
      </blockquote>
      </details>
 
-## Idioms Phrases & Proverbs (26)
+## Idioms Phrases & Proverbs (27)
 
-428. **Maiden speech means-** *[34th BCS 2013-05-24]*  
+445. **Maiden speech means-** *[34th BCS 2013-05-24]*  
      (a) First speech  
      (b) Middle speech  
      (c) Maid servant's speech  
@@ -7339,7 +7628,7 @@
      </blockquote>
      </details>
 
-429. **‘Call to mind’ means–.** *[33rd BCS 2012-06-01]*  
+446. **‘Call to mind’ means–.** *[33rd BCS 2012-06-01]*  
      (a) fantasize  
      (b) attend  
      (c) remember  
@@ -7356,7 +7645,7 @@
      </blockquote>
      </details>
 
-430. **‘Pass away’ means–** *[33rd BCS 2012-06-01]*  
+447. **‘Pass away’ means–** *[33rd BCS 2012-06-01]*  
      (a) disappear  
      (b) die  
      (c) erase  
@@ -7373,7 +7662,7 @@
      </blockquote>
      </details>
 
-431. **The expression ‘take into account’ means–** *[33rd BCS 2012-06-01]*  
+448. **The expression ‘take into account’ means–** *[33rd BCS 2012-06-01]*  
      (a) count numbers  
      (b) consider  
      (c) think seriously  
@@ -7390,7 +7679,7 @@
      </blockquote>
      </details>
 
-432. **Choose the best translation of ‘কর্তৃপক্ষ তাকে তিরস্কার করলো’ from the alternatives below–** *[33rd BCS 2012-06-01]*  
+449. **Choose the best translation of ‘কর্তৃপক্ষ তাকে তিরস্কার করলো’ from the alternatives below–** *[33rd BCS 2012-06-01]*  
      (a) The authorities criticised him.  
      (b) The authorities took him to book.  
      (c) The authorities gave reins to him.  
@@ -7407,7 +7696,7 @@
      </blockquote>
      </details>
 
-433. **The idiom “put up with” means –** *[33rd BCS 2012-06-01]*  
+450. **The idiom “put up with” means –** *[33rd BCS 2012-06-01]*  
      (a) stay together  
      (b) tolerate  
      (c) keep trust  
@@ -7424,7 +7713,7 @@
      </blockquote>
      </details>
 
-434. **Despite being a brilliant scientist, he does not seem to get his ideas across.** *[32nd BCS 2012-03-03]*  
+451. **Despite being a brilliant scientist, he does not seem to get his ideas across.** *[32nd BCS 2012-03-03]*  
      (a) make his ideas understood  
      (b) get his ideas down pat  
      (c) summarise his ideas  
@@ -7441,7 +7730,7 @@
      </blockquote>
      </details>
 
-435. **Choose the meaning of the given expressions:
+452. **Choose the meaning of the given expressions:
      “No news is good news”.** *[32nd BCS 2012-03-03]*  
      (a) Choose the meaning of the given expressions :  
      (b) It is likely to have bad news.  
@@ -7459,7 +7748,7 @@
      </blockquote>
      </details>
 
-436. **A bird in hand is worth two in the bush.** *[32nd BCS 2012-03-03]*  
+453. **A bird in hand is worth two in the bush.** *[32nd BCS 2012-03-03]*  
      (a) Take what you have got readily available rather than expecting better in the future.  
      (b) The seen is better than the unseen.  
      (c) Promises are better than actuals.  
@@ -7476,7 +7765,7 @@
      </blockquote>
      </details>
 
-437. **To 'raise ones brows' indicate –.** *[32nd BCS 2012-03-03]*  
+454. **To 'raise ones brows' indicate –.** *[32nd BCS 2012-03-03]*  
      (a) annoyance  
      (b) disapproval  
      (c) indifference  
@@ -7493,7 +7782,7 @@
      </blockquote>
      </details>
 
-438. **While living in poverty, the poet had to ____ a great deal of sufferings.** *[31st BCS 2011-05-27]*  
+455. **While living in poverty, the poet had to ____ a great deal of sufferings.** *[31st BCS 2011-05-27]*  
      (a) see through  
      (b) put up with  
      (c) pass by  
@@ -7510,7 +7799,7 @@
      </blockquote>
      </details>
 
-439. **Only those who are not serious to their success work by ___ and starts.** *[31st BCS 2011-05-27]*  
+456. **Only those who are not serious to their success work by ___ and starts.** *[31st BCS 2011-05-27]*  
      (a) long odds  
      (b) against time  
      (c) every inch  
@@ -7527,7 +7816,7 @@
      </blockquote>
      </details>
 
-440. **To end in smoke –** *[31st BCS 2011-05-27]*  
+457. **To end in smoke –** *[31st BCS 2011-05-27]*  
      (a) To create fire  
      (b) To go through suffering  
      (c) To come to nothing  
@@ -7544,7 +7833,7 @@
      </blockquote>
      </details>
 
-441. **To keep one’s head-** *[30th BCS 2010-07-30]*  
+458. **To keep one’s head-** *[30th BCS 2010-07-30]*  
      (a) to save oneself  
      (b) to be self respectful  
      (c) to keep calm  
@@ -7561,7 +7850,7 @@
      </blockquote>
      </details>
 
-442. **To put the cart before the horse –** *[30th BCS 2010-07-30]*  
+459. **To put the cart before the horse –** *[30th BCS 2010-07-30]*  
      (a) to offer a person what he cannot eat  
      (b) to force a person to do something  
      (c) to raise obstacle  
@@ -7578,7 +7867,7 @@
      </blockquote>
      </details>
 
-443. **To read between the lines–** *[30th BCS 2010-07-30]*  
+460. **To read between the lines–** *[30th BCS 2010-07-30]*  
      (a) to concentrate  
      (b) to suspect  
      (c) to read carefully  
@@ -7595,7 +7884,7 @@
      </blockquote>
      </details>
 
-444. **The horror movie scared them out of their-** *[30th BCS 2010-07-30]*  
+461. **The horror movie scared them out of their-** *[30th BCS 2010-07-30]*  
      (a) wits  
      (b) seats  
      (c) lives  
@@ -7612,7 +7901,7 @@
      </blockquote>
      </details>
 
-445. **The bad news struck him like a bolt from the-** *[29th BCS 2009-08-14]*  
+462. **The bad news struck him like a bolt from the-** *[29th BCS 2009-08-14]*  
      (a) sky  
      (b) heavens  
      (c) firmament  
@@ -7629,7 +7918,7 @@
      </blockquote>
      </details>
 
-446. **'To get along with' means-** *[28th BCS 2008-11-28]*  
+463. **'To get along with' means-** *[28th BCS 2008-11-28]*  
      (a) to adjust  
      (b) to accompany  
      (c) to interest  
@@ -7646,7 +7935,7 @@
      </blockquote>
      </details>
 
-447. **When they had their first child, they put ____ a large sum for his education.** *[28th BCS 2008-11-28]*  
+464. **When they had their first child, they put ____ a large sum for his education.** *[28th BCS 2008-11-28]*  
      (a) aside  
      (b) beside  
      (c) outside  
@@ -7663,7 +7952,7 @@
      </blockquote>
      </details>
 
-448. **Explain the meaning of ‘Bring to pass’.** *[27th BCS 2005-11-18]*  
+465. **Explain the meaning of ‘Bring to pass’.** *[27th BCS 2005-11-18]*  
      (a) Cause to destroy  
      (b) Cause to happen  
      (c) Cause to carry out  
@@ -7680,7 +7969,7 @@
      </blockquote>
      </details>
 
-449. **‘Through thick and thin’ means–** *[27th BCS 2005-11-18]*  
+466. **‘Through thick and thin’ means–** *[27th BCS 2005-11-18]*  
      (a) under all conditions  
      (b) to make thick and thin  
      (c) not clear in understanding  
@@ -7697,7 +7986,7 @@
      </blockquote>
      </details>
 
-450. **Fill in the blank with the correct phrase: ––––– your shoes before entering the mosque.** *[26th BCS 2004-12-13]*  
+467. **Fill in the blank with the correct phrase: ––––– your shoes before entering the mosque.** *[26th BCS 2004-12-13]*  
      (a) put out  
      (b) put off  
      (c) put away  
@@ -7714,7 +8003,7 @@
      </blockquote>
      </details>
 
-451. **What is the meaning of ‘White Elephant’?** *[26th BCS 2004-12-13]*  
+468. **What is the meaning of ‘White Elephant’?** *[26th BCS 2004-12-13]*  
      (a) An elephant of white colour  
      (b) A hoarder  
      (c) A black marketer  
@@ -7731,7 +8020,7 @@
      </blockquote>
      </details>
 
-452. **Maiden speech means-** *[26th BCS 2004-12-13]*  
+469. **Maiden speech means-** *[26th BCS 2004-12-13]*  
      (a) Late speech  
      (b) Early speech  
      (c) Final speech  
@@ -7748,7 +8037,7 @@
      </blockquote>
      </details>
 
-453. **‘Out and out’ mean-** *[26th BCS 2004-12-13]*  
+470. **‘Out and out’ mean-** *[26th BCS 2004-12-13]*  
      (a) Not at all  
      (b) Brave  
      (c) Thoroughly  
@@ -7765,9 +8054,26 @@
      </blockquote>
      </details>
 
-## Tense ও Conditional (25)
+471. **The expression ‘after one’s own heart’ means-** *[25th BCS 2004-03-09]*  
+     (a) To be in low spirit  
+     (b) With complete devotion  
+     (c) To ones’s own liking  
+     (d) To be in high spirit
 
-454. **I didn’t follow who passed by me. It____ Shajib.** *[46th BCS 2024-04-26]*  
+     answer: c — To ones’s own liking  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) To one’s own liking।** idiom ‘after one’s own heart’ অর্থ নিজের মনের মতো/পছন্দসই।
+
+     </blockquote>
+     </details>
+
+## Tense ও Conditional (27)
+
+472. **I didn’t follow who passed by me. It____ Shajib.** *[46th BCS 2024-04-26]*  
      (a) were  
      (b) must be  
      (c) might be  
@@ -7784,7 +8090,7 @@
      </blockquote>
      </details>
 
-455. **Samin is my colleague. I ___ him for ten years.** *[46th BCS 2024-04-26]*  
+473. **Samin is my colleague. I ___ him for ten years.** *[46th BCS 2024-04-26]*  
      (a) know  
      (b) knew  
      (c) have known  
@@ -7801,7 +8107,7 @@
      </blockquote>
      </details>
 
-456. **Identify the correct sentence (conditional):** *[46th BCS 2024-04-26]*  
+474. **Identify the correct sentence (conditional):** *[46th BCS 2024-04-26]*  
      (a) Had you been there on time, you could have had the information.  
      (b) If you had been there on time, you could have the information.  
      (c) If you have been there on time, you might get the information.  
@@ -7818,7 +8124,7 @@
      </blockquote>
      </details>
 
-457. **This could have worked if I ____ been more far- sighted.** *[45th BCS 2023-05-19]*  
+475. **This could have worked if I ____ been more far- sighted.** *[45th BCS 2023-05-19]*  
      (a) have  
      (b) had  
      (c) might  
@@ -7835,7 +8141,7 @@
      </blockquote>
      </details>
 
-458. **Identify the right tense: ‘My father ___ before I came’.** *[44th BCS 2022-05-27]*  
+476. **Identify the right tense: ‘My father ___ before I came’.** *[44th BCS 2022-05-27]*  
      (a) would be leaving  
      (b) had been leaving  
      (c) had left  
@@ -7852,7 +8158,7 @@
      </blockquote>
      </details>
 
-459. **Choose the right form of verb: It is high time we (act) on the matter.** *[43rd BCS 2021-10-29]*  
+477. **Choose the right form of verb: It is high time we (act) on the matter.** *[43rd BCS 2021-10-29]*  
      (a) are acting  
      (b) acted  
      (c) have acted  
@@ -7869,7 +8175,7 @@
      </blockquote>
      </details>
 
-460. **Complete the sentence: If I were you, I –––– take the money:** *[42nd BCS (Special-Health) 2021-02-26]*  
+478. **Complete the sentence: If I were you, I –––– take the money:** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) shall  
      (b) will  
      (c) would  
@@ -7886,7 +8192,7 @@
      </blockquote>
      </details>
 
-461. **Complete the following sentence : ‘Had I known you were waiting outsides, I____** *[39th BCS 2018-08-03]*  
+479. **Complete the following sentence : ‘Had I known you were waiting outsides, I____** *[39th BCS 2018-08-03]*  
      (a) had invited you to come in  
      (b) would invite you to come in  
      (c) would be inviting you to come in  
@@ -7903,7 +8209,7 @@
      </blockquote>
      </details>
 
-462. **Fill in the gap with the right tense: When water ___ it turns into ice.** *[38th BCS 2017-12-29]*  
+480. **Fill in the gap with the right tense: When water ___ it turns into ice.** *[38th BCS 2017-12-29]*  
      (a) will freeze  
      (b) freezes  
      (c) would freeze  
@@ -7920,7 +8226,7 @@
      </blockquote>
      </details>
 
-463. **Fill in the blank: Tourists ___ their reservations well in advance if they want to fly to Cox’s Bazar.** *[38th BCS 2017-12-29]*  
+481. **Fill in the blank: Tourists ___ their reservations well in advance if they want to fly to Cox’s Bazar.** *[38th BCS 2017-12-29]*  
      (a) better to had get  
      (b) had better to get  
      (c) had better got  
@@ -7937,7 +8243,7 @@
      </blockquote>
      </details>
 
-464. **Fill in the blank with appropriate use of tense: I couldn't mend the computer myself, so I __ at a shop.** *[37th BCS 2016-09-30]*  
+482. **Fill in the blank with appropriate use of tense: I couldn't mend the computer myself, so I __ at a shop.** *[37th BCS 2016-09-30]*  
      (a) had it mended  
      (b) had it mend  
      (c) did it mend  
@@ -7954,7 +8260,7 @@
      </blockquote>
      </details>
 
-465. **Teacher said, ‘The earth ____ round the sun.’** *[36th BCS 2016-01-08]*  
+483. **Teacher said, ‘The earth ____ round the sun.’** *[36th BCS 2016-01-08]*  
      (a) moves  
      (b) moved  
      (c) has moved  
@@ -7971,7 +8277,7 @@
      </blockquote>
      </details>
 
-466. **This could have worked if I ____ been more cautious.** *[36th BCS 2016-01-08]*  
+484. **This could have worked if I ____ been more cautious.** *[36th BCS 2016-01-08]*  
      (a) had  
      (b) have  
      (c) might  
@@ -7988,7 +8294,7 @@
      </blockquote>
      </details>
 
-467. **Identify the correct sentence?** *[36th BCS 2016-01-08]*  
+485. **Identify the correct sentence?** *[36th BCS 2016-01-08]*  
      (a) Yesterday, he has gone home  
      (b) Yesterday, he did gone home  
      (c) Yesterday, he had gone home  
@@ -8005,7 +8311,7 @@
      </blockquote>
      </details>
 
-468. **This could have worked if I ____ been more far-sighted.** *[35th BCS 2015-03-06]*  
+486. **This could have worked if I ____ been more far-sighted.** *[35th BCS 2015-03-06]*  
      (a) had  
      (b) have  
      (c) might  
@@ -8022,7 +8328,7 @@
      </blockquote>
      </details>
 
-469. **Fill in the blank of the following sentence with the right form of verb. If I - a king!** *[34th BCS 2013-05-24]*  
+487. **Fill in the blank of the following sentence with the right form of verb. If I - a king!** *[34th BCS 2013-05-24]*  
      (a) am  
      (b) was  
      (c) were  
@@ -8039,7 +8345,7 @@
      </blockquote>
      </details>
 
-470. **Choose a suitable word/phrase to fill in the blanks of the given sentences: Travellers ____ their reservation well in advance if they want to visit the St. Martins island.** *[32nd BCS 2012-03-03]*  
+488. **Choose a suitable word/phrase to fill in the blanks of the given sentences: Travellers ____ their reservation well in advance if they want to visit the St. Martins island.** *[32nd BCS 2012-03-03]*  
      (a) had better to get  
      (b) had to better get  
      (c) had better get  
@@ -8056,7 +8362,7 @@
      </blockquote>
      </details>
 
-471. **Rishan walks as if he _____ lame.** *[30th BCS 2010-07-30]*  
+489. **Rishan walks as if he _____ lame.** *[30th BCS 2010-07-30]*  
      (a) is  
      (b) had been  
      (c) has  
@@ -8073,7 +8379,7 @@
      </blockquote>
      </details>
 
-472. **He had written the book before he-** *[28th BCS 2008-11-28]*  
+490. **He had written the book before he-** *[28th BCS 2008-11-28]*  
      (a) retired  
      (b) had retired  
      (c) has retired  
@@ -8090,7 +8396,7 @@
      </blockquote>
      </details>
 
-473. **What would have happened if ___?** *[27th BCS 2005-11-18]*  
+491. **What would have happened if ___?** *[27th BCS 2005-11-18]*  
      (a) The bridge is broken  
      (b) The bridge would break  
      (c) The bridge had broken  
@@ -8107,7 +8413,7 @@
      </blockquote>
      </details>
 
-474. **Choose the correct sentence.** *[26th BCS 2004-12-13]*  
+492. **Choose the correct sentence.** *[26th BCS 2004-12-13]*  
      (a) I have looked for a good doctor before I met you  
      (b) I had looked for a good doctor before I met you.  
      (c) I looked for a good doctor before I had met you  
@@ -8124,7 +8430,7 @@
      </blockquote>
      </details>
 
-475. **Complete the sentence with the correct verb from: ‘Neela ––– her hand when she was cooking dinner.** *[26th BCS 2004-12-13]*  
+493. **Complete the sentence with the correct verb from: ‘Neela ––– her hand when she was cooking dinner.** *[26th BCS 2004-12-13]*  
      (a) is burning  
      (b) burnt  
      (c) will burn  
@@ -8141,7 +8447,7 @@
      </blockquote>
      </details>
 
-476. **Fill in the blank with the correct phrase: He –––– arrested if he had tried to leave the country.** *[26th BCS 2004-12-13]*  
+494. **Fill in the blank with the correct phrase: He –––– arrested if he had tried to leave the country.** *[26th BCS 2004-12-13]*  
      (a) would  
      (b) could be  
      (c) would have been  
@@ -8158,7 +8464,7 @@
      </blockquote>
      </details>
 
-477. **As the sun––, I decided to go out.** *[26th BCS 2004-12-13]*  
+495. **As the sun––, I decided to go out.** *[26th BCS 2004-12-13]*  
      (a) has shone  
      (b) shine  
      (c) shines  
@@ -8175,7 +8481,7 @@
      </blockquote>
      </details>
 
-478. **Do not make a noise while your father ––––?** *[26th BCS 2004-12-13]*  
+496. **Do not make a noise while your father ––––?** *[26th BCS 2004-12-13]*  
      (a) Is sleeping  
      (b) Has slept  
      (c) Asleep  
@@ -8192,9 +8498,43 @@
      </blockquote>
      </details>
 
+497. **She told me his name after he –––––.** *[25th BCS 2004-03-09]*  
+     (a) left  
+     (b) had left  
+     (c) has left  
+     (d) has been leaving
+
+     answer: b — had left  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) had left।** অতীতে দুটি কাজের মধ্যে আগেরটিতে past perfect বসে— ‘after he had left’।
+
+     </blockquote>
+     </details>
+
+498. **Shaheen would never have taken the job if –––– what great demand it would make on his time.** *[25th BCS 2004-03-09]*  
+     (a) he knew  
+     (b) he had been knowing  
+     (c) he had known  
+     (d) he was knowing
+
+     answer: c — he had known  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) he had known।** third conditional— প্রধান clause-এ ‘would have taken’ থাকায় if-clause-এ past perfect ‘he had known’ বসে।
+
+     </blockquote>
+     </details>
+
 ## Voice (23)
 
-479. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
+499. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
      (a) He was believed to be an honest leader  
      (b) He was believed to have been an honest leader  
      (c) He has been believed to be an honest leader  
@@ -8211,7 +8551,7 @@
      </blockquote>
      </details>
 
-480. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
+500. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
      (a) The despot had been thought to be corrupt  
      (b) It was thought that the despot was corrupt  
      (c) The despot was thought to be corrupt  
@@ -8230,7 +8570,7 @@
      </blockquote>
      </details>
 
-481. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
+501. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
      (a) By whom the work was done?  
      (b) Whom had the work done by?  
      (c) By whom was the work done?  
@@ -8247,7 +8587,7 @@
      </blockquote>
      </details>
 
-482. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
+502. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
      (a) She was heard sing by me.  
      (b) She was heard to be sung by me.  
      (c) She was heard sung by me.  
@@ -8264,7 +8604,7 @@
      </blockquote>
      </details>
 
-483. **The submarine dipped to avoid ______ by the enemy plane.** *[46th BCS 2024-04-26]*  
+503. **The submarine dipped to avoid ______ by the enemy plane.** *[46th BCS 2024-04-26]*  
      (a) see  
      (b) seeing  
      (c) being seen  
@@ -8281,7 +8621,7 @@
      </blockquote>
      </details>
 
-484. **In fear of _____ he escaped elsewhere.** *[46th BCS 2024-04-26]*  
+504. **In fear of _____ he escaped elsewhere.** *[46th BCS 2024-04-26]*  
      (a) arresting  
      (b) arrested  
      (c) being arrested  
@@ -8298,7 +8638,7 @@
      </blockquote>
      </details>
 
-485. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
+505. **Identify the correct sentence:** *[46th BCS 2024-04-26]*  
      (a) The room was darkened by switching off all the lights.  
      (b) The room was darkened switching off all the lights.  
      (c) The room was darkened to switch off all the lights.  
@@ -8315,7 +8655,7 @@
      </blockquote>
      </details>
 
-486. **Identify the passive form of the following sentence : Who has broken this jug?** *[45th BCS 2023-05-19]*  
+506. **Identify the passive form of the following sentence : Who has broken this jug?** *[45th BCS 2023-05-19]*  
      (a) By whom has this jug been broken?  
      (b) By whom has this jug broken?  
      (c) By whom this jug has been broken?  
@@ -8332,7 +8672,7 @@
      </blockquote>
      </details>
 
-487. **She played on the flute. Passive form is –––** *[45th BCS 2023-05-19]*  
+507. **She played on the flute. Passive form is –––** *[45th BCS 2023-05-19]*  
      (a) The flute was played by ger.  
      (b) The flute was played on by her.  
      (c) The flute was played to her.  
@@ -8349,7 +8689,7 @@
      </blockquote>
      </details>
 
-488. **Find out the active form of the sentence: ‘By whom can our country be saved?’** *[44th BCS 2022-05-27]*  
+508. **Find out the active form of the sentence: ‘By whom can our country be saved?’** *[44th BCS 2022-05-27]*  
      (a) Who can save our country?  
      (b) Our country has been saved by who?  
      (c) Who save our country?  
@@ -8366,7 +8706,7 @@
      </blockquote>
      </details>
 
-489. **Identify the correct passive form: ‘Do not close the door.’** *[44th BCS 2022-05-27]*  
+509. **Identify the correct passive form: ‘Do not close the door.’** *[44th BCS 2022-05-27]*  
      (a) Let not the door close.  
      (b) Let not the door be closed.  
      (c) Let not the door close.  
@@ -8383,7 +8723,7 @@
      </blockquote>
      </details>
 
-490. **Change the voice: ‘Nobody trusts a traitor.’** *[43rd BCS 2021-10-29]*  
+510. **Change the voice: ‘Nobody trusts a traitor.’** *[43rd BCS 2021-10-29]*  
      (a) A traitor is trusted.  
      (b) A traitor should not be trusted.  
      (c) Everybody hates a traitor.  
@@ -8400,7 +8740,7 @@
      </blockquote>
      </details>
 
-491. **Find out the correct passive from of the sentence ‘Who taught you French?’** *[41st BCS 2021-03-19]*  
+511. **Find out the correct passive from of the sentence ‘Who taught you French?’** *[41st BCS 2021-03-19]*  
      (a) By whom you were taught French?  
      (b) By whom French was taught you?  
      (c) French was taught you by whom?  
@@ -8417,7 +8757,7 @@
      </blockquote>
      </details>
 
-492. **Change the voice : ‘Who is calling me?’** *[40th BCS 2019-05-03]*  
+512. **Change the voice : ‘Who is calling me?’** *[40th BCS 2019-05-03]*  
      (a) By whom am I called?  
      (b) By whom I am called?  
      (c) By whom am I being called?  
@@ -8434,7 +8774,7 @@
      </blockquote>
      </details>
 
-493. **Indentify the corrcet passive form of the sentence below: ‘Do you know them?’** *[39th BCS 2018-08-03]*  
+513. **Indentify the corrcet passive form of the sentence below: ‘Do you know them?’** *[39th BCS 2018-08-03]*  
      (a) Are they known by you?  
      (b) Would they be known by you?  
      (c) Are they known with you?  
@@ -8451,7 +8791,7 @@
      </blockquote>
      </details>
 
-494. **Identify the right passive voice of ‘It is impossible to do this’.** *[38th BCS 2017-12-29]*  
+514. **Identify the right passive voice of ‘It is impossible to do this’.** *[38th BCS 2017-12-29]*  
      (a) Doing this is impossible  
      (b) This is impossible to be done  
      (c) This is must be done  
@@ -8468,7 +8808,7 @@
      </blockquote>
      </details>
 
-495. **"Who planted this tree here"? The correct passive voice of this sentence is–** *[37th BCS 2016-09-30]*  
+515. **"Who planted this tree here"? The correct passive voice of this sentence is–** *[37th BCS 2016-09-30]*  
      (a) By whom the tree was planted here?  
      (b) Who the tree had been planted hereby?  
      (c) The tree was planted here by whom  
@@ -8485,7 +8825,7 @@
      </blockquote>
      </details>
 
-496. **The correct passive form of "You must shut these doors" is-** *[35th BCS 2015-03-06]*  
+516. **The correct passive form of "You must shut these doors" is-** *[35th BCS 2015-03-06]*  
      (a) These must be shut doors  
      (b) Shut the doors you must  
      (c) Shut must be the doors  
@@ -8502,7 +8842,7 @@
      </blockquote>
      </details>
 
-497. **Choose the correct sentence:** *[30th BCS 2010-07-30]*  
+517. **Choose the correct sentence:** *[30th BCS 2010-07-30]*  
      (a) He is known by me.  
      (b) He was known to me.  
      (c) He has been known by me.  
@@ -8519,7 +8859,7 @@
      </blockquote>
      </details>
 
-498. **A lion may be helped even by a little mouse.** *[30th BCS 2010-07-30]*  
+518. **A lion may be helped even by a little mouse.** *[30th BCS 2010-07-30]*  
      (a) A little mouse may even help a lion.  
      (b) Even a little mouse may help a lion.  
      (c) A little mouse can even help a lion.  
@@ -8536,7 +8876,7 @@
      </blockquote>
      </details>
 
-499. **Give the correct passive form of ‘My teacher embodies all the good qualities’.** *[27th BCS 2005-11-18]*  
+519. **Give the correct passive form of ‘My teacher embodies all the good qualities’.** *[27th BCS 2005-11-18]*  
      (a) All the good qualities are embodied by my teacher.  
      (b) All the good qualities are embodied in my teacher.  
      (c) All the good qualities are embodied to my teacher.  
@@ -8553,7 +8893,7 @@
      </blockquote>
      </details>
 
-500. **Choose the correct form (passive) of- ‘Who will do the work?’** *[26th BCS 2004-12-13]*  
+520. **Choose the correct form (passive) of- ‘Who will do the work?’** *[26th BCS 2004-12-13]*  
      (a) Who will be done the work?  
      (b) Who will done the work?  
      (c) By whom will the work be done?  
@@ -8570,7 +8910,7 @@
      </blockquote>
      </details>
 
-501. **Identify the correct passive form of ‘He is going to open a shop.’** *[26th BCS 2004-12-13]*  
+521. **Identify the correct passive form of ‘He is going to open a shop.’** *[26th BCS 2004-12-13]*  
      (a) He is being gone to open a shop.  
      (b) A shop is being gone opened by him.  
      (c) A shop will be opened by him.  
@@ -8589,7 +8929,7 @@
 
 ## Narration (7)
 
-502. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
+522. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
      (a) Helena said that she took the laptop home with her  
      (b) Helena said that she had taken the laptop home with her  
      (c) Helena confirmed that she has taken the laptop home with her  
@@ -8606,7 +8946,7 @@
      </blockquote>
      </details>
 
-503. **Identify the correct sentence (reported speech):** *[46th BCS 2024-04-26]*  
+523. **Identify the correct sentence (reported speech):** *[46th BCS 2024-04-26]*  
      (a) He has said to me that I will go but you will stay there in Dhaka.  
      (b) He has told me that he will go but I will stay here in Dhaka.  
      (c) He has told me that I would go but you would stay here in Dhaka.  
@@ -8623,7 +8963,7 @@
      </blockquote>
      </details>
 
-504. **What is the correct indirect form of : He said, “You had better see a doctor”** *[42nd BCS (Special-Health) 2021-02-26]*  
+524. **What is the correct indirect form of : He said, “You had better see a doctor”** *[42nd BCS (Special-Health) 2021-02-26]*  
      (a) He advised him to see a doctor  
      (b) He advised that he should see a doctor  
      (c) He suggested that he had seen a doctor  
@@ -8640,7 +8980,7 @@
      </blockquote>
      </details>
 
-505. **Which one in the correct indirect narration? “Why have you beaten my dog”? he said to me.** *[38th BCS 2017-12-29]*  
+525. **Which one in the correct indirect narration? “Why have you beaten my dog”? he said to me.** *[38th BCS 2017-12-29]*  
      (a) He demanded me why had I beaten his dog  
      (b) He asked me why I have had beaten his dog  
      (c) He enquired me why had I had beaten his dog  
@@ -8657,7 +8997,7 @@
      </blockquote>
      </details>
 
-506. **He said that he ____ be unable to come.** *[29th BCS 2009-08-14]*  
+526. **He said that he ____ be unable to come.** *[29th BCS 2009-08-14]*  
      (a) will  
      (b) shall  
      (c) should  
@@ -8674,7 +9014,7 @@
      </blockquote>
      </details>
 
-507. **He said that he ____ the previous day.** *[29th BCS 2009-08-14]*  
+527. **He said that he ____ the previous day.** *[29th BCS 2009-08-14]*  
      (a) has come  
      (b) had come  
      (c) came  
@@ -8691,7 +9031,7 @@
      </blockquote>
      </details>
 
-508. **Choose the correct indirect speech- She asked me, ‘Are you happy in your new job?’** *[27th BCS 2005-11-18]*  
+528. **Choose the correct indirect speech- She asked me, ‘Are you happy in your new job?’** *[27th BCS 2005-11-18]*  
      (a) She asked me if I was happy in my new job  
      (b) She asked me if I have been happy in my new job  
      (c) She asked me whether I am happy in my new job  
