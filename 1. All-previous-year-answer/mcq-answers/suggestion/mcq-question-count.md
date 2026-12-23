@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 86 |
-| international-affairs | 81 |
-| english-language | 70 |
-| bangla-bhasha | 61 |
-| math | 61 |
-| bangla-sahitya | 44 |
-| english-literature | 36 |
-| general-science | 34 |
-| mental-ability | 31 |
-| computer-ict | 30 |
-| ethics-governance | 24 |
-| geography-environment | 24 |
+| bangladesh-affairs | 116 |
+| international-affairs | 101 |
+| english-language | 97 |
+| math | 76 |
+| bangla-bhasha | 76 |
+| bangla-sahitya | 64 |
+| general-science | 49 |
+| english-literature | 46 |
+| computer-ict | 45 |
+| mental-ability | 44 |
+| geography-environment | 34 |
+| ethics-governance | 34 |
 
-**Total: 582**
+**Total: 782**
 
 ---
 
@@ -27,8 +27,14 @@
 | 49th BCS (2025-10-10) | ✅ সম্পূর্ণ — স্পেশাল (এডুকেশন), ১০০ প্রশ্ন |
 | 48th BCS (2025-07-18) | ✅ সম্পূর্ণ — স্পেশাল (হেলথ), ১০০ প্রশ্ন |
 | 47th BCS (2025-09-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General), ২০০ প্রশ্ন |
+| 46th BCS (2024-04-26) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড কপোতাক্ষ), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 46th BCS → 45th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 45th BCS → 44th BCS → ... → 10th BCS (একই লুপে)।
+
+### ৪৬তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **international Q145** (জি৭৭ সদস্য): বাস্তবে ~১৩৪; অপশনে নেই, নিকটতম ১৩৫ (D) → flawed/noted।
+- **international Q160** (IR তত্ত্ব—প্রতিষ্ঠানে ইতিবাচক): সঠিক উদারবাদ (A); উৎসে (D) ভুল → override।
+- **উৎসে উত্তর-কি অনুপস্থিত** (Q9, Q28, Q30): গণিত/মানসিক—সমাধান করে উত্তর+নোট দেওয়া; Q28 (অনুপাত ৩:২, মহিলা ২৫) পূর্ণসংখ্যা মেলে না → flawed নোট।
 
 ### ৪৭তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
 - **math Q164** (x³+8/x³): সঠিক 28√5 (C); উৎসে ভুল (A) → override।
