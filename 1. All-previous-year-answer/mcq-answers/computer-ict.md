@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 184 questions
+**Table of Contents** — 8 subtopics · 185 questions
 
 - [নেটওয়ার্ক ও ইন্টারনেট (53)](#নেটওয়ার্ক-ও-ইন্টারনেট-53)
 - [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (41)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-41)
@@ -8,6 +8,7 @@
 - [ডেটাবেস ও ক্লাউড (17)](#ডেটাবেস-ও-ক্লাউড-17)
 - [আধুনিক প্রযুক্তি (9)](#আধুনিক-প্রযুক্তি-9)
 - [ই-কমার্স (5)](#ই-কমার্স-5)
+- [হার্ডওয়্যার ইনপুট/আউটপুট ও প্রযুক্তি (1)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-1)
 
 <!-- TOC END -->
 
@@ -3151,6 +3152,25 @@
      <blockquote>
 
      **সঠিক উত্তর: (c) google.com।** ekhanei, Olx ও amazon কেনাবেচার সাইট; google.com একটি সার্চ ইঞ্জিন।
+
+     </blockquote>
+     </details>
+
+## হার্ডওয়্যার ইনপুট/আউটপুট ও প্রযুক্তি (1)
+
+185. **The term PC means-** *[34th BCS 2013-05-24]*  
+     (a) Private Computer  
+     (b) Prime Computer  
+     (c) Personal Computer  
+     (d) Professional Computer
+
+     answer: c — Personal Computer  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Personal Computer।** ‘PC’ অর্থ Personal Computer— ব্যক্তিগত ব্যবহারের জন্য তৈরি ছোট আকারের কম্পিউটার। IBM ১৯৮১ সালে বাণিজ্যিকভাবে ‘IBM PC’ বাজারে আনার পর এই শব্দটি ব্যাপকভাবে জনপ্রিয় হয়।
 
      </blockquote>
      </details>
