@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 691 |
+| bangladesh-affairs | 714 |
 | english-language | 648 |
-| international-affairs | 589 |
-| bangla-sahitya | 481 |
+| international-affairs | 602 |
+| bangla-sahitya | 484 |
 | math | 451 |
-| general-science | 411 |
+| general-science | 418 |
 | bangla-bhasha | 360 |
-| computer-ict | 197 |
+| computer-ict | 198 |
 | mental-ability | 194 |
 | english-literature | 186 |
-| geography-environment | 149 |
+| geography-environment | 152 |
 | ethics-governance | 125 |
 
-**Total: 4482**
+**Total: 4532**
 
 ---
 
@@ -55,8 +55,15 @@
 | 22nd BCS (2001-02-02) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী), ১০০ প্রশ্ন (৭টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + ২টি ত্রুটিপূর্ণ + ছবি-স্টেম ও RC প্যাসেজসহ) |
 | 21st BCS (1999-12-24) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (৫টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + analogy ও ২টি RC প্যাসেজসহ) |
 | 20th BCS (1998-12-11) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (৩টি ব্ল্যাঙ্ক সমাধান + analogy ও RC প্যাসেজসহ) |
+| 19th BCS (1998-12-11) | ✅ সম্পূর্ণ — ৫০ নম্বরের স্পেশাল বিসিএস (General অংশ, কোড শাপলা), ৫০ প্রশ্ন (agri/livestock-থিম; ৮টি ব্ল্যাঙ্ক সমাধানসহ) |
 
-**পরবর্তী:** 19th BCS → 18th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 18th BCS → 17th BCS → ... → 10th BCS (একই লুপে)।
+
+### ১৯তমে নোট
+- **১৯তম = ৫০ নম্বরের স্পেশাল বিসিএস** (General অংশ, ৫০ প্রশ্ন); কৃষি/প্রাণিসম্পদ-থিম প্রাধান্য। বিষয় মিশ্র, সেকশনবিহীন।
+- **বিষয়ভিত্তিক বণ্টন (মোট ৫০):** bangladesh-affairs 23, international-affairs 13, general-science 7, geography-environment 3, bangla-sahitya 3, computer-ict 1।
+- **৮টি ব্ল্যাঙ্ক সমাধান:** Q27 বনাঞ্চল → ১৬%, Q29 নৌবাহিনী প্রতীক → শাপলা, Q31 কসোভো → সার্বিয়া, Q32 গিল্ডার → নেদারল্যান্ড, Q33 নেপাল পার্লামেন্ট → পঞ্চায়েত; Q41/Q42/Q45 (প্রাণিসম্পদ অর্থনৈতিক তথ্য) → সময়সাপেক্ষ era-estimate (উৎসে শুধু বর্তমান তথ্য)।
+- answer-key DOM active লেবেল থেকে যাচাই।
 
 ### ২০তমে নোট
 - **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** bangladesh-affairs 20, english-language 20, international-affairs 20, bangla-sahitya 11, math 10, bangla-bhasha 9, general-science 9, computer-ict 1।
