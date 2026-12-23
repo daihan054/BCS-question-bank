@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 109 questions
+**Table of Contents** — 7 subtopics · 124 questions
 
-- [নেটওয়ার্ক ও ইন্টারনেট (29)](#নেটওয়ার্ক-ও-ইন্টারনেট-29)
-- [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (26)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-26)
-- [হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (19)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-19)
-- [ডেটাবেস ও ক্লাউড (12)](#ডেটাবেস-ও-ক্লাউড-12)
-- [ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (12)](#ডিজিটাল-লজিক-ও-সংখ্যা-পদ্ধতি-12)
+- [নেটওয়ার্ক ও ইন্টারনেট (35)](#নেটওয়ার্ক-ও-ইন্টারনেট-35)
+- [সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (30)](#সফটওয়্যার-অ্যালগরিদম-ও-নিরাপত্তা-30)
+- [হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (21)](#হার্ডওয়্যার-ইনপুটআউটপুট-ও-প্রযুক্তি-21)
+- [ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (14)](#ডিজিটাল-লজিক-ও-সংখ্যা-পদ্ধতি-14)
+- [ডেটাবেস ও ক্লাউড (13)](#ডেটাবেস-ও-ক্লাউড-13)
 - [আধুনিক প্রযুক্তি (9)](#আধুনিক-প্রযুক্তি-9)
 - [ই-কমার্স (2)](#ই-কমার্স-2)
 
@@ -13,7 +13,7 @@
 
 ---
 
-## নেটওয়ার্ক ও ইন্টারনেট (29)
+## নেটওয়ার্ক ও ইন্টারনেট (35)
 
 1. **মোবাইল ফোন অপারেটররা কোন অ্যালগরিদম ব্যবহার করে লোকেশন ট্র্যাক করে?** *[50th BCS 2026-01-30]*  
    (a) Shortest Path  
@@ -508,9 +508,111 @@
     </blockquote>
     </details>
 
-## সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (26)
+30. **Bluetooth কিসের উদাহরণ?** *[40th BCS 2019-05-03]*  
+    (a) Personal Area Network  
+    (b) Local Area Network  
+    (c) Virtual Private Network  
+    (d) কোনটিই নয়
 
-30. **আপনার পারসোনাল কম্পিউটার (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?** *[50th BCS 2026-01-30]*  
+    answer: a — Personal Area Network  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Personal Area Network।** ব্লুটুথ স্বল্প দূরত্বে ডিভাইস সংযোগ করে, তাই এটি PAN (ব্যক্তিগত এরিয়া নেটওয়ার্ক)-এর উদাহরণ।
+
+    </blockquote>
+    </details>
+
+31. **মোবাইল ফোনে কোন Mode- এ যোগাযোগ হয়?** *[40th BCS 2019-05-03]*  
+    (a) Simplex  
+    (b) Half-duplex  
+    (c) Full-duplex  
+    (d) কোনটিই নয়
+
+    answer: c — Full-duplex  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Full-duplex।** মোবাইল ফোনে দুই পক্ষ একই সাথে কথা বলা ও শোনা যায়, তাই এটি পূর্ণ-দ্বিমুখী (full-duplex) যোগাযোগ।
+
+    </blockquote>
+    </details>
+
+32. **প্রথম Web browser কোনটি?** *[40th BCS 2019-05-03]*  
+    (a) Netscape Navigator  
+    (b) World Wide Web  
+    (c) Internet Explorer  
+    (d) Safari
+
+    answer: b — World Wide Web  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) World Wide Web।** ১৯৯০ সালে টিম বার্নার্স-লি প্রথম ওয়েব ব্রাউজার তৈরি করেন, যার নাম ছিল ‘WorldWideWeb’ (পরে Nexus)।
+
+    </blockquote>
+    </details>
+
+33. **Social Networking Site- এ যোগাযোগে কোন media ব্যবহৃত হয়?** *[40th BCS 2019-05-03]*  
+    (a) Image/Video  
+    (b) Audio  
+    (c) Text  
+    (d) উপরের সবগুলো
+
+    answer: d — উপরের সবগুলো  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) উপরের সবগুলো।** সামাজিক যোগাযোগ সাইটে টেক্সট, ছবি/ভিডিও ও অডিও— সব ধরনের মিডিয়াই ব্যবহৃত হয়।
+
+    </blockquote>
+    </details>
+
+34. **TV remote এর Carrier Frequency –র range কত?** *[40th BCS 2019-05-03]*  
+    (a) <100 MHZ  
+    (b) <1 GHZ  
+    (c) < 2 GHZ  
+    (d) Infrared-red range এর
+
+    answer: d — Infrared-red range এর  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Infrared range এর।** টিভি রিমোট ইনফ্রারেড (অবলোহিত) আলোর মাধ্যমে সংকেত পাঠায়, যা রেডিও কম্পাঙ্কের চেয়ে অনেক বেশি কম্পাঙ্কের।
+
+    </blockquote>
+    </details>
+
+35. **H.323 Protocol সাধারণত কি কাজে ব্যবহৃত হয়?** *[40th BCS 2019-05-03]*  
+    (a) File transfer  
+    (b) VoIP  
+    (c) Data Security  
+    (d) File download
+
+    answer: b — VoIP  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) VoIP।** H.323 হলো IP নেটওয়ার্কে অডিও-ভিডিও তথা ভয়েস যোগাযোগের (VoIP/video conferencing) মানক প্রোটোকল।
+
+    </blockquote>
+    </details>
+
+## সফটওয়্যার, অ্যালগরিদম ও নিরাপত্তা (30)
+
+36. **আপনার পারসোনাল কম্পিউটার (পিসি) কোন একটি প্রোগ্রাম এর কর্মদক্ষতা (performance) বৃদ্ধির জন্য কোন কাজটি করা সর্বোত্তম হবে বলে আপনি মনে করেন?** *[50th BCS 2026-01-30]*  
     (a) প্রোগ্রামটির জন্য এমন একটা এলগরিদম তৈরি করা যা asymptotically faster  
     (b) পিসির Configuration উন্নত করা  
     (c) খুব দ্রুত গতির I/O devices লাগানো  
@@ -527,7 +629,7 @@
     </blockquote>
     </details>
 
-31. **কম্পিউটার সায়েন্সে Trojan Horse একটি-** *[50th BCS 2026-01-30]*  
+37. **কম্পিউটার সায়েন্সে Trojan Horse একটি-** *[50th BCS 2026-01-30]*  
     (a) ছবি এডিট করার সফটওয়্যার  
     (b) অপারেটিং সিস্টেম  
     (c) প্রোগ্রামিং ল্যাঙ্গুয়েজ  
@@ -544,7 +646,7 @@
     </blockquote>
     </details>
 
-32. **অপারেটিং সিস্টেমে ভার্চুয়াল মেমোরি ব্যবহার করা হয়-** *[47th BCS 2025-09-19]*  
+38. **অপারেটিং সিস্টেমে ভার্চুয়াল মেমোরি ব্যবহার করা হয়-** *[47th BCS 2025-09-19]*  
     (a) অনেক বেশি ডেটা সংরক্ষণের জন্য  
     (b) ক্লাউডে ডেটা সংরক্ষণের জন্য  
     (c) সেকেন্ডারি স্টোরেজ ব্যবহার করে RAM বাড়াতে  
@@ -561,7 +663,7 @@
     </blockquote>
     </details>
 
-33. **কম্পিউটার সিস্টেমের বেঞ্চমার্কিং করা হয় কী পরিমাপের জন্য?** *[47th BCS 2025-09-19]*  
+39. **কম্পিউটার সিস্টেমের বেঞ্চমার্কিং করা হয় কী পরিমাপের জন্য?** *[47th BCS 2025-09-19]*  
     (a) সিস্টেমের দাম  
     (b) সিস্টেমের কর্ম ক্ষমতা (Performance)  
     (c) শুধু বিদ্যুৎ শক্তি খরচের পরিমাণ  
@@ -578,7 +680,7 @@
     </blockquote>
     </details>
 
-34. **কম্পিউটার টার্ন অন এর সময় সঠিক অর্ডার নিচের কোনটি?** *[47th BCS 2025-09-19]*  
+40. **কম্পিউটার টার্ন অন এর সময় সঠিক অর্ডার নিচের কোনটি?** *[47th BCS 2025-09-19]*  
     (a) POST → Kernel → Bootloadeer  
     (b) Kernel → POST → Bootloadeer  
     (c) Kernel → Bootloadeer → POST  
@@ -595,7 +697,7 @@
     </blockquote>
     </details>
 
-35. **ধরা যাক Algorithm A এর running time O(n²) এবং Algorithm B এর running time O(n)। তাহলে নিচের কোনটি সবচেয়ে সঠিক?** *[47th BCS 2025-09-19]*  
+41. **ধরা যাক Algorithm A এর running time O(n²) এবং Algorithm B এর running time O(n)। তাহলে নিচের কোনটি সবচেয়ে সঠিক?** *[47th BCS 2025-09-19]*  
     (a) Algorithm A, Algorithm B এর চেয়ে ধীর গতির  
     (b) Algorithm A, Algorithm B এর চেয়ে দ্রুত গতির  
     (c) Algorithm A, Algorithm B এর চেয়ে asymptotically ধীর গতির  
@@ -612,7 +714,7 @@
     </blockquote>
     </details>
 
-36. **Windows অপারেটিং সিস্টেম সম্পর্কিত নিম্নের কোন তথ্যটি সঠিক?** *[46th BCS 2024-04-26]*  
+42. **Windows অপারেটিং সিস্টেম সম্পর্কিত নিম্নের কোন তথ্যটি সঠিক?** *[46th BCS 2024-04-26]*  
     (a) এটি মাল্টি টাস্কিং অপারেটিং সিস্টেম  
     (b) এটি Open source অপারেটিং সিস্টেম  
     (c) ক এবং খ উভয়ই সত্য  
@@ -629,7 +731,7 @@
     </blockquote>
     </details>
 
-37. **একটি অপারেটিং সিস্টেম একজন ব্যক্তিকে বিভিন্ন symbols, icon অথবা visual metaphor এর মাধ্যমে কম্পিউটারের সাথে সংযোগ স্থাপনে ভূমিকা পালন করে। নিচের কোনটি এ শ্রেণির কাজকে নির্দেশ করে?** *[46th BCS 2024-04-26]*  
+43. **একটি অপারেটিং সিস্টেম একজন ব্যক্তিকে বিভিন্ন symbols, icon অথবা visual metaphor এর মাধ্যমে কম্পিউটারের সাথে সংযোগ স্থাপনে ভূমিকা পালন করে। নিচের কোনটি এ শ্রেণির কাজকে নির্দেশ করে?** *[46th BCS 2024-04-26]*  
     (a) Command-Line Interface  
     (b) Graphical User Interface  
     (c) Block User Interface  
@@ -646,7 +748,7 @@
     </blockquote>
     </details>
 
-38. **নিচের কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক?** *[46th BCS 2024-04-26]*  
+44. **নিচের কোন বিবৃতিটি কম্পাইলার সম্পর্কিত সঠিক?** *[46th BCS 2024-04-26]*  
     (a) এটি Interpreter-এর চেয়ে অনুবাদ করতে বেশি সময় লাগে  
     (b) এটি প্রতি লাইন প্রোগ্রাম পড়ে এবং অনুবাদ করে  
     (c) এটি একবারে পুরো প্রোগ্রাম অনুবাদ করে  
@@ -663,7 +765,7 @@
     </blockquote>
     </details>
 
-39. **বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে নিচের কোনটি ব্যবহৃত হয়?** *[46th BCS 2024-04-26]*  
+45. **বাহিরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষার্থে নিচের কোনটি ব্যবহৃত হয়?** *[46th BCS 2024-04-26]*  
     (a) Antivirus  
     (b) Digital Signature  
     (c) Encryption  
@@ -680,7 +782,7 @@
     </blockquote>
     </details>
 
-40. **নিচের কোনটি Spyware এর উদাহরণ?** *[45th BCS 2023-05-19]*  
+46. **নিচের কোনটি Spyware এর উদাহরণ?** *[45th BCS 2023-05-19]*  
     (a) Key loggers  
     (b) Avast  
     (c) Norton  
@@ -697,7 +799,7 @@
     </blockquote>
     </details>
 
-41. **ফায়ারওয়ালের প্রাথমিক কাজ কী?** *[45th BCS 2023-05-19]*  
+47. **ফায়ারওয়ালের প্রাথমিক কাজ কী?** *[45th BCS 2023-05-19]*  
     (a) সমস্ত আগত ট্রাফিক নেটওয়ার্কে ঢুকতে না দেওয়া।  
     (b) সমস্ত আগত ট্রাফিক নেটওয়ার্কে ঢুকার অনুমতি দেওয়া।  
     (c) আগত এবং বহির্গত নেটওয়ার্ক ট্রাফিক নিরীক্ষা এবং নিয়ন্ত্রণ করা।  
@@ -714,7 +816,7 @@
     </blockquote>
     </details>
 
-42. **প্রতারণামূলকভাবে সংবেদনশীল তথ্য যেমন পাসওয়ার্ড ও ক্রেডিট কার্ড নম্বর অর্জন করার জন্য ইন্টারনেট ব্যবহার করার অনুশীলনকে কী বলা হয়?** *[45th BCS 2023-05-19]*  
+48. **প্রতারণামূলকভাবে সংবেদনশীল তথ্য যেমন পাসওয়ার্ড ও ক্রেডিট কার্ড নম্বর অর্জন করার জন্য ইন্টারনেট ব্যবহার করার অনুশীলনকে কী বলা হয়?** *[45th BCS 2023-05-19]*  
     (a) Phishing  
     (b) Spamming  
     (c) Ransom ware  
@@ -731,7 +833,7 @@
     </blockquote>
     </details>
 
-43. **নিচের কোন সাইবার আক্রমণ সংঘটিত হলে গ্রাহক নিজ Computer System ব্যবহার করতে পারেন না এবং Computer System কে ব্যবহার-উপযোগী করতে অর্থ দাবি করা হয়?** *[44th BCS 2022-05-27]*  
+49. **নিচের কোন সাইবার আক্রমণ সংঘটিত হলে গ্রাহক নিজ Computer System ব্যবহার করতে পারেন না এবং Computer System কে ব্যবহার-উপযোগী করতে অর্থ দাবি করা হয়?** *[44th BCS 2022-05-27]*  
     (a) Phishing  
     (b) Denial of Service  
     (c) Ransomware  
@@ -748,7 +850,7 @@
     </blockquote>
     </details>
 
-44. **নিচের কোনটি System Software নয়?** *[44th BCS 2022-05-27]*  
+50. **নিচের কোনটি System Software নয়?** *[44th BCS 2022-05-27]*  
     (a) Linux  
     (b) Andriod  
     (c) Mozila Firefox  
@@ -765,7 +867,7 @@
     </blockquote>
     </details>
 
-45. **যে কম্পিউটার প্রোগ্রাম নিজে নিজেই অন্য কম্পিউটারে ইন্টারনেটের মাধ্যমে কপি হয় তাকে ______ বলে।** *[44th BCS 2022-05-27]*  
+51. **যে কম্পিউটার প্রোগ্রাম নিজে নিজেই অন্য কম্পিউটারে ইন্টারনেটের মাধ্যমে কপি হয় তাকে ______ বলে।** *[44th BCS 2022-05-27]*  
     (a) Program Virus  
     (b) Worms  
     (c) Trojan Horse  
@@ -782,7 +884,7 @@
     </blockquote>
     </details>
 
-46. **নিচের কোনটি Open-Source Software?** *[44th BCS 2022-05-27]*  
+52. **নিচের কোনটি Open-Source Software?** *[44th BCS 2022-05-27]*  
     (a) Google Chrome  
     (b) Microsoft Windows  
     (c) Zoom  
@@ -799,7 +901,7 @@
     </blockquote>
     </details>
 
-47. **নিচের কোনটি anti-virus সফটওয়্যার নয়?** *[43rd BCS 2021-10-29]*  
+53. **নিচের কোনটি anti-virus সফটওয়্যার নয়?** *[43rd BCS 2021-10-29]*  
     (a) Oracle  
     (b) McAfee  
     (c) Norton  
@@ -816,7 +918,7 @@
     </blockquote>
     </details>
 
-48. **নিচের Job Scheduling Policy সমূহের মধ্যে কোনটি Starvation থেকে মুক্ত?** *[43rd BCS 2021-10-29]*  
+54. **নিচের Job Scheduling Policy সমূহের মধ্যে কোনটি Starvation থেকে মুক্ত?** *[43rd BCS 2021-10-29]*  
     (a) Priority Scheduling  
     (b) Shortest Job First  
     (c) Youngest Job First  
@@ -833,7 +935,7 @@
     </blockquote>
     </details>
 
-49. **যে সাইবার আক্রমণ সংঘটিত হলে গ্রাহকের বৈধ অনুরোধসমূহ কোন একটি web server সম্পূর্ণ করতে ব্যর্থ হয় সেটি কী নামে পরিচিত?** *[43rd BCS 2021-10-29]*  
+55. **যে সাইবার আক্রমণ সংঘটিত হলে গ্রাহকের বৈধ অনুরোধসমূহ কোন একটি web server সম্পূর্ণ করতে ব্যর্থ হয় সেটি কী নামে পরিচিত?** *[43rd BCS 2021-10-29]*  
     (a) Phishing  
     (b) Man-in-the-Middle  
     (c) Denial of Service  
@@ -850,7 +952,7 @@
     </blockquote>
     </details>
 
-50. **নিচের কোনটি multi-tasking operating system নয়?** *[43rd BCS 2021-10-29]*  
+56. **নিচের কোনটি multi-tasking operating system নয়?** *[43rd BCS 2021-10-29]*  
     (a) Windows  
     (b) Linux  
     (c) Windows NT  
@@ -867,7 +969,7 @@
     </blockquote>
     </details>
 
-51. **একটি কম্পিউটার boot করতে পারে না যদি তাতে না থাকে-** *[41st BCS 2021-03-19]*  
+57. **একটি কম্পিউটার boot করতে পারে না যদি তাতে না থাকে-** *[41st BCS 2021-03-19]*  
     (a) Compiler  
     (b) Loader  
     (c) Operating system  
@@ -884,7 +986,7 @@
     </blockquote>
     </details>
 
-52. **নিচের কোনটি anti-virus সফটওয়্যার নয়?** *[41st BCS 2021-03-19]*  
+58. **নিচের কোনটি anti-virus সফটওয়্যার নয়?** *[41st BCS 2021-03-19]*  
     (a) Oracle  
     (b) McAfee  
     (c) Norton  
@@ -901,7 +1003,7 @@
     </blockquote>
     </details>
 
-53. **যে কম্পিউটার ভাষায় সবকিছু শুধুমাত্র বাইনারি কোডে লেখা হয় তাকে বলে-** *[41st BCS 2021-03-19]*  
+59. **যে কম্পিউটার ভাষায় সবকিছু শুধুমাত্র বাইনারি কোডে লেখা হয় তাকে বলে-** *[41st BCS 2021-03-19]*  
     (a) Machine language  
     (b) C  
     (c) Java  
@@ -918,7 +1020,7 @@
     </blockquote>
     </details>
 
-54. **API মানে-** *[41st BCS 2021-03-19]*  
+60. **API মানে-** *[41st BCS 2021-03-19]*  
     (a) Advanced Processing Information  
     (b) Application Processing Information  
     (c) Application Programming Interface  
@@ -935,7 +1037,7 @@
     </blockquote>
     </details>
 
-55. **একটি সিস্টেম যেখানে আইটেমগুলো এক প্রান্তে সংযোজিত হয় কিন্তু অন্য প্রান্ত থেকে সরানো হয় তার নাম-** *[41st BCS 2021-03-19]*  
+61. **একটি সিস্টেম যেখানে আইটেমগুলো এক প্রান্তে সংযোজিত হয় কিন্তু অন্য প্রান্ত থেকে সরানো হয় তার নাম-** *[41st BCS 2021-03-19]*  
     (a) Array  
     (b) Linked list  
     (c) Stack  
@@ -952,9 +1054,77 @@
     </blockquote>
     </details>
 
-## হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (19)
+62. **নিচের কোন প্রোগ্রামটি একটি সম্পূর্ণ কম্পিউটার প্রোগ্রোমকে একবারে অনুবাদ ও সম্পাদন করে?** *[40th BCS 2019-05-03]*  
+    (a) Interpreter  
+    (b) Emulator  
+    (c) Compiler  
+    (d) Simulator
 
-56. **OCR ____ থেকে ____ এ রূপান্তরের জন্য ব্যবহার করা হয়।** *[50th BCS 2026-01-30]*  
+    answer: c — Compiler  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Compiler।** কম্পাইলার পুরো উৎস প্রোগ্রাম একবারে মেশিন কোডে অনুবাদ করে; ইন্টারপ্রেটার লাইন ধরে ধরে অনুবাদ করে।
+
+    </blockquote>
+    </details>
+
+63. **Time-shared OS –এর জন্য কোন scheduling policy সবচেয়ে ভাল?** *[40th BCS 2019-05-03]*  
+    (a) First come first serve  
+    (b) Round-robin  
+    (c) Shortest job first  
+    (d) Last come first serve
+
+    answer: b — Round-robin  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Round-robin।** টাইম-শেয়ারিং সিস্টেমে প্রতিটি প্রসেসকে নির্দিষ্ট ‘time quantum’ ভাগ করে দেওয়া হয় বলে Round-robin শিডিউলিং সবচেয়ে উপযোগী।
+
+    </blockquote>
+    </details>
+
+64. **Firewall কি protection দেবার জন্য ব্যবহৃত হয়?** *[40th BCS 2019-05-03]*  
+    (a) Fire attacks  
+    (b) Unauthorized access  
+    (c) Virus attacks  
+    (d) Data-driven attacks
+
+    answer: b — Unauthorized access  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Unauthorized access।** ফায়ারওয়াল নেটওয়ার্কে অননুমোদিত প্রবেশ (unauthorized access) ঠেকাতে ট্রাফিক নিয়ন্ত্রণ করে।
+
+    </blockquote>
+    </details>
+
+65. **CPU কোন address generate করে?** *[40th BCS 2019-05-03]*  
+    (a) Physical address  
+    (b) Logical address  
+    (c) Both physical and logical address  
+    (d) উপরের কোনটি নয়
+
+    answer: b — Logical address  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Logical address।** CPU প্রোগ্রাম চালানোর সময় লজিক্যাল (ভার্চুয়াল) ঠিকানা তৈরি করে; MMU তা ফিজিক্যাল ঠিকানায় রূপান্তর করে।
+
+    </blockquote>
+    </details>
+
+## হার্ডওয়্যার, ইনপুট/আউটপুট ও প্রযুক্তি (21)
+
+66. **OCR ____ থেকে ____ এ রূপান্তরের জন্য ব্যবহার করা হয়।** *[50th BCS 2026-01-30]*  
     (a) অডিও হতে টেক্সট  
     (b) ইমেজ হতে টেক্সট  
     (c) ভিডিও হতে টেক্সট  
@@ -971,7 +1141,7 @@
     </blockquote>
     </details>
 
-57. **কোনটি মাইক্রোওয়েভ ওভেনের কার্যনীতিকে সর্বোত্তমভাবে বর্ণনা করতে পারে?** *[50th BCS 2026-01-30]*  
+67. **কোনটি মাইক্রোওয়েভ ওভেনের কার্যনীতিকে সর্বোত্তমভাবে বর্ণনা করতে পারে?** *[50th BCS 2026-01-30]*  
     (a) উচ্চ তাপ বিকিরণ এবং খাদ্য কণাগুলিতে পরিবহন  
     (b) খাদ্য কণাগুলিতে ইনফ্রা-রেড বিকিরণ এবং শোষণ  
     (c) পানির অণুগুলির ইন্ডাকশন হিটিং  
@@ -988,7 +1158,7 @@
     </blockquote>
     </details>
 
-58. **‘Pixel’ দ্বারা কী বুঝায়?** *[50th BCS 2026-01-30]*  
+68. **‘Pixel’ দ্বারা কী বুঝায়?** *[50th BCS 2026-01-30]*  
     (a) Pixie land  
     (b) Person length  
     (c) Pixure length  
@@ -1005,7 +1175,7 @@
     </blockquote>
     </details>
 
-59. **স্মার্টফোনে GPS ব্যবহারের জন্য কোনটি প্রয়োজন?** *[50th BCS 2026-01-30]*  
+69. **স্মার্টফোনে GPS ব্যবহারের জন্য কোনটি প্রয়োজন?** *[50th BCS 2026-01-30]*  
     (a) DHCP  
     (b) Accelerometer  
     (c) Gyroscope  
@@ -1022,7 +1192,7 @@
     </blockquote>
     </details>
 
-60. **একটি কম্পিউটারের প্রোসেসর ক্লক স্পিড ৪.০০ গিগা হার্জ হলে এর ক্লক মাইকেল টাইম কত?** *[47th BCS 2025-09-19]*  
+70. **একটি কম্পিউটারের প্রোসেসর ক্লক স্পিড ৪.০০ গিগা হার্জ হলে এর ক্লক মাইকেল টাইম কত?** *[47th BCS 2025-09-19]*  
     (a) ২.৫ ন্যানো সেকেন্ড (ns)  
     (b) ২.৫ মাইক্রো সেকেন্ড (ms)  
     (c) ৪(ms)  
@@ -1039,7 +1209,7 @@
     </blockquote>
     </details>
 
-61. **নিচের কোন ডিভাইসটি প্রধানত এম্বেডেড সিস্টেম ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+71. **নিচের কোন ডিভাইসটি প্রধানত এম্বেডেড সিস্টেম ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
     (a) রাউটার  
     (b) সুপার কম্পিউটার  
     (c) হাই-অ্যান্ড সার্ভার  
@@ -1056,7 +1226,7 @@
     </blockquote>
     </details>
 
-62. **কোন CPU আর্কিটেকচার স্মার্টফোনে বেশি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+72. **কোন CPU আর্কিটেকচার স্মার্টফোনে বেশি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
     (a) X86  
     (b) X64  
     (c) Qualcomm  
@@ -1073,7 +1243,7 @@
     </blockquote>
     </details>
 
-63. **কোন ধরনের Storage Device সবচেয়ে দ্রুত গতি সম্পন্ন?** *[47th BCS 2025-09-19]*  
+73. **কোন ধরনের Storage Device সবচেয়ে দ্রুত গতি সম্পন্ন?** *[47th BCS 2025-09-19]*  
     (a) HDD  
     (b) Floppy Disk  
     (c) SSD  
@@ -1090,7 +1260,7 @@
     </blockquote>
     </details>
 
-64. **LLM চালানোর জন্য নিম্নোক্ত কম্পিউটারের কোন যন্ত্রাংশ সবচেয়ে বেশি গুরুত্বপূর্ণ?** *[47th BCS 2025-09-19]*  
+74. **LLM চালানোর জন্য নিম্নোক্ত কম্পিউটারের কোন যন্ত্রাংশ সবচেয়ে বেশি গুরুত্বপূর্ণ?** *[47th BCS 2025-09-19]*  
     (a) RAM  
     (b) Processor  
     (c) Graphics Card  
@@ -1107,7 +1277,7 @@
     </blockquote>
     </details>
 
-65. **নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম?** *[46th BCS 2024-04-26]*  
+75. **নিচের কোনটি কম্পিউটার মেমোরি হিসেবে দ্রুততম?** *[46th BCS 2024-04-26]*  
     (a) RAM  
     (b) Hard Disk  
     (c) ROM  
@@ -1124,7 +1294,7 @@
     </blockquote>
     </details>
 
-66. **নিচের কোনটি কম্পিউটার সিস্টেমের কার্মক্ষমতায় কোনো ভূমিকা রাখে না?** *[46th BCS 2024-04-26]*  
+76. **নিচের কোনটি কম্পিউটার সিস্টেমের কার্মক্ষমতায় কোনো ভূমিকা রাখে না?** *[46th BCS 2024-04-26]*  
     (a) Size of RAM  
     (b) Size of ROM  
     (c) Size of Cache Memory  
@@ -1141,7 +1311,7 @@
     </blockquote>
     </details>
 
-67. **GPU -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
+77. **GPU -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
     (a) Graph Processing Unit  
     (b) Graphic Processing Unit  
     (c) Graphics Processing Unit  
@@ -1158,7 +1328,7 @@
     </blockquote>
     </details>
 
-68. **নিচের কোনটি ALU -এর আউটপুট রাখার জন্য ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
+78. **নিচের কোনটি ALU -এর আউটপুট রাখার জন্য ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
     (a) Register  
     (b) ROM  
     (c) Flags  
@@ -1175,7 +1345,7 @@
     </blockquote>
     </details>
 
-69. **এমবেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
+79. **এমবেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়?** *[45th BCS 2023-05-19]*  
     (a) RAM  
     (b) হার্ডডিস্ক ড্রাইভ  
     (c) ফ্লাশ মেমোরি  
@@ -1192,7 +1362,7 @@
     </blockquote>
     </details>
 
-70. **SCSI এর পূর্ণরূপ কী?** *[44th BCS 2022-05-27]*  
+80. **SCSI এর পূর্ণরূপ কী?** *[44th BCS 2022-05-27]*  
     (a) Small Computer System Interface  
     (b) Small Computer Software Interface  
     (c) Small Computer Storage Interface  
@@ -1209,7 +1379,7 @@
     </blockquote>
     </details>
 
-71. **নিচের কোন ডিভাইসটি ইনপুট ও আউটপুট ডিভাইস হিসেবে কাজ করে?** *[44th BCS 2022-05-27]*  
+81. **নিচের কোন ডিভাইসটি ইনপুট ও আউটপুট ডিভাইস হিসেবে কাজ করে?** *[44th BCS 2022-05-27]*  
     (a) Scanner  
     (b) Mouse  
     (c) Touch Screen  
@@ -1226,7 +1396,7 @@
     </blockquote>
     </details>
 
-72. **নিচের কোন ডিভাইসটি ডিজিটাল সিগন্যালকে অ্যানালগ সিগন্যালে পরিবর্তনে ব্যবহৃত হয়?** *[43rd BCS 2021-10-29]*  
+82. **নিচের কোন ডিভাইসটি ডিজিটাল সিগন্যালকে অ্যানালগ সিগন্যালে পরিবর্তনে ব্যবহৃত হয়?** *[43rd BCS 2021-10-29]*  
     (a) Router  
     (b) Switch  
     (c) Modem  
@@ -1243,7 +1413,7 @@
     </blockquote>
     </details>
 
-73. **নিচের কোনটি output device নয়?** *[43rd BCS 2021-10-29]*  
+83. **নিচের কোনটি output device নয়?** *[43rd BCS 2021-10-29]*  
     (a) monitor  
     (b) microphone  
     (c) printer  
@@ -1260,7 +1430,7 @@
     </blockquote>
     </details>
 
-74. **নিচের কোন মেমোরিটিতে Access Time সবচেয়ে কম?** *[43rd BCS 2021-10-29]*  
+84. **নিচের কোন মেমোরিটিতে Access Time সবচেয়ে কম?** *[43rd BCS 2021-10-29]*  
     (a) Registers  
     (b) SSD  
     (c) RAM  
@@ -1277,213 +1447,41 @@
     </blockquote>
     </details>
 
-## ডেটাবেস ও ক্লাউড (12)
+85. **মুদ্রিত লেখা সরাসরি ইনপুট নেয়ার জন্য নীচের কোনটি ব্যবহৃত হয়?** *[40th BCS 2019-05-03]*  
+    (a) OMR  
+    (b) OCR  
+    (c) MICR  
+    (d) Scanner
 
-75. **ডেটাবেস হলো-** *[50th BCS 2026-01-30]*  
-    (a) তথ্য রাখার হার্ডওয়্যারসমূহ  
-    (b) তথ্য রাখার প্রোগ্রামসমুহ  
-    (c) তথ্যসমূহের সুসঙ্গঠিত রূপ  
-    (d) তথ্য স্থানান্তরের জন্য ইন্টারনেট পরিষেবা
-
-    answer: c — তথ্যসমূহের সুসঙ্গঠিত রূপ  
+    answer: b — OCR  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) তথ্যসমূহের সুসঙ্গঠিত রূপ।** ডেটাবেস হলো পরস্পর সম্পর্কযুক্ত উপাত্তের একটি কাঠামোবদ্ধ/সুসংগঠিত সংগ্রহ (Data + Base = উপাত্তের সমাবেশ)।
+    **সঠিক উত্তর: (b) OCR।** Optical Character Recognition (OCR) মুদ্রিত/হাতে লেখা অক্ষরকে চিনে সরাসরি সম্পাদনযোগ্য টেক্সট হিসেবে ইনপুট নেয়।
 
     </blockquote>
     </details>
 
-76. **ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?** *[50th BCS 2026-01-30]*  
-    (a) শুধুমাত্র লোকাল স্টোরেজ  
-    (b) ভার্চুয়াল কম্পিউটিং রিসোর্সেস  
-    (c) শুধুমাত্র ভার্চুয়াল স্টোরেজ  
-    (d) উপরের সবগুলো
+86. **নিচের কোনটি একই সাথে ইনপুট ও আউটপুট হিসেবে কাজ করে?** *[40th BCS 2019-05-03]*  
+    (a) Mouse  
+    (b) Microphone  
+    (c) Touch Screen  
+    (d) Printer
 
-    answer: b — ভার্চুয়াল কম্পিউটিং রিসোর্সেস  
+    answer: c — Touch Screen  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) ভার্চুয়াল কম্পিউটিং রিসোর্সেস।** ক্লাউড কম্পিউটিং ইন্টারনেটের মাধ্যমে ভার্চুয়াল রিসোর্স (সার্ভার, স্টোরেজ, প্রসেসিং, সফটওয়্যার) দেয় — নিজস্ব হার্ডওয়্যার ছাড়াই, চাহিদামতো scale করা যায়। (‘শুধুমাত্র স্টোরেজ’ অপশনগুলো সীমিত ও ভুল।)
+    **সঠিক উত্তর: (c) Touch Screen।** টাচস্ক্রিন স্পর্শের মাধ্যমে ইনপুট নেয় আবার পর্দায় তথ্য প্রদর্শন করে আউটপুট দেয়— তাই এটি ইনপুট/আউটপুট (I/O) ডিভাইস।
 
     </blockquote>
     </details>
 
-77. **ক্লাউড কম্পিউটিং এর কোন মডেলটি অ্যাপ্লিকেশন তৈরি করার জন্য প্রোগ্রামারদেরকে প্লাটফর্ম সরবরাহ করে?** *[47th BCS 2025-09-19]*  
-    (a) laaS  
-    (b) SaaS  
-    (c) PaaS  
-    (d) DaaS
-
-    answer: c — PaaS  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) PaaS।** Platform as a Service (PaaS) ডেভেলপারদের অ্যাপ্লিকেশন তৈরি, পরীক্ষা ও ডিপ্লয় করার জন্য প্রস্তুত প্ল্যাটফর্ম (OS, ডেটাবেস, টুলস) সরবরাহ করে। (IaaS=অবকাঠামো, SaaS=তৈরি সফটওয়্যার।)
-
-    </blockquote>
-    </details>
-
-78. **গ্রাহকের চাহিদা অনুযায়ী, ইউটিলিটি-ভিত্তিক কম্পিউটিং পরিষেবা প্রদানের জন্য কোন প্রযুক্তিটি Distributed Computing এর একটি দৃষ্টান্ত?** *[46th BCS 2024-04-26]*  
-    (a) Remote Sensing  
-    (b) Cloud Computing  
-    (c) Remote Invocation  
-    (d) Private Computing
-
-    answer: b — Cloud Computing  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Cloud Computing।** ক্লাউড কম্পিউটিং চাহিদামাফিক (on-demand) ইউটিলিটি-ভিত্তিক কম্পিউটিং সেবা (স্টোরেজ, সার্ভার, সফটওয়্যার) ইন্টারনেটে সরবরাহ করে— এটি ডিস্ট্রিবিউটেড কম্পিউটিংয়ের উদাহরণ।
-
-    </blockquote>
-    </details>
-
-79. **DBMS -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
-    (a) Data Backup Management System  
-    (b) Database Management Service  
-    (c) Database Management System  
-    (d) Data of Binary Mangement System
-
-    answer: c — Database Management System  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Database Management System।** DBMS হলো এমন সফটওয়্যার যা ডেটাবেস তৈরি, সংরক্ষণ ও ব্যবস্থাপনা করে (যেমন MySQL, Oracle)।
-
-    </blockquote>
-    </details>
-
-80. **নিচের কোনটি ক্লাউড কম্পিউটিং এর বৈশিষ্ট্য নয়?** *[45th BCS 2023-05-19]*  
-    (a) On-demand self service  
-    (b) Broad network access  
-    (c) Limited customization  
-    (d) Physical ownership of servers
-
-    answer: d — Physical ownership of servers  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Physical ownership of servers।** ক্লাউড কম্পিউটিংয়ে ব্যবহারকারী সার্ভারের মালিক হয় না; সার্ভার থাকে ক্লাউড প্রদানকারীর কাছে। তাই ‘সার্ভারের ভৌত মালিকানা’ এর বৈশিষ্ট্য নয়।
-
-    </blockquote>
-    </details>
-
-81. **নিচের কোনটি Structured Query Language নয়?** *[44th BCS 2022-05-27]*  
-    (a) Java  
-    (b) MySQL  
-    (c) Oracle  
-    (d) উপরের সবগুলো
-
-    answer: d — উপরের সবগুলো  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) উপরের সবগুলো।** SQL নিজে একটি ডেটাবেস কোয়েরি ভাষা; Java একটি প্রোগ্রামিং ভাষা এবং MySQL ও Oracle হলো ডেটাবেস ব্যবস্থাপনা সফটওয়্যার (DBMS)— অর্থাৎ এদের কোনোটিই ‘SQL’ নয়।
-
-    </blockquote>
-    </details>
-
-82. **নিচের কোন মডেলটি Cloud Computing সেবা প্রদানকারীগণ ব্যবহার করে না?** *[44th BCS 2022-05-27]*  
-    (a) CaaS  
-    (b) IaaS  
-    (c) PaaS  
-    (d) SaaS
-
-    answer: a — CaaS  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) CaaS।** ক্লাউড সেবার প্রধান তিনটি মডেল— IaaS, PaaS ও SaaS। ‘CaaS’ এই আদর্শ শ্রেণির অন্তর্ভুক্ত নয়— উৎস অনুযায়ী সঠিক উত্তর।
-
-    </blockquote>
-    </details>
-
-83. **অ্যামাজন এর ক্লাউড প্লাটফর্ম কোনটি?** *[44th BCS 2022-05-27]*  
-    (a) Azure  
-    (b) AWS  
-    (c) Cloudera  
-    (d) উপরের সবগুলো
-
-    answer: b — AWS  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) AWS।** অ্যামাজনের ক্লাউড প্ল্যাটফর্ম Amazon Web Services (AWS)। (Azure— মাইক্রোসফট।)
-
-    </blockquote>
-    </details>
-
-84. **নিচের কোনটি Open Source DBMS?** *[43rd BCS 2021-10-29]*  
-    (a) MySQL  
-    (b) Microsoft SQL Server  
-    (c) Microsoft Access  
-    (d) Oracle
-
-    answer: a — MySQL  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) MySQL।** MySQL একটি জনপ্রিয় ওপেন-সোর্স ডেটাবেস ব্যবস্থাপনা সিস্টেম। বাকিগুলো স্বত্বাধিকারী (proprietary)।
-
-    </blockquote>
-    </details>
-
-85. **নিচের কোন প্রযুক্তি ‘Pay as You Go’ সার্ভিস মডেল অনুসরণ করে?** *[43rd BCS 2021-10-29]*  
-    (a) Internet of Things (IoT)  
-    (b) Cloud Computing  
-    (c) Client-Server Systems  
-    (d) Big Data Analytics
-
-    answer: b — Cloud Computing  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Cloud Computing।** ক্লাউড কম্পিউটিংয়ে ব্যবহারকারী যতটুকু সেবা ব্যবহার করে ততটুকুর জন্যই অর্থ দেয়— এই মডেলই ‘Pay as You Go’।
-
-    </blockquote>
-    </details>
-
-86. **ক্লাউড কম্পিউটিং এর সার্ভিস মডেল কোনটি?** *[41st BCS 2021-03-19]*  
-    (a) অবকাঠামোগত  
-    (b) প্লাটফর্মভিত্তিক  
-    (c) সফটওয়্যার  
-    (d) উপরের সবগুলো
-
-    answer: d — উপরের সবগুলো  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) উপরের সবগুলো।** ক্লাউড কম্পিউটিংয়ের তিনটি প্রধান সার্ভিস মডেল— IaaS (অবকাঠামো), PaaS (প্ল্যাটফর্ম) ও SaaS (সফটওয়্যার)।
-
-    </blockquote>
-    </details>
-
-## ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (12)
+## ডিজিটাল লজিক ও সংখ্যা পদ্ধতি (14)
 
 87. **একটা 4-bit বাইনারি সিস্টেমে শূণ্য এর 2's complement এর ডেসিম্যাল মান কত হবে?** *[50th BCS 2026-01-30]*  
     (a) ১৬  
@@ -1689,26 +1687,283 @@
     </blockquote>
     </details>
 
-## আধুনিক প্রযুক্তি (9)
+99. **নিচের কোনটি Octal number নয়?** *[40th BCS 2019-05-03]*  
+    (a) 19  
+    (b) 77  
+    (c) 15  
+    (d) 101
 
-99. **Precision Agriculture এ সাধারণত নিচের কোন প্রযুক্তি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
-    (a) ইনফ্রা রেড ইমেজিং  
-    (b) আই.ও.টি (IoT), সেন্সর  
-    (c) তার মাধ্যম সম্পন্ন নেটওয়ার্ক  
-    (d) ও.এল.ই.ডি (OLED) ডিসপ্লে
-
-    answer: b — আই.ও.টি (IoT), সেন্সর  
+    answer: a — 19  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) আই.ও.টি (IoT), সেন্সর।** নিখুঁত/স্মার্ট কৃষিতে (Precision Agriculture) মাটি, আর্দ্রতা ও ফসলের অবস্থা পর্যবেক্ষণে IoT ডিভাইস ও বিভিন্ন সেন্সর ব্যবহার করে তথ্য সংগ্রহ ও বিশ্লেষণ করা হয়।
+    **সঠিক উত্তর: (a) 19।** অক্টাল সংখ্যায় শুধু ০-৭ অঙ্ক ব্যবহৃত হয়; ‘19’-এ ‘9’ থাকায় এটি অক্টাল হতে পারে না।
 
     </blockquote>
     </details>
 
-100. **Quantum Computing এর জনক কাকে মনে করা হয়?** *[47th BCS 2025-09-19]*  
+100. **নিচের কোনটি 52(16) এর বাইনারী রূপ?** *[40th BCS 2019-05-03]*  
+     (a) 01010010(2)  
+     (b) 01110011(2)  
+     (c) 00001100(2)  
+     (d) 11110000(2)
+
+     answer: a — 01010010(2)  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) 01010010।** হেক্সাডেসিমাল 52-এর প্রতিটি অঙ্ককে ৪ বিটে লিখলে— 5 = 0101, 2 = 0010; একত্রে 01010010।
+
+     </blockquote>
+     </details>
+
+## ডেটাবেস ও ক্লাউড (13)
+
+101. **ডেটাবেস হলো-** *[50th BCS 2026-01-30]*  
+     (a) তথ্য রাখার হার্ডওয়্যারসমূহ  
+     (b) তথ্য রাখার প্রোগ্রামসমুহ  
+     (c) তথ্যসমূহের সুসঙ্গঠিত রূপ  
+     (d) তথ্য স্থানান্তরের জন্য ইন্টারনেট পরিষেবা
+
+     answer: c — তথ্যসমূহের সুসঙ্গঠিত রূপ  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) তথ্যসমূহের সুসঙ্গঠিত রূপ।** ডেটাবেস হলো পরস্পর সম্পর্কযুক্ত উপাত্তের একটি কাঠামোবদ্ধ/সুসংগঠিত সংগ্রহ (Data + Base = উপাত্তের সমাবেশ)।
+
+     </blockquote>
+     </details>
+
+102. **ক্লাউড কম্পিউটিং কোন পরিষেবা প্রদান করে?** *[50th BCS 2026-01-30]*  
+     (a) শুধুমাত্র লোকাল স্টোরেজ  
+     (b) ভার্চুয়াল কম্পিউটিং রিসোর্সেস  
+     (c) শুধুমাত্র ভার্চুয়াল স্টোরেজ  
+     (d) উপরের সবগুলো
+
+     answer: b — ভার্চুয়াল কম্পিউটিং রিসোর্সেস  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) ভার্চুয়াল কম্পিউটিং রিসোর্সেস।** ক্লাউড কম্পিউটিং ইন্টারনেটের মাধ্যমে ভার্চুয়াল রিসোর্স (সার্ভার, স্টোরেজ, প্রসেসিং, সফটওয়্যার) দেয় — নিজস্ব হার্ডওয়্যার ছাড়াই, চাহিদামতো scale করা যায়। (‘শুধুমাত্র স্টোরেজ’ অপশনগুলো সীমিত ও ভুল।)
+
+     </blockquote>
+     </details>
+
+103. **ক্লাউড কম্পিউটিং এর কোন মডেলটি অ্যাপ্লিকেশন তৈরি করার জন্য প্রোগ্রামারদেরকে প্লাটফর্ম সরবরাহ করে?** *[47th BCS 2025-09-19]*  
+     (a) laaS  
+     (b) SaaS  
+     (c) PaaS  
+     (d) DaaS
+
+     answer: c — PaaS  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) PaaS।** Platform as a Service (PaaS) ডেভেলপারদের অ্যাপ্লিকেশন তৈরি, পরীক্ষা ও ডিপ্লয় করার জন্য প্রস্তুত প্ল্যাটফর্ম (OS, ডেটাবেস, টুলস) সরবরাহ করে। (IaaS=অবকাঠামো, SaaS=তৈরি সফটওয়্যার।)
+
+     </blockquote>
+     </details>
+
+104. **গ্রাহকের চাহিদা অনুযায়ী, ইউটিলিটি-ভিত্তিক কম্পিউটিং পরিষেবা প্রদানের জন্য কোন প্রযুক্তিটি Distributed Computing এর একটি দৃষ্টান্ত?** *[46th BCS 2024-04-26]*  
+     (a) Remote Sensing  
+     (b) Cloud Computing  
+     (c) Remote Invocation  
+     (d) Private Computing
+
+     answer: b — Cloud Computing  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Cloud Computing।** ক্লাউড কম্পিউটিং চাহিদামাফিক (on-demand) ইউটিলিটি-ভিত্তিক কম্পিউটিং সেবা (স্টোরেজ, সার্ভার, সফটওয়্যার) ইন্টারনেটে সরবরাহ করে— এটি ডিস্ট্রিবিউটেড কম্পিউটিংয়ের উদাহরণ।
+
+     </blockquote>
+     </details>
+
+105. **DBMS -এর পূর্ণরূপ কী?** *[45th BCS 2023-05-19]*  
+     (a) Data Backup Management System  
+     (b) Database Management Service  
+     (c) Database Management System  
+     (d) Data of Binary Mangement System
+
+     answer: c — Database Management System  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Database Management System।** DBMS হলো এমন সফটওয়্যার যা ডেটাবেস তৈরি, সংরক্ষণ ও ব্যবস্থাপনা করে (যেমন MySQL, Oracle)।
+
+     </blockquote>
+     </details>
+
+106. **নিচের কোনটি ক্লাউড কম্পিউটিং এর বৈশিষ্ট্য নয়?** *[45th BCS 2023-05-19]*  
+     (a) On-demand self service  
+     (b) Broad network access  
+     (c) Limited customization  
+     (d) Physical ownership of servers
+
+     answer: d — Physical ownership of servers  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Physical ownership of servers।** ক্লাউড কম্পিউটিংয়ে ব্যবহারকারী সার্ভারের মালিক হয় না; সার্ভার থাকে ক্লাউড প্রদানকারীর কাছে। তাই ‘সার্ভারের ভৌত মালিকানা’ এর বৈশিষ্ট্য নয়।
+
+     </blockquote>
+     </details>
+
+107. **নিচের কোনটি Structured Query Language নয়?** *[44th BCS 2022-05-27]*  
+     (a) Java  
+     (b) MySQL  
+     (c) Oracle  
+     (d) উপরের সবগুলো
+
+     answer: d — উপরের সবগুলো  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) উপরের সবগুলো।** SQL নিজে একটি ডেটাবেস কোয়েরি ভাষা; Java একটি প্রোগ্রামিং ভাষা এবং MySQL ও Oracle হলো ডেটাবেস ব্যবস্থাপনা সফটওয়্যার (DBMS)— অর্থাৎ এদের কোনোটিই ‘SQL’ নয়।
+
+     </blockquote>
+     </details>
+
+108. **নিচের কোন মডেলটি Cloud Computing সেবা প্রদানকারীগণ ব্যবহার করে না?** *[44th BCS 2022-05-27]*  
+     (a) CaaS  
+     (b) IaaS  
+     (c) PaaS  
+     (d) SaaS
+
+     answer: a — CaaS  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) CaaS।** ক্লাউড সেবার প্রধান তিনটি মডেল— IaaS, PaaS ও SaaS। ‘CaaS’ এই আদর্শ শ্রেণির অন্তর্ভুক্ত নয়— উৎস অনুযায়ী সঠিক উত্তর।
+
+     </blockquote>
+     </details>
+
+109. **অ্যামাজন এর ক্লাউড প্লাটফর্ম কোনটি?** *[44th BCS 2022-05-27]*  
+     (a) Azure  
+     (b) AWS  
+     (c) Cloudera  
+     (d) উপরের সবগুলো
+
+     answer: b — AWS  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) AWS।** অ্যামাজনের ক্লাউড প্ল্যাটফর্ম Amazon Web Services (AWS)। (Azure— মাইক্রোসফট।)
+
+     </blockquote>
+     </details>
+
+110. **নিচের কোনটি Open Source DBMS?** *[43rd BCS 2021-10-29]*  
+     (a) MySQL  
+     (b) Microsoft SQL Server  
+     (c) Microsoft Access  
+     (d) Oracle
+
+     answer: a — MySQL  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) MySQL।** MySQL একটি জনপ্রিয় ওপেন-সোর্স ডেটাবেস ব্যবস্থাপনা সিস্টেম। বাকিগুলো স্বত্বাধিকারী (proprietary)।
+
+     </blockquote>
+     </details>
+
+111. **নিচের কোন প্রযুক্তি ‘Pay as You Go’ সার্ভিস মডেল অনুসরণ করে?** *[43rd BCS 2021-10-29]*  
+     (a) Internet of Things (IoT)  
+     (b) Cloud Computing  
+     (c) Client-Server Systems  
+     (d) Big Data Analytics
+
+     answer: b — Cloud Computing  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Cloud Computing।** ক্লাউড কম্পিউটিংয়ে ব্যবহারকারী যতটুকু সেবা ব্যবহার করে ততটুকুর জন্যই অর্থ দেয়— এই মডেলই ‘Pay as You Go’।
+
+     </blockquote>
+     </details>
+
+112. **ক্লাউড কম্পিউটিং এর সার্ভিস মডেল কোনটি?** *[41st BCS 2021-03-19]*  
+     (a) অবকাঠামোগত  
+     (b) প্লাটফর্মভিত্তিক  
+     (c) সফটওয়্যার  
+     (d) উপরের সবগুলো
+
+     answer: d — উপরের সবগুলো  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) উপরের সবগুলো।** ক্লাউড কম্পিউটিংয়ের তিনটি প্রধান সার্ভিস মডেল— IaaS (অবকাঠামো), PaaS (প্ল্যাটফর্ম) ও SaaS (সফটওয়্যার)।
+
+     </blockquote>
+     </details>
+
+113. **একটি রিলেশনাল ডাটাবেস মডেলে নিচের কোনটি দ্বারা Relation প্রকাশ করা হয়?** *[40th BCS 2019-05-03]*  
+     (a) Tuples  
+     (b) Attributes  
+     (c) Tables  
+     (d) Rows
+
+     answer: c — Tables  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Tables।** রিলেশনাল মডেলে ‘Relation’ মানে একটি টেবিল; টেবিলের সারি = tuple (row), কলাম = attribute।
+
+     </blockquote>
+     </details>
+
+## আধুনিক প্রযুক্তি (9)
+
+114. **Precision Agriculture এ সাধারণত নিচের কোন প্রযুক্তি ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+     (a) ইনফ্রা রেড ইমেজিং  
+     (b) আই.ও.টি (IoT), সেন্সর  
+     (c) তার মাধ্যম সম্পন্ন নেটওয়ার্ক  
+     (d) ও.এল.ই.ডি (OLED) ডিসপ্লে
+
+     answer: b — আই.ও.টি (IoT), সেন্সর  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) আই.ও.টি (IoT), সেন্সর।** নিখুঁত/স্মার্ট কৃষিতে (Precision Agriculture) মাটি, আর্দ্রতা ও ফসলের অবস্থা পর্যবেক্ষণে IoT ডিভাইস ও বিভিন্ন সেন্সর ব্যবহার করে তথ্য সংগ্রহ ও বিশ্লেষণ করা হয়।
+
+     </blockquote>
+     </details>
+
+115. **Quantum Computing এর জনক কাকে মনে করা হয়?** *[47th BCS 2025-09-19]*  
      (a) David Deutsch  
      (b) Richard Feynman  
      (c) Paul Benloff  
@@ -1725,7 +1980,7 @@
      </blockquote>
      </details>
 
-101. **নিচের কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়?** *[46th BCS 2024-04-26]*  
+116. **নিচের কোন প্রযুক্তি Face Recognition সিস্টেমে ব্যবহার করা হয়?** *[46th BCS 2024-04-26]*  
      (a) Applied AI  
      (b) Applied IoT  
      (c) Virtual Reality  
@@ -1742,7 +1997,7 @@
      </blockquote>
      </details>
 
-102. **চিকিৎসা ক্ষেত্রে কম্পিউটার এর কাজ কোনটি?** *[45th BCS 2023-05-19]*  
+117. **চিকিৎসা ক্ষেত্রে কম্পিউটার এর কাজ কোনটি?** *[45th BCS 2023-05-19]*  
      (a) তথ্য সংরক্ষণ  
      (b) ইমেজ বিশ্লেষণ  
      (c) রোগী পর্যবেক্ষণ  
@@ -1759,7 +2014,7 @@
      </blockquote>
      </details>
 
-103. **নিচের কোন প্রতিষ্ঠানটি 4G Standard প্রস্তুতকরণে সম্পৃক্ত?** *[44th BCS 2022-05-27]*  
+118. **নিচের কোন প্রতিষ্ঠানটি 4G Standard প্রস্তুতকরণে সম্পৃক্ত?** *[44th BCS 2022-05-27]*  
      (a) ISO  
      (b) ITU  
      (c) 3GPP  
@@ -1776,7 +2031,7 @@
      </blockquote>
      </details>
 
-104. **RFID বলতে বোঝায়-** *[43rd BCS 2021-10-29]*  
+119. **RFID বলতে বোঝায়-** *[43rd BCS 2021-10-29]*  
      (a) Random Frequency Identification  
      (b) Random Frequency Information  
      (c) Radio Frequency Information  
@@ -1793,7 +2048,7 @@
      </blockquote>
      </details>
 
-105. **নিচের কোন প্রযুক্তি Face Recognition System এর সহায়ক ভূমিকা পালন করে?** *[43rd BCS 2021-10-29]*  
+120. **নিচের কোন প্রযুক্তি Face Recognition System এর সহায়ক ভূমিকা পালন করে?** *[43rd BCS 2021-10-29]*  
      (a) Applied Artificial Intelligence (AI)  
      (b) Applied Internet of Things (IoT)  
      (c) Virtual Reality  
@@ -1810,7 +2065,7 @@
      </blockquote>
      </details>
 
-106. **Blockchain এর প্রতিটি block কী তথ্য বহন করে?** *[43rd BCS 2021-10-29]*  
+121. **Blockchain এর প্রতিটি block কী তথ্য বহন করে?** *[43rd BCS 2021-10-29]*  
      (a) A hash pointer to the previous block  
      (b) Timestamp  
      (c) List of transactions  
@@ -1827,7 +2082,7 @@
      </blockquote>
      </details>
 
-107. **RFID বলতে বুঝায়-** *[41st BCS 2021-03-19]*  
+122. **RFID বলতে বুঝায়-** *[41st BCS 2021-03-19]*  
      (a) Random Frequency Identification  
      (b) Random Frequency Information  
      (c) Radio Frequency Information  
@@ -1846,7 +2101,7 @@
 
 ## ই-কমার্স (2)
 
-108. **কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?** *[50th BCS 2026-01-30]*  
+123. **কোনটি ই-কমার্সের প্লাটফর্ম হিসাবে কাজ করতে পারে?** *[50th BCS 2026-01-30]*  
      (a) Facebook  
      (b) Amazon  
      (c) YouTube  
@@ -1863,7 +2118,7 @@
      </blockquote>
      </details>
 
-109. **ই-কমার্সে সুরক্ষিত অনলাইন লেনদেনে প্রধানত কোন প্রটোকল ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
+124. **ই-কমার্সে সুরক্ষিত অনলাইন লেনদেনে প্রধানত কোন প্রটোকল ব্যবহৃত হয়?** *[47th BCS 2025-09-19]*  
      (a) DHCP  
      (b) SMTP  
      (c) HTTPS  
