@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 652 |
-| english-language | 608 |
-| international-affairs | 549 |
-| bangla-sahitya | 459 |
-| math | 431 |
-| general-science | 393 |
-| bangla-bhasha | 341 |
-| computer-ict | 195 |
+| bangladesh-affairs | 671 |
+| english-language | 628 |
+| international-affairs | 569 |
+| bangla-sahitya | 470 |
+| math | 441 |
+| general-science | 402 |
+| bangla-bhasha | 351 |
+| computer-ict | 196 |
 | mental-ability | 194 |
 | english-literature | 186 |
 | geography-environment | 149 |
 | ethics-governance | 125 |
 
-**Total: 4282**
+**Total: 4382**
 
 ---
 
@@ -53,8 +53,16 @@
 | 24th BCS (Cancelled) (2003-02-28) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড দোয়েল; বাতিলকৃত মূল পরীক্ষা), ১০০ প্রশ্ন (১টি override + Q17-20 ছবি থেকে পড়া) |
 | 23rd BCS (2001-03-23) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (Q15 ছবি-স্টেম সংশোধন + কয়েকটি সময়সাপেক্ষ/বিতর্কিতসহ) |
 | 22nd BCS (2001-02-02) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী), ১০০ প্রশ্ন (৭টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + ২টি ত্রুটিপূর্ণ + ছবি-স্টেম ও RC প্যাসেজসহ) |
+| 21st BCS (1999-12-24) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (৫টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + analogy ও ২টি RC প্যাসেজসহ) |
 
-**পরবর্তী:** 21st BCS → 20th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 20th BCS → 19th BCS → ... → 10th BCS (একই লুপে)।
+
+### ২১তমে নোট
+- **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** bangladesh-affairs 19, international-affairs 20, english-language 20, bangla-sahitya 11, bangla-bhasha 10, math 10, general-science 9, computer-ict 1।
+- **৫টি সময়সাপেক্ষ ব্ল্যাঙ্ক (উৎসে active উত্তর নেই):** Q51 BCS ক্যাডার → ২২টি, Q66 মাথাপিছু আয় → ২৮৯ ডলার, Q69 সার্ক সাক্ষরতা → শ্রীলংকা (মালদ্বীপ অপশনে নেই), Q75 ইন্দোনেশিয়া → আবদুর রহমান ওয়াহিদ (ডিসেম্বর ১৯৯৯-এ প্রেসিডেন্ট), Q90 নারীর কম আয়ু → বাংলাদেশ।
+- **English analogy (Q21-24):** word-pair সম্পর্ক প্রশ্ন; Q21 স্টেম (Eager : Indifferent) ছবিতে, Q22-24 টেক্সটে।
+- **২টি RC প্যাসেজ (Q31-32 learning, Q33-36 gypsies):** কপিরাইটেড ইংরেজি প্যাসেজ হুবহু তোলা হয়নি; প্রশ্ন+অপশন+উত্তর রাখা, ব্যাখ্যা নিজের ভাষায় (Reading Comprehension subtopic)।
+- **ছবি-স্টেম যাচাই:** ১৩টি ছবি থাকলেও সব প্রশ্নের টেক্সট স্টেম DOM-এ ছিল (ছবিগুলো শুধু ব্যাখ্যা/মিলকরণ টেবিল); answer-key DOM active লেবেল থেকে যাচাই (stray-B নেই)।
 
 ### ২২তমে নোট
 - **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** bangladesh-affairs 22, english-language 20, bangla-sahitya 17, international-affairs 17, math 10, general-science 8, bangla-bhasha 3, geography-environment 3।
