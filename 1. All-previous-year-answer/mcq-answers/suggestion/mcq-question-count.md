@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 176 |
-| english-language | 143 |
-| international-affairs | 139 |
-| math | 106 |
-| bangla-sahitya | 105 |
-| bangla-bhasha | 105 |
-| general-science | 80 |
-| computer-ict | 75 |
-| mental-ability | 73 |
-| english-literature | 70 |
-| geography-environment | 56 |
-| ethics-governance | 54 |
+| bangladesh-affairs | 206 |
+| english-language | 162 |
+| international-affairs | 159 |
+| bangla-sahitya | 124 |
+| math | 123 |
+| bangla-bhasha | 121 |
+| computer-ict | 94 |
+| general-science | 90 |
+| mental-ability | 86 |
+| english-literature | 86 |
+| geography-environment | 67 |
+| ethics-governance | 64 |
 
-**Total: 1182**
+**Total: 1382**
 
 ---
 
@@ -30,8 +30,15 @@
 | 46th BCS (2024-04-26) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড কপোতাক্ষ), ২০০ প্রশ্ন |
 | 45th BCS (2023-05-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড মনপুরা), ২০০ প্রশ্ন |
 | 44th BCS (2022-05-27) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড হেমন্ত), ২০০ প্রশ্ন |
+| 43rd BCS (2021-10-29) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড নীলকণ্ঠ), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 43rd BCS → 42nd BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 42nd BCS → 41st BCS → ... → 10th BCS (একই লুপে)।
+
+### ৪৩তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **উৎসে উত্তর-কি অনুপস্থিত** (Q68): math— গুণোত্তর ধারা, S∞ = 3/20 (B) গণনা করে দেওয়া।
+- **math Q71** (1/(3x−5) < 1/3): পূর্ণ সমাধান x<5/3 অথবা x>8/3; প্রদত্ত অপশনে পূর্ণরূপ নেই→উৎসের উত্তর 8/3<x<∞ (B)।
+- চিত্রনির্ভর কয়েকটি (math Q65/Q75, mental Q76/Q79/Q85/Q90): চিত্র উৎসে ছবি আকারে— কেবল উৎসনির্ধারিত উত্তর+ব্যাখ্যা দেওয়া।
+- **Q200** (চিকিৎসাশাস্ত্র সমাস): বাংলাদেশ সেকশনে থাকলেও বিষয়বস্তু বাংলা ভাষা (সমাস)— bangla-bhasha-তে রাখা।
 
 ### ৪৪তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
 - **উৎসে উত্তর-কি অনুপস্থিত** (Q11, Q156): international Q11 (UNGA অধিবেশন শুরুর দিন— প্রকৃত উত্তর ‘সেপ্টেম্বরের তৃতীয় মঙ্গলবার’ অপশনে নেই→flawed); bangladesh Q156 (ক্ষুদ্র নৃগোষ্ঠী সংখ্যা সময়সাপেক্ষ— গেজেটে ৫০ পর্যন্ত, নিকটতম ৪৮→B)।
