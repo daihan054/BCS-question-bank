@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 50 questions
+**Table of Contents** — 7 subtopics · 70 questions
 
-- [Parts of Speech (19)](#parts-of-speech-19)
-- [Vocabulary (synonym, antonym, spelling, meaning) (12)](#vocabulary-synonym-antonym-spelling-meaning-12)
-- [Idioms, Phrases & Proverbs (6)](#idioms-phrases--proverbs-6)
-- [Clause & Sentence Types (5)](#clause--sentence-types-5)
-- [Preposition (4)](#preposition-4)
-- [Voice (3)](#voice-3)
+- [Parts of Speech (29)](#parts-of-speech-29)
+- [Vocabulary (synonym, antonym, spelling, meaning) (16)](#vocabulary-synonym-antonym-spelling-meaning-16)
+- [Idioms, Phrases & Proverbs (7)](#idioms-phrases--proverbs-7)
+- [Clause & Sentence Types (7)](#clause--sentence-types-7)
+- [Preposition (6)](#preposition-6)
+- [Voice (4)](#voice-4)
 - [Narration (1)](#narration-1)
 
 <!-- TOC END -->
 
 ---
 
-## Parts of Speech (19)
+## Parts of Speech (29)
 
 1. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
    (a) sleep  
@@ -352,9 +352,179 @@
     </blockquote>
     </details>
 
-## Vocabulary (synonym, antonym, spelling, meaning) (12)
+20. **Which one has the identical singular and plural form?** *[47th BCS 2025-09-19]*  
+    (a) Memorandum  
+    (b) Stimulus  
+    (c) Dice  
+    (d) Oasis
 
-20. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
+    answer: c — Dice  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Dice।** ‘Dice’ একবচন ও বহুবচনে একই রূপে ব্যবহৃত হয়। (Memorandum→Memoranda, Stimulus→Stimuli, Oasis→Oases— এদের ভিন্ন বহুবচন আছে।)
+
+    </blockquote>
+    </details>
+
+21. **Select the sentence in which ‘fast’ is an adverb:** *[47th BCS 2025-09-19]*  
+    (a) Don’t drive so fast!  
+    (b) Technology is expanding at a fast pace.  
+    (c) Muslims fast during Ramadan.  
+    (d) Ushashi went on a 24-hour fast to detox.
+
+    answer: a — Don’t drive so fast!  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Don’t drive so fast!** এখানে ‘fast’ verb ‘drive’-কে বিশেষিত করছে (কীভাবে চালানো), তাই adverb। (b)-তে fast = adjective (pace বিশেষিত); (c)-তে verb; (d)-তে noun।
+
+    </blockquote>
+    </details>
+
+22. **‘It was a cowardly attack on a defenceless man.’ Here ‘cowardly’ is/an _____.** *[47th BCS 2025-09-19]*  
+    (a) adverb  
+    (b) adjective  
+    (c) noun  
+    (d) conjunction
+
+    answer: b — adjective  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) adjective।** ‘cowardly’ এখানে noun ‘attack’-কে বিশেষিত করছে, তাই এটি adjective (যদিও -ly শেষযুক্ত)।
+
+    </blockquote>
+    </details>
+
+23. **‘Ihana sleeps only for four hours a night.’ In this sentence the verb ‘sleeps’ is____.** *[47th BCS 2025-09-19]*  
+    (a) causative  
+    (b) intransitive  
+    (c) transitive  
+    (d) factitive
+
+    answer: b — intransitive  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) intransitive।** ‘sleeps’ ক্রিয়ার কোনো object নেই— বাক্যটি object ছাড়াই সম্পূর্ণ, তাই এটি intransitive verb।
+
+    </blockquote>
+    </details>
+
+24. **‘He started teaching Hamlet.’ Here ‘teaching’ is a/an-** *[47th BCS 2025-09-19]*  
+    (a) participle  
+    (b) infinitive  
+    (c) verbal noun  
+    (d) gerund
+
+    answer: d — gerund  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) gerund।** ‘started’ verb-এর object হিসেবে verb+ing (teaching) বসেছে এবং এটি noun-এর কাজ করছে, তাই gerund।
+
+    </blockquote>
+    </details>
+
+25. **Which gender is the word ‘sibling’?** *[47th BCS 2025-09-19]*  
+    (a) Masculine  
+    (b) Feminine  
+    (c) Neuter  
+    (d) Common
+
+    answer: d — Common  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Common।** ‘sibling’ (ভাই বা বোন) পুরুষ ও স্ত্রী উভয়কেই বোঝায়, তাই Common Gender।
+
+    </blockquote>
+    </details>
+
+26. **The prefix ‘non’ can be added to____.** *[47th BCS 2025-09-19]*  
+    (a) office  
+    (b) regular  
+    (c) partisan  
+    (d) obey
+
+    answer: c — partisan  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) partisan।** ‘non-’ উপসর্গ যোগে ‘nonpartisan’ (নিরপেক্ষ) শুদ্ধ শব্দ গঠিত হয়। (regular-এ সাধারণত ‘ir-’, obey-তে ‘dis-’ ইত্যাদি বসে।)
+
+    </blockquote>
+    </details>
+
+27. **Which sentence is correct?** *[47th BCS 2025-09-19]*  
+    (a) One of my sisters are a nurse.  
+    (b) One of my sister is a nurse.  
+    (c) One of my sisters is a nurse.  
+    (d) One of my sister’s are a nurse.
+
+    answer: c — One of my sisters is a nurse.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) One of my sisters is a nurse.** ‘One of + plural noun (sisters)’ গঠনে মূল subject ‘One’ (singular), তাই verb singular ‘is’ হবে।
+
+    </blockquote>
+    </details>
+
+28. **Select the right determiner: ‘She works as ____ FBI analyst.’** *[47th BCS 2025-09-19]*  
+    (a) a  
+    (b) an  
+    (c) the  
+    (d) none of the above
+
+    answer: b — an  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) an।** ‘FBI’-এর উচ্চারণ শুরু হয় স্বরধ্বনি ‘এফ’ (/ef/) দিয়ে, তাই আগে ‘an’ বসে— an FBI analyst। (বানান নয়, উচ্চারণই a/an নির্ধারণ করে।)
+
+    </blockquote>
+    </details>
+
+29. **‘We met Medha carrying a bouquet of red roses.’ Here ‘carrying’ is a/an ____.** *[47th BCS 2025-09-19]*  
+    (a) gerund  
+    (b) infinitive  
+    (c) verbal noun  
+    (d) participle
+
+    answer: d — participle  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) participle।** এখানে ‘carrying’ noun ‘Medha’-কে বিশেষিত করছে (কে বহন করছিল), তাই এটি present participle (adjective-এর মতো কাজ করছে, noun-এর মতো নয়)।
+
+    </blockquote>
+    </details>
+
+## Vocabulary (synonym, antonym, spelling, meaning) (16)
+
+30. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
     (a) shrewdness  
     (b) dullness  
     (c) discerning  
@@ -371,7 +541,7 @@
     </blockquote>
     </details>
 
-21. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
+31. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
     (a) diletante  
     (b) homonym  
     (c) cromulent  
@@ -388,7 +558,7 @@
     </blockquote>
     </details>
 
-22. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
+32. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
     (a) terminal  
     (b) aerodrome  
     (c) hanger  
@@ -405,7 +575,7 @@
     </blockquote>
     </details>
 
-23. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
+33. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
     (a) nocturnal  
     (b) diurnal  
     (c) cathemeral  
@@ -422,7 +592,7 @@
     </blockquote>
     </details>
 
-24. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
+34. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
     (a) Gazete  
     (b) Gazzete  
     (c) Gaggete  
@@ -439,7 +609,7 @@
     </blockquote>
     </details>
 
-25. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
+35. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
     (a) masculine  
     (b) feminine  
     (c) neuter  
@@ -456,7 +626,7 @@
     </blockquote>
     </details>
 
-26. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
+36. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
     (a) Conscintious  
     (b) Consientious  
     (c) concientious  
@@ -475,7 +645,7 @@
     </blockquote>
     </details>
 
-27. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
+37. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
     (a) immigrant  
     (b) expatriate  
     (c) emigrant  
@@ -494,7 +664,7 @@
     </blockquote>
     </details>
 
-28. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
+38. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
     (a) placidity  
     (b) composure  
     (c) apprehension  
@@ -513,7 +683,7 @@
     </blockquote>
     </details>
 
-29. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
+39. **The synonym of the word ‘spectacular’ is-** *[48th BCS 2025-07-18]*  
     (a) ugly  
     (b) spacious  
     (c) spatial  
@@ -530,7 +700,7 @@
     </blockquote>
     </details>
 
-30. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
+40. **কোনটি অশুদ্ধ বানান?** *[48th BCS 2025-07-18]*  
     (a) Pneumonia  
     (b) Dyspepsia  
     (c) Gastitris  
@@ -547,7 +717,7 @@
     </blockquote>
     </details>
 
-31. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
+41. **Choose the correct spelling.** *[48th BCS 2025-07-18]*  
     (a) Repeatition  
     (b) Repeatation  
     (c) Repetition  
@@ -564,9 +734,77 @@
     </blockquote>
     </details>
 
-## Idioms, Phrases & Proverbs (6)
+42. **A speech made without any previous thought, preparation or practice is called a/an ____.** *[47th BCS 2025-09-19]*  
+    (a) free speech  
+    (b) extempore speech  
+    (c) maiden speech  
+    (d) rousing speech
 
-32. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
+    answer: b — extempore speech  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) extempore speech।** পূর্বপ্রস্তুতি ছাড়া তাৎক্ষণিকভাবে দেওয়া বক্তৃতাকে extempore speech বলে। (maiden speech = প্রথম বক্তৃতা; rousing speech = উদ্দীপক বক্তৃতা।)
+
+    </blockquote>
+    </details>
+
+43. **Find out the correctly spelt word:** *[47th BCS 2025-09-19]*  
+    (a) reminiscence  
+    (b) reminescence  
+    (c) reminicense  
+    (d) reminicence
+
+    answer: a — reminiscence  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) reminiscence।** শুদ্ধ বানান ‘reminiscence’ (অর্থ: স্মৃতিচারণ)। বাকি তিনটি ভুল বানান।
+
+    </blockquote>
+    </details>
+
+44. **Select the synonym for ‘inclement’:** *[47th BCS 2025-09-19]*  
+    (a) affable  
+    (b) mild  
+    (c) rough  
+    (d) genial
+
+    answer: c — rough  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) rough।** ‘inclement’ (বিশেষত আবহাওয়া সম্পর্কে) অর্থ— প্রতিকূল, রুক্ষ, খারাপ; এর synonym ‘rough’। (affable, mild, genial— বিপরীত অর্থবোধক।)
+
+    </blockquote>
+    </details>
+
+45. **Choose the antonym of ‘controversy:** *[47th BCS 2025-09-19]*  
+    (a) contention  
+    (b) bickering  
+    (c) unanimity  
+    (d) dispute
+
+    answer: c — unanimity  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) unanimity।** ‘controversy’ (বিতর্ক/মতবিরোধ)-এর বিপরীত ‘unanimity’ (ঐকমত্য)। contention, bickering, dispute— এগুলো সমার্থক (বিরোধ)।
+
+    </blockquote>
+    </details>
+
+## Idioms, Phrases & Proverbs (7)
+
+46. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
     (a) bad weather is often replaced by good weather  
     (b) clouds often have shining surroundings  
     (c) every difficult situation has a more hopeful aspect though not apparent at the beginning  
@@ -583,7 +821,7 @@
     </blockquote>
     </details>
 
-33. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
+47. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
     (a) to open fire  
     (b) to take a photograph  
     (c) to make try  
@@ -600,7 +838,7 @@
     </blockquote>
     </details>
 
-34. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
+48. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
     (a) outside  
     (b) out of  
     (c) inside  
@@ -617,7 +855,7 @@
     </blockquote>
     </details>
 
-35. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
+49. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
     (a) a slice of the cake  
     (b) an attractive but unnecessary addition  
     (c) an attractive service  
@@ -636,7 +874,7 @@
     </blockquote>
     </details>
 
-36. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
+50. **What is the meaning of ‘French leave’?** *[48th BCS 2025-07-18]*  
     (a) Leave on holidays  
     (b) Spending time in France  
     (c) Leave without permission  
@@ -653,7 +891,7 @@
     </blockquote>
     </details>
 
-37. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
+51. **What does the idiom “take someone to task” mean?** *[48th BCS 2025-07-18]*  
     (a) someone a task to do  
     (b) To praise someone for his task  
     (c) To rebuke someone  
@@ -670,9 +908,26 @@
     </blockquote>
     </details>
 
-## Clause & Sentence Types (5)
+52. **The idiom ‘smell a rat’ means to____.** *[47th BCS 2025-09-19]*  
+    (a) detect bad smell  
+    (b) be in a bad mood  
+    (c) suspect something wrong  
+    (d) see hidden meaning
 
-38. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
+    answer: c — suspect something wrong  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) suspect something wrong।** ‘smell a rat’ বাগধারার অর্থ— কোনো কিছু গোলমেলে/সন্দেহজনক আছে বলে আঁচ করা।
+
+    </blockquote>
+    </details>
+
+## Clause & Sentence Types (7)
+
+53. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
     (a) relative clause  
     (b) noun clause  
     (c) adverbial clause  
@@ -689,7 +944,7 @@
     </blockquote>
     </details>
 
-39. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
+54. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
     (a) transition sentence  
     (b) topic sentence  
     (c) supporting sentence  
@@ -706,7 +961,7 @@
     </blockquote>
     </details>
 
-40. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
+55. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
     (a) Eigher you do it or you will be fined  
     (b) Unless you do it, you will be fined  
     (c) Do it or I shall fine you  
@@ -725,7 +980,7 @@
     </blockquote>
     </details>
 
-41. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
+56. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
     (a) noun clause  
     (b) adverbial clause  
     (c) adjective clause  
@@ -744,7 +999,7 @@
     </blockquote>
     </details>
 
-42. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
+57. **What type of sentence is ‘Do or die.’** *[48th BCS 2025-07-18]*  
     (a) Complex  
     (b) Simple  
     (c) Compound  
@@ -761,9 +1016,43 @@
     </blockquote>
     </details>
 
-## Preposition (4)
+58. **Tell me frankly why you did this. The underlined part is a/an-** *[47th BCS 2025-09-19]*  
+    (a) adjective clause  
+    (b) noun clause  
+    (c) adverbial clause  
+    (d) adverbial phrase
 
-43. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
+    answer: b — noun clause  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) noun clause।** ‘why you did this’ অংশটি verb ‘tell’-এর object হিসেবে বসে noun-এর কাজ করছে, তাই এটি noun clause।
+
+    </blockquote>
+    </details>
+
+59. **‘Five years have passed since his father died’. Identify the correct simple form of the sentence from the following potions:** *[47th BCS 2025-09-19]*  
+    (a) His father has died five years ago.  
+    (b) His father died five years ago.  
+    (c) His father has died for five years.  
+    (d) His father died since five years.
+
+    answer: b — His father died five years ago.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) His father died five years ago.** অতীতের নির্দিষ্ট সময়ের (five years ago) ঘটনা বোঝাতে simple past ‘died’ বসে। ‘ago’-এর সঙ্গে present perfect (has died) বা ‘since’ ব্যবহার অশুদ্ধ।
+
+    </blockquote>
+    </details>
+
+## Preposition (6)
+
+60. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
     (a) at  
     (b) to  
     (c) in  
@@ -780,7 +1069,7 @@
     </blockquote>
     </details>
 
-44. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
+61. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
     (a) adjective  
     (b) noun  
     (c) preposition  
@@ -797,7 +1086,7 @@
     </blockquote>
     </details>
 
-45. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
+62. **She succeeded ____ her good work.** *[48th BCS 2025-07-18]*  
     (a) because  
     (b) since  
     (c) because of  
@@ -814,7 +1103,7 @@
     </blockquote>
     </details>
 
-46. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
+63. **Do you know the solution ___ the problem.** *[48th BCS 2025-07-18]*  
     (a) of  
     (b) for  
     (c) about  
@@ -831,9 +1120,43 @@
     </blockquote>
     </details>
 
-## Voice (3)
+64. **‘The river flows past the village.’ Here ‘past’ is a/an-** *[47th BCS 2025-09-19]*  
+    (a) noun  
+    (b) verb  
+    (c) adverb  
+    (d) preposition
 
-47. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
+    answer: d — preposition  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) preposition।** এখানে ‘past’ noun ‘the village’-এর আগে বসে সম্পর্ক/অবস্থান বোঝাচ্ছে (গ্রাম পেরিয়ে), তাই preposition।
+
+    </blockquote>
+    </details>
+
+65. **Fill in the blank with the appropriate preposition: ‘She was married ____ a rich man’.** *[47th BCS 2025-09-19]*  
+    (a) with  
+    (b) to  
+    (c) of  
+    (d) off
+
+    answer: b — to  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) to।** কারও সঙ্গে বিবাহিত বোঝাতে ‘married to’ ব্যবহৃত হয়— She was married to a rich man।
+
+    </blockquote>
+    </details>
+
+## Voice (4)
+
+66. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
     (a) He was believed to be an honest leader  
     (b) He was believed to have been an honest leader  
     (c) He has been believed to be an honest leader  
@@ -850,7 +1173,7 @@
     </blockquote>
     </details>
 
-48. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
+67. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
     (a) The despot had been thought to be corrupt  
     (b) It was thought that the despot was corrupt  
     (c) The despot was thought to be corrupt  
@@ -869,7 +1192,7 @@
     </blockquote>
     </details>
 
-49. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
+68. **The passive form of the sentence, “Who did the work” is-** *[48th BCS 2025-07-18]*  
     (a) By whom the work was done?  
     (b) Whom had the work done by?  
     (c) By whom was the work done?  
@@ -886,9 +1209,26 @@
     </blockquote>
     </details>
 
+69. **Identify the correct passive form: ‘I heard her sing.’** *[47th BCS 2025-09-19]*  
+    (a) She was heard sing by me.  
+    (b) She was heard to be sung by me.  
+    (c) She was heard sung by me.  
+    (d) She was heard to sing by me.
+
+    answer: d — She was heard to sing by me.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) She was heard to sing by me.** perception verb (hear/see)-এর পর bare infinitive (sing) থাকলে passive-এ তা ‘to + verb’ রূপ নেয়— She was heard to sing by me।
+
+    </blockquote>
+    </details>
+
 ## Narration (1)
 
-50. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
+70. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
     (a) Helena said that she took the laptop home with her  
     (b) Helena said that she had taken the laptop home with her  
     (c) Helena confirmed that she has taken the laptop home with her  

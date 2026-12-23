@@ -1,144 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 21 questions
+**Table of Contents** — 5 subtopics · 36 questions
 
-- [Novel & Fiction (7)](#novel--fiction-7)
-- [Poetry (6)](#poetry-6)
-- [Drama (4)](#drama-4)
-- [Literary Movement & Criticism (2)](#literary-movement--criticism-2)
-- [Prose (2)](#prose-2)
+- [Poetry (12)](#poetry-12)
+- [Novel & Fiction (9)](#novel--fiction-9)
+- [Drama (9)](#drama-9)
+- [Literary Movement & Criticism (3)](#literary-movement--criticism-3)
+- [Prose (3)](#prose-3)
 
 <!-- TOC END -->
 
 ---
 
-## Novel & Fiction (7)
+## Poetry (12)
 
-1. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
-   (a) pride  
-   (b) lies  
-   (c) peace & wisdom  
-   (d) silly rules
-
-   answer: c — peace & wisdom  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (c) peace & wisdom।** Jonathan Swift-এর ব্যঙ্গাত্মক উপন্যাস *Gulliver’s Travels*-এর প্রথম যাত্রায় লিলিপুটদের মধ্যে ফুটে উঠেছে মিথ্যা গর্ব (pride), মিথ্যাচার (lies) ও অযৌক্তিক রীতিনীতি (silly rules) — অর্থাৎ Swift তাদের সমাজের প্রহসন করেছেন। কিন্তু ‘শান্তি ও প্রজ্ঞা’ (peace & wisdom) তিনি দেখাননি; বরং এর অনুপস্থিতিই ব্যঙ্গের লক্ষ্য। তাই এটিই ব্যতিক্রম।
-
-   </blockquote>
-   </details>
-
-2. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
-   (a) Jane Eyre  
-   (b) Emma  
-   (c) Wuthering Heights  
-   (d) Persuasion
-
-   answer: c — Wuthering Heights  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (c) Wuthering Heights।** Emily Brontë রচিত *Wuthering Heights* প্রেম, ঘৃণা, হিংসা ও প্রতিশোধের এক তীব্র, ধ্বংসাত্মক আখ্যান, যা Catherine ও Heathcliff-কে ঘিরে দুই প্রজন্ম ধরে চলে। *Jane Eyre* (Charlotte Brontë) এবং *Emma*, *Persuasion* (Jane Austen) ভিন্ন ধরনের উপন্যাস।
-
-   </blockquote>
-   </details>
-
-3. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
-   (a) Shadow of the Moon by MM Kaye  
-   (b) Bhowani Junction by John Masters  
-   (c) Kim by Rudyard Kipling  
-   (d) A Passage to India by EM Forster
-
-   answer: d — A Passage to India by EM Forster  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) A Passage to India by EM Forster।** E.M. Forster-এর *A Passage to India* ঔপনিবেশিক ভারতে বর্ণবৈষম্য, ক্ষমতার দমননীতি এবং প্রাচ্য-পাশ্চাত্যের মধ্যে দুস্তর ব্যবধানকে ফুটিয়ে তোলে — Dr. Aziz ও Fielding-এর বন্ধুত্বের ব্যর্থতায় “পূর্ব-পশ্চিমের মিলন সহজ নয়” বার্তাটি স্পষ্ট। প্রধান চরিত্র — Dr. Aziz, Fielding, Mrs. Moore, Adela Quested।
-
-   </blockquote>
-   </details>
-
-4. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
-   (a) Ellise Bellet  
-   (b) Ellis Belle  
-   (c) Ellis Bell  
-   (d) Una Elis
-
-   answer: c — Ellis Bell  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (c) Ellis Bell।** ‘Wuthering Heights’ (১৮৪৭) উপন্যাসের লেখক Emily Brontë, যিনি ‘Ellis Bell’ পুরুষালি ছদ্মনামে লিখতেন। ঊনবিংশ শতকের ব্রিটেনে নারী-লেখকদের প্রতি সামাজিক বাধা এড়াতে ব্রন্টি তিন বোন পুরুষ ছদ্মনাম নেন— Charlotte = Currer Bell, Emily = Ellis Bell, Anne = Acton Bell।
-
-   কেন বাকিগুলো নয়: Ellise Bellet, Ellis Belle ও Una Elis— কোনোটিই Emily Brontë-এর প্রকৃত ছদ্মনাম নয়।
-
-   </blockquote>
-   </details>
-
-5. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
-   (a) Robinson Crusoe  
-   (b) A Doll’s House  
-   (c) Vanity Fair  
-   (d) Gulliver’s Travels
-
-   answer: d — Gulliver’s Travels  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) Gulliver’s Travels।** উক্তিটি Jonathan Swift-এর ব্যঙ্গ-উপন্যাস ‘Gulliver’s Travels’ (১৭২৬)-এর দ্বিতীয় পর্ব ‘A Voyage to Brobdingnag’-এ ব্রবডিংনাগের রাজা গালিভারের কাছে ইংরেজ জাতির বর্ণনা শুনে মন্তব্যটি করেন— এটি তৎকালীন ইউরোপীয় সমাজ ও রাজনীতির প্রতি সুইফটের তীব্র ব্যঙ্গ।
-
-   কেন বাকিগুলো নয়: ‘Robinson Crusoe’ (Daniel Defoe), ‘A Doll’s House’ (Ibsen-এর নাটক) ও ‘Vanity Fair’ (Thackeray)— এই উক্তির উৎস নয়।
-
-   </blockquote>
-   </details>
-
-6. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
-   (a) poet  
-   (b) playwright  
-   (c) politician  
-   (d) novelist
-
-   answer: d — novelist  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) novelist।** চার্লস ডিকেন্স ঊনবিংশ শতকের বিখ্যাত ইংরেজ ঔপন্যাসিক, যিনি সামাজিক বৈষম্য ও দারিদ্র্যকে উপন্যাসে তুলে ধরেন। বিখ্যাত উপন্যাস— Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।
-
-   </blockquote>
-   </details>
-
-7. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
-   (a) William Shakespeare  
-   (b) William Wordsworth  
-   (c) William Golding  
-   (d) T.S. Eliot
-
-   answer: c — William Golding  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (c) William Golding।** ‘Lord of the Flies’ (১৯৫৪) William Golding রচিত একটি রূপকধর্মী (allegorical) উপন্যাস, যেখানে একদল শিশু নির্জন দ্বীপে আটকা পড়ে মানব-প্রকৃতির আদিম হিংস্রতা প্রকাশ করে। Golding ১৯৮৩ সালে সাহিত্যে নোবেল পান।
-
-   </blockquote>
-   </details>
-
-## Poetry (6)
-
-8. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
+1. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
    (a) Scholar Gipsy  
    (b) Dover Beach  
    (c) Rugby Chapel  
@@ -155,7 +30,7 @@
    </blockquote>
    </details>
 
-9. **The lines ‘A Book of Verses underneath the Bough,/ A Jug of Wine, a Loaf of Bread – and Thou/ Beside me singing in the Wilderness….’ are taken from a famous translation work by.** *[50th BCS 2026-01-30]*  
+2. **The lines ‘A Book of Verses underneath the Bough,/ A Jug of Wine, a Loaf of Bread – and Thou/ Beside me singing in the Wilderness….’ are taken from a famous translation work by.** *[50th BCS 2026-01-30]*  
    (a) Scott Fitzgerald  
    (b) Edward Fitzgerald  
    (c) William Fitzgerald  
@@ -172,79 +47,340 @@
    </blockquote>
    </details>
 
-10. **The killing of albatross in The Rime of the Ancient Mariner was indicative of-** *[50th BCS 2026-01-30]*  
-    (a) a trigger-happy Mariner  
-    (b) the essential irrationality of man  
-    (c) a superstitious Mariner  
-    (d) the Mariner as a skillful fowler
+3. **The killing of albatross in The Rime of the Ancient Mariner was indicative of-** *[50th BCS 2026-01-30]*  
+   (a) a trigger-happy Mariner  
+   (b) the essential irrationality of man  
+   (c) a superstitious Mariner  
+   (d) the Mariner as a skillful fowler
 
-    answer: b — the essential irrationality of man  
+   answer: b — the essential irrationality of man  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (b) the essential irrationality of man।** S.T. Coleridge-এর *The Rime of the Ancient Mariner*-এ নাবিক বিনা কারণে শুভ-লক্ষণ Albatross পাখিটিকে হত্যা করে; এই অযাচিত, অযৌক্তিক কাজই মানুষের সহজাত অযৌক্তিকতার প্রতীক, যার ফল হিসেবে নেমে আসে ভয়াবহ দুর্দশা।
+
+   </blockquote>
+   </details>
+
+4. **“Rubiyat of Khayyam” is attributed to-** *[49th BCS 2025-10-10]*  
+   (a) Edward FitzGerald  
+   (b) Scott Fitzgerald  
+   (c) Thomas Fitzgerald  
+   (d) William Fitzgerald
+
+   answer: a — Edward FitzGerald  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (a) Edward FitzGerald।** পারস্য কবি ওমর খৈয়ামের রুবাইয়াতের বিখ্যাত ইংরেজি অনুবাদ ‘The Rubáiyát of Omar Khayyám’ (১৮৫৯) করেন ইংরেজ কবি-অনুবাদক Edward FitzGerald; তাঁর অনুবাদের মাধ্যমেই খৈয়াম পাশ্চাত্যে সুপরিচিত হন।
+
+   কেন বাকিগুলো নয়: Scott Fitzgerald (F. Scott Fitzgerald— ‘The Great Gatsby’-র ঔপন্যাসিক) ভিন্ন ব্যক্তি; Thomas ও William Fitzgerald এ প্রসঙ্গে অপ্রাসঙ্গিক।
+
+   </blockquote>
+   </details>
+
+5. **John keats wrote ___** *[48th BCS 2025-07-18]*  
+   (a) Ode to the West Wind  
+   (b) Ode on a Grecian urn  
+   (c) Tinter Abbey  
+   (d) The Accient Mariner
+
+   answer: b — Ode on a Grecian urn  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (b) Ode on a Grecian Urn।** রোমান্টিক কবি John Keats-এর বিখ্যাত ‘Ode on a Grecian Urn’; এতেই আছে বিখ্যাত পঙ্‌ক্তি “Beauty is truth, truth beauty”। কেন বাকিগুলো নয়: ‘Ode to the West Wind’ Shelley-র, ‘Tintern Abbey’ Wordsworth-এর, ‘The Ancient Mariner’ Coleridge-এর।
+
+   </blockquote>
+   </details>
+
+6. **Who composed ‘Paradise Lost’?** *[48th BCS 2025-07-18]*  
+   (a) John Donne  
+   (b) John Keats  
+   (c) John Dryden  
+   (d) John Milton
+
+   answer: d — John Milton  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) John Milton।** ‘Paradise Lost’ (১৬৬৭) John Milton রচিত ইংরেজি সাহিত্যের শ্রেষ্ঠ মহাকাব্যগুলোর একটি; এতে আদম-ইভের স্বর্গচ্যুতির কাহিনি বর্ণিত, মূল থিম ‘To justify the ways of God to men’। তাঁর অন্য রচনা— Paradise Regained, Samson Agonistes, Areopagitica।
+
+   </blockquote>
+   </details>
+
+7. **‘For God’s sake hold your tongue, and let me love.’ This line is taken from the poem.** *[47th BCS 2025-09-19]*  
+   (a) To His Coy Mistress  
+   (b) The Canonization  
+   (c) The Definition of Love  
+   (d) The Sun Rising
+
+   answer: b — The Canonization  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (b) The Canonization।** বিখ্যাত পঙ্‌ক্তিটি মেটাফিজিক্যাল কবি John Donne-এর ‘The Canonization’ কবিতার সূচনা-পঙ্‌ক্তি।
+
+   </blockquote>
+   </details>
+
+8. **Who composed the elegiac poem ‘Thyrsis’?** *[47th BCS 2025-09-19]*  
+   (a) Thomas Gray  
+   (b) Matthew Arnold  
+   (c) John Milton  
+   (d) P. B. Shelley
+
+   answer: b — Matthew Arnold  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (b) Matthew Arnold।** ‘Thyrsis’ (১৮৬৫) Matthew Arnold রচিত শোককবিতা (elegy), তাঁর বন্ধু কবি Arthur Hugh Clough-এর স্মরণে লেখা।
+
+   </blockquote>
+   </details>
+
+9. **‘Our sweetest songs are those that tell of saddest thought.’- This oft-quoted line occurs in Shelley’s notable poem.** *[47th BCS 2025-09-19]*  
+   (a) To a Skylark  
+   (b) Ode to the West Wind  
+   (c) Adonais  
+   (d) The Cloud
+
+   answer: a — To a Skylark  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (a) To a Skylark।** বিখ্যাত পঙ্‌ক্তিটি P. B. Shelley-র ‘To a Skylark’ কবিতার অংশ।
+
+   </blockquote>
+   </details>
+
+10. **‘Good fences make good neighbors.’ The line was written by.** *[47th BCS 2025-09-19]*  
+    (a) Robert Graves  
+    (b) Robert Frost  
+    (c) Ezra Pound  
+    (d) Carl Sandburg
+
+    answer: b — Robert Frost  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) the essential irrationality of man।** S.T. Coleridge-এর *The Rime of the Ancient Mariner*-এ নাবিক বিনা কারণে শুভ-লক্ষণ Albatross পাখিটিকে হত্যা করে; এই অযাচিত, অযৌক্তিক কাজই মানুষের সহজাত অযৌক্তিকতার প্রতীক, যার ফল হিসেবে নেমে আসে ভয়াবহ দুর্দশা।
+    **সঠিক উত্তর: (b) Robert Frost।** বিখ্যাত পঙ্‌ক্তিটি আমেরিকান কবি Robert Frost-এর ‘Mending Wall’ কবিতার।
 
     </blockquote>
     </details>
 
-11. **“Rubiyat of Khayyam” is attributed to-** *[49th BCS 2025-10-10]*  
-    (a) Edward FitzGerald  
-    (b) Scott Fitzgerald  
-    (c) Thomas Fitzgerald  
-    (d) William Fitzgerald
+11. **‘Knowledge comes, but wisdom lingers.’ This quote is extracted from Tennyson’s poem titled.** *[47th BCS 2025-09-19]*  
+    (a) Morte d’ Arthur  
+    (b) The Lotos-Eaters  
+    (c) Tithonus  
+    (d) Locksley Hall
 
-    answer: a — Edward FitzGerald  
+    answer: d — Locksley Hall  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) Edward FitzGerald।** পারস্য কবি ওমর খৈয়ামের রুবাইয়াতের বিখ্যাত ইংরেজি অনুবাদ ‘The Rubáiyát of Omar Khayyám’ (১৮৫৯) করেন ইংরেজ কবি-অনুবাদক Edward FitzGerald; তাঁর অনুবাদের মাধ্যমেই খৈয়াম পাশ্চাত্যে সুপরিচিত হন।
-
-    কেন বাকিগুলো নয়: Scott Fitzgerald (F. Scott Fitzgerald— ‘The Great Gatsby’-র ঔপন্যাসিক) ভিন্ন ব্যক্তি; Thomas ও William Fitzgerald এ প্রসঙ্গে অপ্রাসঙ্গিক।
+    **সঠিক উত্তর: (d) Locksley Hall।** পঙ্‌ক্তিটি Alfred Tennyson-এর ‘Locksley Hall’ কবিতার।
 
     </blockquote>
     </details>
 
-12. **John keats wrote ___** *[48th BCS 2025-07-18]*  
-    (a) Ode to the West Wind  
-    (b) Ode on a Grecian urn  
-    (c) Tinter Abbey  
-    (d) The Accient Mariner
+12. **‘It’s strange - but true; for truth is always strange; Stranger than fiction.’ This quote is taken from a poem of___.** *[47th BCS 2025-09-19]*  
+    (a) Mark Twain  
+    (b) Robert Herrick  
+    (c) Lord Byron  
+    (d) Franz Kafka
 
-    answer: b — Ode on a Grecian urn  
+    answer: c — Lord Byron  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) Ode on a Grecian Urn।** রোমান্টিক কবি John Keats-এর বিখ্যাত ‘Ode on a Grecian Urn’; এতেই আছে বিখ্যাত পঙ্‌ক্তি “Beauty is truth, truth beauty”। কেন বাকিগুলো নয়: ‘Ode to the West Wind’ Shelley-র, ‘Tintern Abbey’ Wordsworth-এর, ‘The Ancient Mariner’ Coleridge-এর।
+    **সঠিক উত্তর: (c) Lord Byron।** বিখ্যাত পঙ্‌ক্তিটি Lord Byron-এর মহাকাব্যিক ব্যঙ্গকবিতা ‘Don Juan’-এর।
 
     </blockquote>
     </details>
 
-13. **Who composed ‘Paradise Lost’?** *[48th BCS 2025-07-18]*  
-    (a) John Donne  
-    (b) John Keats  
-    (c) John Dryden  
-    (d) John Milton
+## Novel & Fiction (9)
 
-    answer: d — John Milton  
+13. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
+    (a) pride  
+    (b) lies  
+    (c) peace & wisdom  
+    (d) silly rules
+
+    answer: c — peace & wisdom  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) John Milton।** ‘Paradise Lost’ (১৬৬৭) John Milton রচিত ইংরেজি সাহিত্যের শ্রেষ্ঠ মহাকাব্যগুলোর একটি; এতে আদম-ইভের স্বর্গচ্যুতির কাহিনি বর্ণিত, মূল থিম ‘To justify the ways of God to men’। তাঁর অন্য রচনা— Paradise Regained, Samson Agonistes, Areopagitica।
+    **সঠিক উত্তর: (c) peace & wisdom।** Jonathan Swift-এর ব্যঙ্গাত্মক উপন্যাস *Gulliver’s Travels*-এর প্রথম যাত্রায় লিলিপুটদের মধ্যে ফুটে উঠেছে মিথ্যা গর্ব (pride), মিথ্যাচার (lies) ও অযৌক্তিক রীতিনীতি (silly rules) — অর্থাৎ Swift তাদের সমাজের প্রহসন করেছেন। কিন্তু ‘শান্তি ও প্রজ্ঞা’ (peace & wisdom) তিনি দেখাননি; বরং এর অনুপস্থিতিই ব্যঙ্গের লক্ষ্য। তাই এটিই ব্যতিক্রম।
 
     </blockquote>
     </details>
 
-## Drama (4)
+14. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
+    (a) Jane Eyre  
+    (b) Emma  
+    (c) Wuthering Heights  
+    (d) Persuasion
 
-14. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+    answer: c — Wuthering Heights  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Wuthering Heights।** Emily Brontë রচিত *Wuthering Heights* প্রেম, ঘৃণা, হিংসা ও প্রতিশোধের এক তীব্র, ধ্বংসাত্মক আখ্যান, যা Catherine ও Heathcliff-কে ঘিরে দুই প্রজন্ম ধরে চলে। *Jane Eyre* (Charlotte Brontë) এবং *Emma*, *Persuasion* (Jane Austen) ভিন্ন ধরনের উপন্যাস।
+
+    </blockquote>
+    </details>
+
+15. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
+    (a) Shadow of the Moon by MM Kaye  
+    (b) Bhowani Junction by John Masters  
+    (c) Kim by Rudyard Kipling  
+    (d) A Passage to India by EM Forster
+
+    answer: d — A Passage to India by EM Forster  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) A Passage to India by EM Forster।** E.M. Forster-এর *A Passage to India* ঔপনিবেশিক ভারতে বর্ণবৈষম্য, ক্ষমতার দমননীতি এবং প্রাচ্য-পাশ্চাত্যের মধ্যে দুস্তর ব্যবধানকে ফুটিয়ে তোলে — Dr. Aziz ও Fielding-এর বন্ধুত্বের ব্যর্থতায় “পূর্ব-পশ্চিমের মিলন সহজ নয়” বার্তাটি স্পষ্ট। প্রধান চরিত্র — Dr. Aziz, Fielding, Mrs. Moore, Adela Quested।
+
+    </blockquote>
+    </details>
+
+16. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
+    (a) Ellise Bellet  
+    (b) Ellis Belle  
+    (c) Ellis Bell  
+    (d) Una Elis
+
+    answer: c — Ellis Bell  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Ellis Bell।** ‘Wuthering Heights’ (১৮৪৭) উপন্যাসের লেখক Emily Brontë, যিনি ‘Ellis Bell’ পুরুষালি ছদ্মনামে লিখতেন। ঊনবিংশ শতকের ব্রিটেনে নারী-লেখকদের প্রতি সামাজিক বাধা এড়াতে ব্রন্টি তিন বোন পুরুষ ছদ্মনাম নেন— Charlotte = Currer Bell, Emily = Ellis Bell, Anne = Acton Bell।
+
+    কেন বাকিগুলো নয়: Ellise Bellet, Ellis Belle ও Una Elis— কোনোটিই Emily Brontë-এর প্রকৃত ছদ্মনাম নয়।
+
+    </blockquote>
+    </details>
+
+17. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
+    (a) Robinson Crusoe  
+    (b) A Doll’s House  
+    (c) Vanity Fair  
+    (d) Gulliver’s Travels
+
+    answer: d — Gulliver’s Travels  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Gulliver’s Travels।** উক্তিটি Jonathan Swift-এর ব্যঙ্গ-উপন্যাস ‘Gulliver’s Travels’ (১৭২৬)-এর দ্বিতীয় পর্ব ‘A Voyage to Brobdingnag’-এ ব্রবডিংনাগের রাজা গালিভারের কাছে ইংরেজ জাতির বর্ণনা শুনে মন্তব্যটি করেন— এটি তৎকালীন ইউরোপীয় সমাজ ও রাজনীতির প্রতি সুইফটের তীব্র ব্যঙ্গ।
+
+    কেন বাকিগুলো নয়: ‘Robinson Crusoe’ (Daniel Defoe), ‘A Doll’s House’ (Ibsen-এর নাটক) ও ‘Vanity Fair’ (Thackeray)— এই উক্তির উৎস নয়।
+
+    </blockquote>
+    </details>
+
+18. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
+    (a) poet  
+    (b) playwright  
+    (c) politician  
+    (d) novelist
+
+    answer: d — novelist  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) novelist।** চার্লস ডিকেন্স ঊনবিংশ শতকের বিখ্যাত ইংরেজ ঔপন্যাসিক, যিনি সামাজিক বৈষম্য ও দারিদ্র্যকে উপন্যাসে তুলে ধরেন। বিখ্যাত উপন্যাস— Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।
+
+    </blockquote>
+    </details>
+
+19. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
+    (a) William Shakespeare  
+    (b) William Wordsworth  
+    (c) William Golding  
+    (d) T.S. Eliot
+
+    answer: c — William Golding  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) William Golding।** ‘Lord of the Flies’ (১৯৫৪) William Golding রচিত একটি রূপকধর্মী (allegorical) উপন্যাস, যেখানে একদল শিশু নির্জন দ্বীপে আটকা পড়ে মানব-প্রকৃতির আদিম হিংস্রতা প্রকাশ করে। Golding ১৯৮৩ সালে সাহিত্যে নোবেল পান।
+
+    </blockquote>
+    </details>
+
+20. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
+    (a) E. M. Forster  
+    (b) Virginia Woolf  
+    (c) Aldous Leonard Huxley  
+    (d) Graham Greene
+
+    answer: c — Aldous Leonard Huxley  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Aldous Huxley।** ডিস্টোপীয়/ভবিষ্যৎ-কল্পনানির্ভর উপন্যাস ‘Brave New World’ (১৯৩২) রচনা করেন Aldous Huxley।
+
+    </blockquote>
+    </details>
+
+21. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
+    (a) Joseph Conrad  
+    (b) Doris Lessing  
+    (c) John Osborne  
+    (d) Thomas Hardy
+
+    answer: a — Joseph Conrad  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Joseph Conrad।** ঔপনিবেশিক আফ্রিকার পটভূমিতে লেখা নভেলা ‘Heart of Darkness’ (১৮৯৯) রচনা করেন Joseph Conrad।
+
+    </blockquote>
+    </details>
+
+## Drama (9)
+
+22. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
     (a) Pygmalion  
     (b) The Skin Game  
     (c) Waiting for Godot  
@@ -261,7 +397,7 @@
     </blockquote>
     </details>
 
-15. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+23. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
     (a) Oliver  
     (b) Orlando  
     (c) Jaques  
@@ -278,7 +414,7 @@
     </blockquote>
     </details>
 
-16. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+24. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
     (a) Christopher Marlowe  
     (b) Thomas Kyd  
     (c) William Haughton  
@@ -297,7 +433,7 @@
     </blockquote>
     </details>
 
-17. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
+25. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
     (a) a comedy  
     (b) a tragedy  
     (c) a historical novel  
@@ -314,9 +450,94 @@
     </blockquote>
     </details>
 
-## Literary Movement & Criticism (2)
+26. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
+    (a) G. B. Shaw  
+    (b) Oscar Wilde  
+    (c) J. M. Synge  
+    (d) John Galsworthy
 
-18. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+    answer: c — J. M. Synge  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) J. M. Synge।** আইরিশ নাট্যকার J. M. Synge-এর বিখ্যাত এক-অঙ্কের ট্র্যাজেডি ‘Riders to the Sea’ (১৯০৪), সমুদ্র-নির্ভর আইরিশ জেলেজীবনের বিয়োগান্ত চিত্র।
+
+    </blockquote>
+    </details>
+
+27. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
+    (a) Macbeth  
+    (b) King Lear  
+    (c) Measure for Measure  
+    (d) Hamlet
+
+    answer: d — Hamlet  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Hamlet।** উক্তিটি Shakespeare-এর ‘Hamlet’ নাটকে Polonius তার পুত্র Laertes-কে উপদেশ দিতে গিয়ে বলেন।
+
+    </blockquote>
+    </details>
+
+28. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
+    (a) Julius Caesar  
+    (b) Romeo and Juliet  
+    (c) The Tempest  
+    (d) Twelfth Night
+
+    answer: a — Julius Caesar  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) Julius Caesar।** উক্তিটি Shakespeare-এর ‘Julius Caesar’ নাটকে Caesar-এর মুখে বলা।
+
+    </blockquote>
+    </details>
+
+29. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
+    (a) Christopher Marlowe  
+    (b) Henrick Ibsen  
+    (c) John Milton  
+    (d) Arthur Miller
+
+    answer: c — John Milton  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) John Milton।** গ্রিক ট্র্যাজেডির আদলে লেখা নাট্যকাব্য ‘Samson Agonistes’ (১৬৭১) রচনা করেন John Milton।
+
+    </blockquote>
+    </details>
+
+30. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
+    (a) Jean Genet  
+    (b) Samuel Beckett  
+    (c) Harold Pinter  
+    (d) Tom Stoppard
+
+    answer: b — Samuel Beckett  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Samuel Beckett।** অ্যাবসার্ড নাটকের বিখ্যাত উদাহরণ ‘Waiting for Godot’ (১৯৫৩) রচনা করেন Samuel Beckett।
+
+    </blockquote>
+    </details>
+
+## Literary Movement & Criticism (3)
+
+31. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
     (a) Ordinary life  
     (b) Everyday language  
     (c) Expression of feelings rather than action or plot  
@@ -333,7 +554,7 @@
     </blockquote>
     </details>
 
-19. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+32. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
     (a) Coleridge  
     (b) William Wordsworth  
     (c) TS Eliot  
@@ -350,9 +571,26 @@
     </blockquote>
     </details>
 
-## Prose (2)
+33. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
+    (a) George Orwell  
+    (b) Aldous Leonard Huxley  
+    (c) T. S. Eliot  
+    (d) Francis Bacon
 
-20. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+    answer: c — T. S. Eliot  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) T. S. Eliot।** আধুনিক সাহিত্য-সমালোচনার মাইলফলক প্রবন্ধ ‘Tradition and the Individual Talent’ (১৯১৯) রচনা করেন T. S. Eliot।
+
+    </blockquote>
+    </details>
+
+## Prose (3)
+
+34. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
     (a) Holy Living and Holy Dying  
     (b) Areopagitica  
     (c) Religio Medici  
@@ -369,7 +607,7 @@
     </blockquote>
     </details>
 
-21. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+35. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
     (a) Claire Clairmont  
     (b) Marry Wollstonecraft  
     (c) Mary Wollstonecraft Godwin  
@@ -384,6 +622,23 @@
     **সঠিক উত্তর: (b) Marry Wollstonecraft।** নারীবাদী দর্শনের অন্যতম ভিত্তিগ্রন্থ ‘A Vindication of the Rights of Woman’ (১৭৯২) রচনা করেন Mary Wollstonecraft (অপশনে বানান ‘Marry’ ভুলভাবে ছাপা হয়েছে)। এতে তিনি নারীশিক্ষা ও সমান অধিকারের পক্ষে যুক্তি দেন।
 
     কেন বাকিগুলো নয়: ‘Mary Wollstonecraft Godwin’ ও ‘Mary Shelley’ আসলে তাঁর কন্যা (‘Frankenstein’-এর লেখিকা); Claire Clairmont ছিলেন Mary Shelley-র সৎবোন— কেউই এই গ্রন্থের লেখক নন।
+
+    </blockquote>
+    </details>
+
+36. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
+    (a) Francis Bacon  
+    (b) George Orwell  
+    (c) Joseph Addison  
+    (d) Charles Lamb
+
+    answer: b — George Orwell  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) George Orwell।** আত্মজীবনীমূলক ও রাজনৈতিক প্রবন্ধ ‘Shooting an Elephant’ (১৯৩৬) রচনা করেন George Orwell, যেখানে ঔপনিবেশিকতার নৈতিক দ্বন্দ্ব উঠে এসেছে।
 
     </blockquote>
     </details>
