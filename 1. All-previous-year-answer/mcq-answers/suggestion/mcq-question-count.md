@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 671 |
-| english-language | 628 |
-| international-affairs | 569 |
-| bangla-sahitya | 470 |
-| math | 441 |
-| general-science | 402 |
-| bangla-bhasha | 351 |
-| computer-ict | 196 |
+| bangladesh-affairs | 691 |
+| english-language | 648 |
+| international-affairs | 589 |
+| bangla-sahitya | 481 |
+| math | 451 |
+| general-science | 411 |
+| bangla-bhasha | 360 |
+| computer-ict | 197 |
 | mental-ability | 194 |
 | english-literature | 186 |
 | geography-environment | 149 |
 | ethics-governance | 125 |
 
-**Total: 4382**
+**Total: 4482**
 
 ---
 
@@ -54,8 +54,16 @@
 | 23rd BCS (2001-03-23) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (Q15 ছবি-স্টেম সংশোধন + কয়েকটি সময়সাপেক্ষ/বিতর্কিতসহ) |
 | 22nd BCS (2001-02-02) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী), ১০০ প্রশ্ন (৭টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + ২টি ত্রুটিপূর্ণ + ছবি-স্টেম ও RC প্যাসেজসহ) |
 | 21st BCS (1999-12-24) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (৫টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + analogy ও ২টি RC প্যাসেজসহ) |
+| 20th BCS (1998-12-11) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (৩টি ব্ল্যাঙ্ক সমাধান + analogy ও RC প্যাসেজসহ) |
 
-**পরবর্তী:** 20th BCS → 19th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 19th BCS → 18th BCS → ... → 10th BCS (একই লুপে)।
+
+### ২০তমে নোট
+- **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** bangladesh-affairs 20, english-language 20, international-affairs 20, bangla-sahitya 11, math 10, bangla-bhasha 9, general-science 9, computer-ict 1।
+- **৩টি ব্ল্যাঙ্ক সমাধান:** Q19 কাক ভূষণ্ডি → দীর্ঘায়ু ব্যক্তি (উৎসের ব্যাখ্যায় আছে), Q49 সংরক্ষিত মহিলা আসন → ৩০ (সময়সাপেক্ষ, এখন ৫০), Q58 বীরউত্তম → ৬৮ জন (সময়সাপেক্ষ)।
+- **English analogy (Q21-24):** EXCITE:CALM, DELAY:EXPEDITE, ANARCHY:GOVERNMENT, VACCINE:PREVENT।
+- **RC প্যাসেজ (Q37-40, rumours):** কপিরাইটেড ইংরেজি প্যাসেজ হুবহু তোলা হয়নি।
+- ছবি-স্টেম ৭টি থাকলেও সবগুলোর টেক্সট স্টেম DOM-এ ছিল; answer-key active লেবেল থেকে যাচাই (stray-B নেই)।
 
 ### ২১তমে নোট
 - **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** bangladesh-affairs 19, international-affairs 20, english-language 20, bangla-sahitya 11, bangla-bhasha 10, math 10, general-science 9, computer-ict 1।
