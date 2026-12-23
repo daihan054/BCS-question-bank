@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 55 questions
+**Table of Contents** — 5 subtopics · 70 questions
 
-- [Poetry (18)](#poetry-18)
-- [Novel & Fiction (15)](#novel--fiction-15)
-- [Drama (12)](#drama-12)
+- [Poetry (23)](#poetry-23)
+- [Novel & Fiction (18)](#novel--fiction-18)
+- [Drama (18)](#drama-18)
+- [Prose (6)](#prose-6)
 - [Literary Movement & Criticism (5)](#literary-movement--criticism-5)
-- [Prose (5)](#prose-5)
 
 <!-- TOC END -->
 
 ---
 
-## Poetry (18)
+## Poetry (23)
 
 1. **In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era’s aggressive spirit?** *[50th BCS 2026-01-30]*  
    (a) Scholar Gipsy  
@@ -321,9 +321,94 @@
     </blockquote>
     </details>
 
-## Novel & Fiction (15)
+19. **Alexander Pope’s ‘Essay on Man’ is a-** *[44th BCS 2022-05-27]*  
+    (a) novel  
+    (b) treatise  
+    (c) short story  
+    (d) poem
 
-19. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
+    answer: d — poem  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) poem।** আলেকজান্ডার পোপের ‘Essay on Man’ একটি দার্শনিক কবিতা (heroic couplet-এ রচিত)।
+
+    </blockquote>
+    </details>
+
+20. **“All changed, changed utterly: A terrible beauty is born.” This extract is taken from W.B. Yeats poem titled-** *[44th BCS 2022-05-27]*  
+    (a) No second Troy  
+    (b) Easter 1916  
+    (c) The Second Coming  
+    (d) The Wild Swans at Coole
+
+    answer: b — Easter 1916  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) Easter 1916।** ডব্লিউ. বি. ইয়েটসের ‘Easter 1916’ কবিতার বিখ্যাত পঙ্‌ক্তি এটি, যা আয়ারল্যান্ডের ইস্টার অভ্যুত্থান নিয়ে লেখা।
+
+    </blockquote>
+    </details>
+
+21. **‘He prayeth best, who loveth best.’ Who said it?** *[44th BCS 2022-05-27]*  
+    (a) John Milton  
+    (b) John Donne  
+    (c) Lord Byron  
+    (d) S.T. Coleridge
+
+    answer: d — S.T. Coleridge  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) S.T. Coleridge।** পঙ্‌ক্তিটি এস. টি. কোলরিজের ‘The Rime of the Ancient Mariner’ কবিতার।
+
+    </blockquote>
+    </details>
+
+22. **‘Paradise Lost’ attempted to-** *[44th BCS 2022-05-27]*  
+    (a) justify the ways of man to God.  
+    (b) show that Satan and God have equal power.  
+    (c) justify the ways of God to man.  
+    (d) explain why both good and evil are necessary.
+
+    answer: c — justify the ways of God to man.  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) justify the ways of God to man.** জন মিল্টন তাঁর মহাকাব্য ‘Paradise Lost’-এ ঘোষণা করেন লক্ষ্য— ‘to justify the ways of God to men’।
+
+    </blockquote>
+    </details>
+
+23. **“Oh, lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed!” The extract is taken from P.B. Shelley’s poem-** *[44th BCS 2022-05-27]*  
+    (a) The Cloud  
+    (b) To a Skylark  
+    (c) Ode to the West Wind  
+    (d) Adonais
+
+    answer: c — Ode to the West Wind  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Ode to the West Wind।** পঙ্‌ক্তিটি পি. বি. শেলির ‘Ode to the West Wind’ কবিতার।
+
+    </blockquote>
+    </details>
+
+## Novel & Fiction (18)
+
+24. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
     (a) pride  
     (b) lies  
     (c) peace & wisdom  
@@ -340,7 +425,7 @@
     </blockquote>
     </details>
 
-20. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
+25. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
     (a) Jane Eyre  
     (b) Emma  
     (c) Wuthering Heights  
@@ -357,7 +442,7 @@
     </blockquote>
     </details>
 
-21. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
+26. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
     (a) Shadow of the Moon by MM Kaye  
     (b) Bhowani Junction by John Masters  
     (c) Kim by Rudyard Kipling  
@@ -374,7 +459,7 @@
     </blockquote>
     </details>
 
-22. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
+27. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
     (a) Ellise Bellet  
     (b) Ellis Belle  
     (c) Ellis Bell  
@@ -393,7 +478,7 @@
     </blockquote>
     </details>
 
-23. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
+28. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
     (a) Robinson Crusoe  
     (b) A Doll’s House  
     (c) Vanity Fair  
@@ -412,7 +497,7 @@
     </blockquote>
     </details>
 
-24. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
+29. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
     (a) poet  
     (b) playwright  
     (c) politician  
@@ -429,7 +514,7 @@
     </blockquote>
     </details>
 
-25. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
+30. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
     (a) William Shakespeare  
     (b) William Wordsworth  
     (c) William Golding  
@@ -446,7 +531,7 @@
     </blockquote>
     </details>
 
-26. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
+31. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
     (a) E. M. Forster  
     (b) Virginia Woolf  
     (c) Aldous Leonard Huxley  
@@ -463,7 +548,7 @@
     </blockquote>
     </details>
 
-27. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
+32. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
     (a) Joseph Conrad  
     (b) Doris Lessing  
     (c) John Osborne  
@@ -480,7 +565,7 @@
     </blockquote>
     </details>
 
-28. **The two cities in A Tale of Two Cities are -** *[46th BCS 2024-04-26]*  
+33. **The two cities in A Tale of Two Cities are -** *[46th BCS 2024-04-26]*  
     (a) London and Manchester  
     (b) London and Paris  
     (c) Paris and New York  
@@ -497,7 +582,7 @@
     </blockquote>
     </details>
 
-29. **The author of A Farewell to Arms is -** *[46th BCS 2024-04-26]*  
+34. **The author of A Farewell to Arms is -** *[46th BCS 2024-04-26]*  
     (a) Somerset Maugham  
     (b) Ernest Hemingway  
     (c) D.H. Lawrence  
@@ -514,7 +599,7 @@
     </blockquote>
     </details>
 
-30. **Which novel is written by an Indian novelist?** *[46th BCS 2024-04-26]*  
+35. **Which novel is written by an Indian novelist?** *[46th BCS 2024-04-26]*  
     (a) The Ministry of Utmost Happiness  
     (b) The Return of the Native  
     (c) Things Fall Apart  
@@ -531,7 +616,7 @@
     </blockquote>
     </details>
 
-31. **Which of the following novels was written by George Orwell?** *[45th BCS 2023-05-19]*  
+36. **Which of the following novels was written by George Orwell?** *[45th BCS 2023-05-19]*  
     (a) 1984  
     (b) Brave New World  
     (c) A clockwork Orange  
@@ -548,7 +633,7 @@
     </blockquote>
     </details>
 
-32. **The character, Elizabeth Bennett, appears in the novel––** *[45th BCS 2023-05-19]*  
+37. **The character, Elizabeth Bennett, appears in the novel––** *[45th BCS 2023-05-19]*  
     (a) Pride and Prejudice  
     (b) Tess of the D’Urbervilles  
     (c) Wuthering Heights  
@@ -565,7 +650,7 @@
     </blockquote>
     </details>
 
-33. **Clym Yeobringht is the protagonist of the novel––** *[45th BCS 2023-05-19]*  
+38. **Clym Yeobringht is the protagonist of the novel––** *[45th BCS 2023-05-19]*  
     (a) David Copperfield  
     (b) Adam Bede  
     (c) A passage of India  
@@ -582,9 +667,60 @@
     </blockquote>
     </details>
 
-## Drama (12)
+39. **Who wrote the picaresque novel titled ‘Tom Jones’?** *[44th BCS 2022-05-27]*  
+    (a) Samuel Richardson  
+    (b) Horace Walpole  
+    (c) Henry Fielding  
+    (d) Laurence Sterne
 
-34. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+    answer: c — Henry Fielding  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) Henry Fielding।** picaresque উপন্যাস ‘Tom Jones’ রচনা করেন হেনরি ফিল্ডিং।
+
+    </blockquote>
+    </details>
+
+40. **The story of ‘Moby Dick’ centres on-** *[44th BCS 2022-05-27]*  
+    (a) a mermaid  
+    (b) a whale  
+    (c) a crocodile  
+    (d) a shark
+
+    answer: b — a whale  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) a whale।** হারমান মেলভিলের ‘Moby Dick’ উপন্যাসের কেন্দ্রে রয়েছে একটি বিশাল সাদা তিমি (whale)।
+
+    </blockquote>
+    </details>
+
+41. **Who wrote the short story ‘The Ant and the Grasshopper’?** *[44th BCS 2022-05-27]*  
+    (a) Guy de Maupassant  
+    (b) W. Somerest Maugham  
+    (c) J.K. Rawlings  
+    (d) O’Henry
+
+    answer: b — W. Somerest Maugham  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) W. Somerest Maugham।** ছোটগল্প ‘The Ant and the Grasshopper’ রচনা করেন ডব্লিউ. সমারসেট মম।
+
+    </blockquote>
+    </details>
+
+## Drama (18)
+
+42. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
     (a) Pygmalion  
     (b) The Skin Game  
     (c) Waiting for Godot  
@@ -601,7 +737,7 @@
     </blockquote>
     </details>
 
-35. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+43. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
     (a) Oliver  
     (b) Orlando  
     (c) Jaques  
@@ -618,7 +754,7 @@
     </blockquote>
     </details>
 
-36. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+44. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
     (a) Christopher Marlowe  
     (b) Thomas Kyd  
     (c) William Haughton  
@@ -637,7 +773,7 @@
     </blockquote>
     </details>
 
-37. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
+45. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
     (a) a comedy  
     (b) a tragedy  
     (c) a historical novel  
@@ -654,7 +790,7 @@
     </blockquote>
     </details>
 
-38. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
+46. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
     (a) G. B. Shaw  
     (b) Oscar Wilde  
     (c) J. M. Synge  
@@ -671,7 +807,7 @@
     </blockquote>
     </details>
 
-39. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
+47. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
     (a) Macbeth  
     (b) King Lear  
     (c) Measure for Measure  
@@ -688,7 +824,7 @@
     </blockquote>
     </details>
 
-40. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
+48. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
     (a) Julius Caesar  
     (b) Romeo and Juliet  
     (c) The Tempest  
@@ -705,7 +841,7 @@
     </blockquote>
     </details>
 
-41. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
+49. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
     (a) Christopher Marlowe  
     (b) Henrick Ibsen  
     (c) John Milton  
@@ -722,7 +858,7 @@
     </blockquote>
     </details>
 
-42. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
+50. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
     (a) Jean Genet  
     (b) Samuel Beckett  
     (c) Harold Pinter  
@@ -739,7 +875,7 @@
     </blockquote>
     </details>
 
-43. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
+51. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
     (a) Hamlet  
     (b) Macbeth  
     (c) Othello  
@@ -756,7 +892,7 @@
     </blockquote>
     </details>
 
-44. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
+52. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
     (a) Horatio  
     (b) Hamlet  
     (c) King Lear  
@@ -773,7 +909,7 @@
     </blockquote>
     </details>
 
-45. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
+53. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
     (a) Macbeth  
     (b) Othello  
     (c) Hamlet  
@@ -790,96 +926,111 @@
     </blockquote>
     </details>
 
-## Literary Movement & Criticism (5)
+54. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
+    (a) Julias Caesar  
+    (b) Macbeth  
+    (c) Comedy of Errors  
+    (d) As you Like it
 
-46. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
-    (a) Ordinary life  
-    (b) Everyday language  
-    (c) Expression of feelings rather than action or plot  
-    (d) Inane and gaudy phraseology
-
-    answer: d — Inane and gaudy phraseology  
+    answer: d — As you Like it  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) Inane and gaudy phraseology।** Romantic কবিতা সাধারণ জীবন, প্রাত্যহিক ভাষা ও ব্যক্তিগত অনুভূতির প্রকাশকে গুরুত্ব দেয় (বিশেষত Wordsworth)। ফাঁপা, অতিঅলংকারপূর্ণ ভাষা (inane and gaudy phraseology) তারা পরিহার করেছেন — এটি Romantic-দের বৈশিষ্ট্য নয়, বরং অষ্টাদশ শতকের কৃত্রিম কাব্যভাষার দোষ।
+    **সঠিক উত্তর: (d) As you Like it।** বিখ্যাত পঙ্‌ক্তি ‘Sweet are the uses of adversity’ শেক্সপিয়রের কমেডি ‘As You Like It’-এর সংলাপ।
 
     </blockquote>
     </details>
 
-47. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
-    (a) Coleridge  
-    (b) William Wordsworth  
-    (c) TS Eliot  
-    (d) IA Richards
+55. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
+    (a) Lady Macbeth  
+    (b) Banquo  
+    (c) Duncan  
+    (d) Macbeth
 
-    answer: b — William Wordsworth  
+    answer: d — Macbeth  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) William Wordsworth।** বিখ্যাত উক্তিটি Wordsworth তাঁর *Preface to Lyrical Ballads* (১৮০০)-এ করেন, যেখানে তিনি কবিতাকে “the spontaneous overflow of powerful feelings… recollected in tranquillity” বলে সংজ্ঞায়িত করেন — এটি Romantic কাব্যতত্ত্বের ভিত্তি।
+    **সঠিক উত্তর: (d) Macbeth।** এই বিখ্যাত সংলাপ শেক্সপিয়রের ট্র্যাজেডি ‘Macbeth’-এ স্বয়ং ম্যাকবেথ উচ্চারণ করেন (স্ত্রীর মৃত্যুসংবাদের পর)।
 
     </blockquote>
     </details>
 
-48. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
-    (a) George Orwell  
-    (b) Aldous Leonard Huxley  
-    (c) T. S. Eliot  
+56. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
+    (a) Harold Pinter  
+    (b) G.B. Shaw  
+    (c) T.S. Eliot  
+    (d) Samuel Beckett
+
+    answer: c — T.S. Eliot  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) T.S. Eliot।** কাব্যনাটক ‘Murder in the Cathedral’ রচনা করেন টি. এস. এলিয়ট (আর্চবিশপ টমাস বেকেটের হত্যা নিয়ে)।
+
+    </blockquote>
+    </details>
+
+57. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
+    (a) John Dryden  
+    (b) William Congreve  
+    (c) John Bunyan  
     (d) Francis Bacon
 
-    answer: c — T. S. Eliot  
+    answer: a — John Dryden  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) T. S. Eliot।** আধুনিক সাহিত্য-সমালোচনার মাইলফলক প্রবন্ধ ‘Tradition and the Individual Talent’ (১৯১৯) রচনা করেন T. S. Eliot।
+    **সঠিক উত্তর: (a) John Dryden।** ‘All for Love’ নাটকটি জন ড্রাইডেনের লেখা (অ্যান্টনি-ক্লিওপেট্রা কাহিনি অবলম্বনে)।
 
     </blockquote>
     </details>
 
-49. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
-    (a) French revolution  
-    (b) Industrial Revolution  
-    (c) Russian Revolution  
-    (d) Hundred Year’s War
+58. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
+    (a) The Tempest  
+    (b) Hamlet  
+    (c) Macbeth  
+    (d) Othello
 
-    answer: a — French revolution  
+    answer: a — The Tempest  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) French Revolution।** ১৭৮৯ সালের ফরাসি বিপ্লবের স্বাধীনতা-সাম্য-মৈত্রীর আদর্শ ইংরেজি রোমান্টিক যুগের (Wordsworth, Coleridge, Shelley প্রমুখ) সাহিত্যকে গভীরভাবে প্রভাবিত করে।
+    **সঠিক উত্তর: (a) The Tempest।** ক্যালিবান শেক্সপিয়রের ‘The Tempest’ নাটকের একটি গুরুত্বপূর্ণ (দানবীয়) চরিত্র।
 
     </blockquote>
     </details>
 
-50. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
-    (a) The Victorian Age  
-    (b) The Elizabethan Age  
-    (c) The Eighteen century  
-    (d) The Restoration period
+59. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
+    (a) a tragedy by William Shakespeare  
+    (b) a poem by Lord Byron  
+    (c) a play by Bernard Shaw  
+    (d) a novel by S.T. Coleridge
 
-    answer: b — The Elizabethan Age  
+    answer: c — a play by Bernard Shaw  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) The Elizabethan Age।** রানি প্রথম এলিজাবেথের শাসনকাল (১৫৫৮–১৬০৩)— শেক্সপিয়ার, মার্লো, স্পেন্সারের যুগ— ইংরেজি সাহিত্যের ‘স্বর্ণযুগ’ নামে পরিচিত।
+    **সঠিক উত্তর: (c) a play by Bernard Shaw।** ‘Caesar and Cleopatra’ জর্জ বার্নার্ড শ রচিত নাটক।
 
     </blockquote>
     </details>
 
-## Prose (5)
+## Prose (6)
 
-51. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+60. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
     (a) Holy Living and Holy Dying  
     (b) Areopagitica  
     (c) Religio Medici  
@@ -896,7 +1047,7 @@
     </blockquote>
     </details>
 
-52. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+61. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
     (a) Claire Clairmont  
     (b) Marry Wollstonecraft  
     (c) Mary Wollstonecraft Godwin  
@@ -915,7 +1066,7 @@
     </blockquote>
     </details>
 
-53. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
+62. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
     (a) Francis Bacon  
     (b) George Orwell  
     (c) Joseph Addison  
@@ -932,7 +1083,7 @@
     </blockquote>
     </details>
 
-54. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
+63. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
     (a) Samuel Johnson  
     (b) T.S. Eliot  
     (c) John Dryden  
@@ -949,7 +1100,7 @@
     </blockquote>
     </details>
 
-55. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
+64. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
     (a) Alexander Pope  
     (b) Jonathan Swift  
     (c) John Dryden  
@@ -962,6 +1113,110 @@
     <blockquote>
 
     **সঠিক উত্তর: (b) Jonathan Swift।** ‘Gulliver’s Travels’ ও ‘A Modest Proposal’-খ্যাত Jonathan Swift ইংরেজি সাহিত্যের সবচেয়ে বিখ্যাত ব্যঙ্গরচয়িতা (satirist)।
+
+    </blockquote>
+    </details>
+
+65. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
+    (a) essayist  
+    (b) dramatist  
+    (c) novelist  
+    (d) journalist
+
+    answer: a — essayist  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) essayist।** ফ্রান্সিস বেকন ইংরেজি সাহিত্যে প্রবন্ধের (essay) জনক হিসেবে বিখ্যাত প্রাবন্ধিক।
+
+    </blockquote>
+    </details>
+
+## Literary Movement & Criticism (5)
+
+66. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+    (a) Ordinary life  
+    (b) Everyday language  
+    (c) Expression of feelings rather than action or plot  
+    (d) Inane and gaudy phraseology
+
+    answer: d — Inane and gaudy phraseology  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Inane and gaudy phraseology।** Romantic কবিতা সাধারণ জীবন, প্রাত্যহিক ভাষা ও ব্যক্তিগত অনুভূতির প্রকাশকে গুরুত্ব দেয় (বিশেষত Wordsworth)। ফাঁপা, অতিঅলংকারপূর্ণ ভাষা (inane and gaudy phraseology) তারা পরিহার করেছেন — এটি Romantic-দের বৈশিষ্ট্য নয়, বরং অষ্টাদশ শতকের কৃত্রিম কাব্যভাষার দোষ।
+
+    </blockquote>
+    </details>
+
+67. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+    (a) Coleridge  
+    (b) William Wordsworth  
+    (c) TS Eliot  
+    (d) IA Richards
+
+    answer: b — William Wordsworth  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) William Wordsworth।** বিখ্যাত উক্তিটি Wordsworth তাঁর *Preface to Lyrical Ballads* (১৮০০)-এ করেন, যেখানে তিনি কবিতাকে “the spontaneous overflow of powerful feelings… recollected in tranquillity” বলে সংজ্ঞায়িত করেন — এটি Romantic কাব্যতত্ত্বের ভিত্তি।
+
+    </blockquote>
+    </details>
+
+68. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
+    (a) George Orwell  
+    (b) Aldous Leonard Huxley  
+    (c) T. S. Eliot  
+    (d) Francis Bacon
+
+    answer: c — T. S. Eliot  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) T. S. Eliot।** আধুনিক সাহিত্য-সমালোচনার মাইলফলক প্রবন্ধ ‘Tradition and the Individual Talent’ (১৯১৯) রচনা করেন T. S. Eliot।
+
+    </blockquote>
+    </details>
+
+69. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
+    (a) French revolution  
+    (b) Industrial Revolution  
+    (c) Russian Revolution  
+    (d) Hundred Year’s War
+
+    answer: a — French revolution  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) French Revolution।** ১৭৮৯ সালের ফরাসি বিপ্লবের স্বাধীনতা-সাম্য-মৈত্রীর আদর্শ ইংরেজি রোমান্টিক যুগের (Wordsworth, Coleridge, Shelley প্রমুখ) সাহিত্যকে গভীরভাবে প্রভাবিত করে।
+
+    </blockquote>
+    </details>
+
+70. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
+    (a) The Victorian Age  
+    (b) The Elizabethan Age  
+    (c) The Eighteen century  
+    (d) The Restoration period
+
+    answer: b — The Elizabethan Age  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) The Elizabethan Age।** রানি প্রথম এলিজাবেথের শাসনকাল (১৫৫৮–১৬০৩)— শেক্সপিয়ার, মার্লো, স্পেন্সারের যুগ— ইংরেজি সাহিত্যের ‘স্বর্ণযুগ’ নামে পরিচিত।
 
     </blockquote>
     </details>
