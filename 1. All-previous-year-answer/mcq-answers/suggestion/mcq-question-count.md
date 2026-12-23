@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 116 |
-| international-affairs | 101 |
-| english-language | 97 |
-| math | 76 |
-| bangla-bhasha | 76 |
-| bangla-sahitya | 64 |
-| general-science | 49 |
-| english-literature | 46 |
-| computer-ict | 45 |
-| mental-ability | 44 |
-| geography-environment | 34 |
-| ethics-governance | 34 |
+| bangladesh-affairs | 146 |
+| english-language | 123 |
+| international-affairs | 119 |
+| math | 91 |
+| bangla-bhasha | 91 |
+| bangla-sahitya | 84 |
+| general-science | 65 |
+| computer-ict | 60 |
+| mental-ability | 58 |
+| english-literature | 55 |
+| geography-environment | 46 |
+| ethics-governance | 44 |
 
-**Total: 782**
+**Total: 982**
 
 ---
 
@@ -28,8 +28,15 @@
 | 48th BCS (2025-07-18) | ✅ সম্পূর্ণ — স্পেশাল (হেলথ), ১০০ প্রশ্ন |
 | 47th BCS (2025-09-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General), ২০০ প্রশ্ন |
 | 46th BCS (2024-04-26) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড কপোতাক্ষ), ২০০ প্রশ্ন |
+| 45th BCS (2023-05-19) | ✅ সম্পূর্ণ — পূর্ণ প্রিলি (General, কোড মনপুরা), ২০০ প্রশ্ন |
 
-**পরবর্তী:** 45th BCS → 44th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 44th BCS → 43rd BCS → ... → 10th BCS (একই লুপে)।
+
+### ৪৫তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
+- **উৎসে উত্তর-কি অনুপস্থিত** (Q186, Q197): bangladesh— Q186 (সর্ববৃহৎ সৌরকেন্দ্র; জাতীয়ভাবে বৃহত্তম তিস্তা/গাইবান্ধা অপশনে নেই→নিকটতম ময়মনসিংহ); Q197 (GI পণ্য সংখ্যা সময়সাপেক্ষ, পরীক্ষার সময় ~১০-১১→C) → flawed/noted।
+- **english Q33** (correct spelt word): Pneumonia (B) ও Occasion (C) দুটিই শুদ্ধ বানান→বিতর্কিত; উৎসের উত্তর Pneumonia।
+- **geography Q90** (তিব্বত): প্রকৃতপক্ষে মালভূমি; অপশনে নেই→উৎসের উত্তর উপত্যকা (বিতর্কিত)।
+- চিত্রনির্ভর কয়েকটি (mental Q118/121/123/126/127): চিত্র/উক্তি উৎসে ছবি আকারে— কেবল উৎসনির্ধারিত উত্তর+ব্যাখ্যা দেওয়া।
 
 ### ৪৬তমে চিহ্নিত ত্রুটিপূর্ণ/বিতর্কিত প্রশ্ন
 - **international Q145** (জি৭৭ সদস্য): বাস্তবে ~১৩৪; অপশনে নেই, নিকটতম ১৩৫ (D) → flawed/noted।
