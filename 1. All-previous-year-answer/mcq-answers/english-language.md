@@ -1,125 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 19 questions
+**Table of Contents** — 7 subtopics · 34 questions
 
-- [Vocabulary (synonym, antonym, spelling, meaning) (6)](#vocabulary-synonym-antonym-spelling-meaning-6)
-- [Parts of Speech (5)](#parts-of-speech-5)
-- [Clause & Sentence Types (3)](#clause--sentence-types-3)
-- [Idioms, Phrases & Proverbs (2)](#idioms-phrases--proverbs-2)
-- [Preposition (1)](#preposition-1)
+- [Parts of Speech (12)](#parts-of-speech-12)
+- [Vocabulary (synonym, antonym, spelling, meaning) (9)](#vocabulary-synonym-antonym-spelling-meaning-9)
+- [Clause & Sentence Types (4)](#clause--sentence-types-4)
+- [Idioms, Phrases & Proverbs (4)](#idioms-phrases--proverbs-4)
+- [Preposition (2)](#preposition-2)
+- [Voice (2)](#voice-2)
 - [Narration (1)](#narration-1)
-- [Voice (1)](#voice-1)
 
 <!-- TOC END -->
 
 ---
 
-## Vocabulary (synonym, antonym, spelling, meaning) (6)
+## Parts of Speech (12)
 
-1. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
-   (a) shrewdness  
-   (b) dullness  
-   (c) discerning  
-   (d) astuteness
-
-   answer: b — dullness  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (b) dullness।** ‘percipience’ অর্থ তীক্ষ্ণ উপলব্ধি/বিচক্ষণতা (keen perception); এর বিপরীত ‘dullness’ (ভোঁতা বুদ্ধি)। বাকি তিনটি — shrewdness (চতুরতা), discerning (সূক্ষ্মদর্শী), astuteness (বিচক্ষণতা) — percipience-এর সমার্থক ঘেঁষা, বিপরীত নয়।
-
-   </blockquote>
-   </details>
-
-2. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
-   (a) diletante  
-   (b) homonym  
-   (c) cromulent  
-   (d) accubation
-
-   answer: a — diletante  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (a) diletante (ভুল বানান)।** শুদ্ধ বানান ‘dilettante’ (যার কোনো বিষয়ে ভাসা ভাসা অনুরাগ আছে)। বাকি তিনটি বানান শুদ্ধ — homonym (সমোচ্চারিত শব্দ), cromulent (গ্রহণযোগ্য), accubation (শায়িত ভঙ্গি)।
-
-   </blockquote>
-   </details>
-
-3. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
-   (a) terminal  
-   (b) aerodrome  
-   (c) hanger  
-   (d) hangar
-
-   answer: d — hangar  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) hangar।** বিমান রাখার বড় ভবনকে ‘hangar’ বলে। সতর্কতা: ‘hanger’ (c) মানে জামা টাঙানোর হুক — বানানভেদে অর্থ ভিন্ন। terminal = যাত্রী টার্মিনাল, aerodrome = বিমানক্ষেত্র।
-
-   </blockquote>
-   </details>
-
-4. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
-   (a) nocturnal  
-   (b) diurnal  
-   (c) cathemeral  
-   (d) twilit
-
-   answer: d — twilit  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) twilit।** ‘crepuscular’ অর্থ গোধূলি/ভোর-সন্ধ্যা সম্পর্কিত, তাই এর সমার্থক ‘twilit’ (twilight-related)। nocturnal = রাত্রিচর, diurnal = দিবাচর, cathemeral = দিন-রাত উভয় সময়ে সক্রিয়।
-
-   </blockquote>
-   </details>
-
-5. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
-   (a) Gazete  
-   (b) Gazzete  
-   (c) Gaggete  
-   (d) Gazette
-
-   answer: d — Gazette  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) Gazette।** শুদ্ধ বানান ‘Gazette’ — অর্থ সরকারি সংবাদপত্র/জার্নাল (noun), বা সরকারিভাবে প্রকাশ করা (verb)। বাকি তিনটি ভুল বানান।
-
-   </blockquote>
-   </details>
-
-6. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
-   (a) masculine  
-   (b) feminine  
-   (c) neuter  
-   (d) common
-
-   answer: d — common  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-   <blockquote>
-
-   **সঠিক উত্তর: (d) common।** ‘monarch’ রাজা বা রানি — পুরুষ/নারী উভয়কেই বোঝাতে পারে, তাই এটি common gender। (king = masculine, queen = feminine হলেও monarch নিরপেক্ষ।)
-
-   </blockquote>
-   </details>
-
-## Parts of Speech (5)
-
-7. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
+1. **Which functions both as a transitive and an intransitive verb?** *[50th BCS 2026-01-30]*  
    (a) sleep  
    (b) arrive  
    (c) break  
@@ -136,7 +32,7 @@
    </blockquote>
    </details>
 
-8. **Which one is a coordinating conjunction?** *[50th BCS 2026-01-30]*  
+2. **Which one is a coordinating conjunction?** *[50th BCS 2026-01-30]*  
    (a) since  
    (b) lest  
    (c) as  
@@ -153,7 +49,7 @@
    </blockquote>
    </details>
 
-9. **Identify the sentence where ‘up’ functions as a noun-** *[50th BCS 2026-01-30]*  
+3. **Identify the sentence where ‘up’ functions as a noun-** *[50th BCS 2026-01-30]*  
    (a) He turned the volume up  
    (b) Business confidence is on the up  
    (c) We live just up the road  
@@ -170,43 +66,337 @@
    </blockquote>
    </details>
 
-10. **You will need a variety of skills, including leadership, endurance etc. ‘In this sentence the word including’ is a -** *[50th BCS 2026-01-30]*  
-    (a) conjunction  
-    (b) gerund  
-    (c) participle  
-    (d) preposition
+4. **You will need a variety of skills, including leadership, endurance etc. ‘In this sentence the word including’ is a -** *[50th BCS 2026-01-30]*  
+   (a) conjunction  
+   (b) gerund  
+   (c) participle  
+   (d) preposition
 
-    answer: d — preposition  
+   answer: d — preposition  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) preposition।** ‘including + noun’ গঠনে ‘including’ উদাহরণ/অন্তর্ভুক্তি বোঝাতে preposition-এর মতো কাজ করে (দুটি clause যুক্ত করছে না বলে conjunction নয়; noun নয় বলে gerund নয়)।
+
+   </blockquote>
+   </details>
+
+5. **‘It is no good falling in love at first sight’. Here the word “falling” is a/an-** *[50th BCS 2026-01-30]*  
+   (a) participle  
+   (b) infinitive  
+   (c) gerund  
+   (d) verbal noun
+
+   answer: c — gerund  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (c) gerund।** ‘falling’ (verb + ing) এখানে noun-এর ভূমিকায় (কাজ/ধারণা) বসেছে, তাই gerund। participle হলে কোনো noun-কে modify করত (falling leaves); infinitive হলে ‘to fall’ হতো।
+
+   </blockquote>
+   </details>
+
+6. **‘They talked about going on a vacation’. Here ‘going’ is a/an-** *[49th BCS 2025-10-10]*  
+   (a) participle  
+   (b) infinitive  
+   (c) verbal noun  
+   (d) gerund
+
+   answer: d — gerund  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) gerund।** কোনো verb-এর সাথে -ing যুক্ত হয়ে যখন তা noun-এর কাজ করে এবং preposition-এর object হয়, তখন সেটি gerund। এখানে preposition ‘about’-এর object হিসেবে ‘going’ বসেছে, তাই এটি gerund।
+
+   মনে রাখুন: about/of/in/on প্রভৃতি preposition-এর পরে verb+ing সাধারণত gerund হয়; তবে এগুলো adverb হিসেবে কাজ করলে পরের verb+ing হয় present participle।
+
+   </blockquote>
+   </details>
+
+7. **Which gender is the noun ‘neighbour’?** *[49th BCS 2025-10-10]*  
+   (a) Masculin  
+   (b) Feminine  
+   (c) Neuter  
+   (d) Common
+
+   answer: d — Common  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) Common।** যে noun দিয়ে পুরুষ ও স্ত্রী উভয়কেই বোঝানো যায় তাকে Common Gender বলে। ‘neighbour’ (প্রতিবেশী) পুরুষ বা নারী— যে কেউ হতে পারে, তাই এটি Common Gender।
+
+   অনুরূপ উদাহরণ: student, friend, teacher, baby, parent।
+
+   </blockquote>
+   </details>
+
+8. **‘Someone sneezed loudly at the back of the hall.’ In this sentence the verb ‘sneezed’ is -** *[49th BCS 2025-10-10]*  
+   (a) causative  
+   (b) intransitive  
+   (c) transitive  
+   (d) factitive
+
+   answer: b — intransitive  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (b) intransitive।** যে verb-এর অর্থ পূর্ণ করতে object লাগে না, তাকে intransitive verb বলে। ‘sneezed’ (হাঁচি দেওয়া) ক্রিয়ার কোনো object নেই— বাক্যটি object ছাড়াই সম্পূর্ণ অর্থবহ, তাই এটি intransitive।
+
+   তুলনায় transitive verb-এর object লাগে (যেমন: He kicked the ball)।
+
+   </blockquote>
+   </details>
+
+9. **Identify the word that can be used as both singular and plural-** *[49th BCS 2025-10-10]*  
+   (a) light  
+   (b) shot  
+   (c) criterion  
+   (d) cannon
+
+   answer: d — cannon  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+   <blockquote>
+
+   **সঠিক উত্তর: (d) cannon।** ‘cannon’ (কামান) শব্দটি একবচন ও বহুবচন উভয় অর্থেই একই রূপে ব্যবহৃত হতে পারে— যেমন: The cannon was fired (একবচন); Five cannon were lined up (বহুবচন)।
+
+   কেন বাকিগুলো নয়: criterion-এর বহুবচন criteria; light ও shot-এর আলাদা বহুবচন রূপ (lights/shots) আছে।
+
+   </blockquote>
+   </details>
+
+10. **After lunch we went for a leisurely stroll Here ‘leisurely’ is a /an-** *[49th BCS 2025-10-10]*  
+    (a) adverb  
+    (b) adjective  
+    (c) noun  
+    (d) conjunction
+
+    answer: b — adjective  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) preposition।** ‘including + noun’ গঠনে ‘including’ উদাহরণ/অন্তর্ভুক্তি বোঝাতে preposition-এর মতো কাজ করে (দুটি clause যুক্ত করছে না বলে conjunction নয়; noun নয় বলে gerund নয়)।
+    **সঠিক উত্তর: (b) adjective।** এখানে ‘leisurely’ শব্দটি noun ‘stroll’ (হাঁটা)-কে বিশেষিত করছে— কেমন stroll? leisurely (ধীরস্থির) stroll। noun-কে বিশেষিত করায় এটি adjective।
+
+    লক্ষণীয়: ‘leisurely’ দেখতে -ly শেষযুক্ত (যা সাধারণত adverb-এর চিহ্ন) হলেও এটি adjective হিসেবেও ব্যবহৃত হয়।
 
     </blockquote>
     </details>
 
-11. **‘It is no good falling in love at first sight’. Here the word “falling” is a/an-** *[50th BCS 2026-01-30]*  
-    (a) participle  
-    (b) infinitive  
-    (c) gerund  
-    (d) verbal noun
+11. **Select the sentence in which ‘better’ is an adverb-** *[49th BCS 2025-10-10]*  
+    (a) We’re helping for better weather tomorrow  
+    (b) Sound travels better in water than in air  
+    (c) It’s hard to decide which one is better  
+    (d) He joined the gym to better his health.
 
-    answer: c — gerund  
+    answer: b — Sound travels better in water than in air  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) gerund।** ‘falling’ (verb + ing) এখানে noun-এর ভূমিকায় (কাজ/ধারণা) বসেছে, তাই gerund। participle হলে কোনো noun-কে modify করত (falling leaves); infinitive হলে ‘to fall’ হতো।
+    **সঠিক উত্তর: (b) Sound travels better in water than in air।** এখানে ‘better’ verb ‘travels’-কে বিশেষিত করছে (কীভাবে travels?— better), তাই এটি adverb (good/well-এর comparative)।
+
+    কেন বাকিগুলো নয়: (a) ‘better weather’— noun বিশেষিত করায় adjective; (c) ‘is better’— subject-এর গুণ বোঝায়, adjective; (d) ‘to better his health’— এখানে better একটি verb (উন্নত করা)।
 
     </blockquote>
     </details>
 
-## Clause & Sentence Types (3)
+12. **Which sentence is correct?** *[49th BCS 2025-10-10]*  
+    (a) The picture was hanged on the wall  
+    (b) The picture was hung on the wall  
+    (c) The picture was hunged on the wall  
+    (d) The picture had hanged on the wall
 
-12. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
+    answer: b — The picture was hung on the wall  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) The picture was hung on the wall।** কোনো বস্তু ঝুলানো অর্থে hang-এর past/past participle হলো hung। তাই ছবি দেয়ালে ঝুলানো = ‘was hung’।
+
+    মনে রাখুন: মানুষকে ফাঁসি দেওয়া অর্থে hang-এর রূপ hanged (He was hanged); বস্তুর ক্ষেত্রে hung। ‘hunged’ কোনো শুদ্ধ রূপ নয়।
+
+    </blockquote>
+    </details>
+
+## Vocabulary (synonym, antonym, spelling, meaning) (9)
+
+13. **What is the antonym of ‘percipience’?** *[50th BCS 2026-01-30]*  
+    (a) shrewdness  
+    (b) dullness  
+    (c) discerning  
+    (d) astuteness
+
+    answer: b — dullness  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) dullness।** ‘percipience’ অর্থ তীক্ষ্ণ উপলব্ধি/বিচক্ষণতা (keen perception); এর বিপরীত ‘dullness’ (ভোঁতা বুদ্ধি)। বাকি তিনটি — shrewdness (চতুরতা), discerning (সূক্ষ্মদর্শী), astuteness (বিচক্ষণতা) — percipience-এর সমার্থক ঘেঁষা, বিপরীত নয়।
+
+    </blockquote>
+    </details>
+
+14. **Identify the incorrect spelling:** *[50th BCS 2026-01-30]*  
+    (a) diletante  
+    (b) homonym  
+    (c) cromulent  
+    (d) accubation
+
+    answer: a — diletante  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) diletante (ভুল বানান)।** শুদ্ধ বানান ‘dilettante’ (যার কোনো বিষয়ে ভাসা ভাসা অনুরাগ আছে)। বাকি তিনটি বানান শুদ্ধ — homonym (সমোচ্চারিত শব্দ), cromulent (গ্রহণযোগ্য), accubation (শায়িত ভঙ্গি)।
+
+    </blockquote>
+    </details>
+
+15. **A very large building in which aircraft are housed is called a/an-** *[50th BCS 2026-01-30]*  
+    (a) terminal  
+    (b) aerodrome  
+    (c) hanger  
+    (d) hangar
+
+    answer: d — hangar  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) hangar।** বিমান রাখার বড় ভবনকে ‘hangar’ বলে। সতর্কতা: ‘hanger’ (c) মানে জামা টাঙানোর হুক — বানানভেদে অর্থ ভিন্ন। terminal = যাত্রী টার্মিনাল, aerodrome = বিমানক্ষেত্র।
+
+    </blockquote>
+    </details>
+
+16. **A synonym of the word ‘crepuscular’ is-** *[50th BCS 2026-01-30]*  
+    (a) nocturnal  
+    (b) diurnal  
+    (c) cathemeral  
+    (d) twilit
+
+    answer: d — twilit  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) twilit।** ‘crepuscular’ অর্থ গোধূলি/ভোর-সন্ধ্যা সম্পর্কিত, তাই এর সমার্থক ‘twilit’ (twilight-related)। nocturnal = রাত্রিচর, diurnal = দিবাচর, cathemeral = দিন-রাত উভয় সময়ে সক্রিয়।
+
+    </blockquote>
+    </details>
+
+17. **কোনটি সঠিক বানান?** *[50th BCS 2026-01-30]*  
+    (a) Gazete  
+    (b) Gazzete  
+    (c) Gaggete  
+    (d) Gazette
+
+    answer: d — Gazette  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) Gazette।** শুদ্ধ বানান ‘Gazette’ — অর্থ সরকারি সংবাদপত্র/জার্নাল (noun), বা সরকারিভাবে প্রকাশ করা (verb)। বাকি তিনটি ভুল বানান।
+
+    </blockquote>
+    </details>
+
+18. **What gender is the word ‘monarch’?** *[50th BCS 2026-01-30]*  
+    (a) masculine  
+    (b) feminine  
+    (c) neuter  
+    (d) common
+
+    answer: d — common  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) common।** ‘monarch’ রাজা বা রানি — পুরুষ/নারী উভয়কেই বোঝাতে পারে, তাই এটি common gender। (king = masculine, queen = feminine হলেও monarch নিরপেক্ষ।)
+
+    </blockquote>
+    </details>
+
+19. **Pick the correctly spelt word-** *[49th BCS 2025-10-10]*  
+    (a) Conscintious  
+    (b) Consientious  
+    (c) concientious  
+    (d) conscientious
+
+    answer: d — conscientious  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (d) conscientious।** শুদ্ধ বানান ‘conscientious’ (উচ্চারণ: কনশিএনশাস), অর্থ— বিবেকবান, কর্তব্যনিষ্ঠ। মূল শব্দ conscience (বিবেক) থেকে এসেছে; খেয়াল রাখতে হবে ‘sci’ ও ‘ti’ অংশ দুটি।
+
+    বাকি তিনটি— Conscintious, Consientious, concientious— সবই ভুল বানান।
+
+    </blockquote>
+    </details>
+
+20. **A person who leaves his/her own country to settle permanently in another is called a/an-** *[49th BCS 2025-10-10]*  
+    (a) immigrant  
+    (b) expatriate  
+    (c) emigrant  
+    (d) migrant
+
+    answer: c — emigrant  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) emigrant।** যে ব্যক্তি নিজ দেশ ছেড়ে স্থায়ীভাবে অন্য দেশে বসবাসের জন্য চলে যায় তাকে emigrant বলে (দেশ থেকে ‘বের হয়ে যাওয়া’)।
+
+    পার্থক্য: immigrant— যে অন্য দেশ থেকে এসে বসবাস করে (দেশে ‘প্রবেশকারী’); migrant— কাজ/মৌসুম অনুযায়ী স্থান পরিবর্তনকারী; expatriate— যে বিদেশে (প্রায়ই সাময়িকভাবে) বসবাস করে।
+
+    </blockquote>
+    </details>
+
+21. **Choose the synonym for ‘fright’:** *[49th BCS 2025-10-10]*  
+    (a) placidity  
+    (b) composure  
+    (c) apprehension  
+    (d) equanimity
+
+    answer: c — apprehension  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) apprehension।** ‘fright’ অর্থ ভয়/আতঙ্ক; এর synonym ‘apprehension’ (আশঙ্কা, ভীতি)।
+
+    কেন বাকিগুলো নয়: placidity (শান্তভাব), composure (ধীরস্থিরতা) ও equanimity (মানসিক স্থৈর্য)— এগুলো সবই ভয়ের বিপরীত অর্থবোধক (antonym)।
+
+    </blockquote>
+    </details>
+
+## Clause & Sentence Types (4)
+
+22. **The book that she recommended turned out to be very helpful. Here the underlined clause is a -** *[50th BCS 2026-01-30]*  
     (a) relative clause  
     (b) noun clause  
     (c) adverbial clause  
@@ -223,7 +413,7 @@
     </blockquote>
     </details>
 
-13. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
+23. **An element required in a paragraph for smooth flow of ideas is called a-** *[50th BCS 2026-01-30]*  
     (a) transition sentence  
     (b) topic sentence  
     (c) supporting sentence  
@@ -240,7 +430,7 @@
     </blockquote>
     </details>
 
-14. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
+24. **Identify the compound sentence:** *[50th BCS 2026-01-30]*  
     (a) Eigher you do it or you will be fined  
     (b) Unless you do it, you will be fined  
     (c) Do it or I shall fine you  
@@ -259,9 +449,28 @@
     </blockquote>
     </details>
 
-## Idioms, Phrases & Proverbs (2)
+25. **‘We know that the earth is a planet’ The underlined part is a/an-** *[49th BCS 2025-10-10]*  
+    (a) noun clause  
+    (b) adverbial clause  
+    (c) adjective clause  
+    (d) principal clause
 
-15. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
+    answer: a — noun clause  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (a) noun clause।** আন্ডারলাইন করা অংশ ‘that the earth is a planet’ মূল verb ‘know’-এর object হিসেবে বসেছে এবং একটি noun-এর কাজ করছে (আমরা কী জানি?— ‘that the earth is a planet’)। noun-এর মতো কাজ করা clause-ই noun clause।
+
+    মনে রাখুন: that দিয়ে শুরু হয়ে verb-এর object হলে সাধারণত তা noun clause।
+
+    </blockquote>
+    </details>
+
+## Idioms, Phrases & Proverbs (4)
+
+26. **The saying ‘Every cloud has its silver lining’ means:** *[50th BCS 2026-01-30]*  
     (a) bad weather is often replaced by good weather  
     (b) clouds often have shining surroundings  
     (c) every difficult situation has a more hopeful aspect though not apparent at the beginning  
@@ -278,7 +487,7 @@
     </blockquote>
     </details>
 
-16. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
+27. **‘To have a shot’ means:** *[50th BCS 2026-01-30]*  
     (a) to open fire  
     (b) to take a photograph  
     (c) to make try  
@@ -295,9 +504,45 @@
     </blockquote>
     </details>
 
-## Preposition (1)
+28. **Fill in the blanks with appropriate words. ‘Selina knocked it ____ the park with her performance in culinary art’** *[49th BCS 2025-10-10]*  
+    (a) outside  
+    (b) out of  
+    (c) inside  
+    (d) off
 
-17. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
+    answer: b — out of  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) out of।** বাগধারা ‘knock it out of the park’ অর্থ— অসাধারণ সফল হওয়া, দুর্দান্ত কিছু করা (বেসবল থেকে আগত)। তাই শূন্যস্থানে ‘out of’ বসে সম্পূর্ণ idiom গঠন করে।
+
+    </blockquote>
+    </details>
+
+29. **The idiom ‘icing on the cake’ means-** *[49th BCS 2025-10-10]*  
+    (a) a slice of the cake  
+    (b) an attractive but unnecessary addition  
+    (c) an attractive service  
+    (d) an attractive and essential enhancement
+
+    answer: b — an attractive but unnecessary addition  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b) an attractive but unnecessary addition।** ‘icing on the cake’ বলতে বোঝায়— এমন একটি বাড়তি ভালো ব্যাপার যা মূল ভালো অবস্থাটিকে আরও আকর্ষণীয় করে, কিন্তু যা অপরিহার্য নয় (ইতিমধ্যে ভালো কিছুর ওপর বাড়তি প্রাপ্তি)।
+
+    কেন (d) নয়: এটি ‘essential enhancement’ বলছে, কিন্তু icing আসলে ঐচ্ছিক/অপ্রয়োজনীয় বাড়তি— অপরিহার্য নয়।
+
+    </blockquote>
+    </details>
+
+## Preposition (2)
+
+30. **Candidates are required to get ____ the centre before 09:00 AM.** *[50th BCS 2026-01-30]*  
     (a) at  
     (b) to  
     (c) in  
@@ -314,28 +559,26 @@
     </blockquote>
     </details>
 
-## Narration (1)
+31. **‘We work every day except Friday’. In this sentence ‘except’ is a/an-** *[49th BCS 2025-10-10]*  
+    (a) adjective  
+    (b) noun  
+    (c) preposition  
+    (d) pronoun
 
-18. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
-    (a) Helena said that she took the laptop home with her  
-    (b) Helena said that she had taken the laptop home with her  
-    (c) Helena confirmed that she has taken the laptop home with her  
-    (d) Helena told that she had the laptop taken home with her
-
-    answer: b — Helena said that she had taken the laptop home with her  
+    answer: c — preposition  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b)।** Indirect speech-এ reporting verb ‘said’ → ‘said that’, এবং tense shift: ‘took’ (past simple) → ‘had taken’ (past perfect); pronoun ‘I/me’ → ‘she/her’। তাই (b) সঠিক।
+    **সঠিক উত্তর: (c) preposition।** এখানে ‘except’ noun ‘Friday’-এর আগে বসে ‘ছাড়া/বাদে’ অর্থ প্রকাশ করছে এবং noun-এর সাথে সম্পর্ক স্থাপন করছে, তাই এটি preposition হিসেবে ব্যবহৃত হয়েছে।
 
     </blockquote>
     </details>
 
-## Voice (1)
+## Voice (2)
 
-19. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
+32. **‘The villagers believed that he was an honest leader.’ Passive form of this sentence is:** *[50th BCS 2026-01-30]*  
     (a) He was believed to be an honest leader  
     (b) He was believed to have been an honest leader  
     (c) He has been believed to be an honest leader  
@@ -348,6 +591,44 @@
     <blockquote>
 
     **সঠিক উত্তর: (a) He was believed to be an honest leader।** ‘believe/think/say + that-clause’-এর passive-এ গঠন হয়: *Subject + was believed + to + verb*। এখানে active ও reported অংশ একই কালের (past), তাই ‘to be’; ‘to have been’ লাগত যদি active-এ আগের কাল (had been) থাকত।
+
+    </blockquote>
+    </details>
+
+33. **Identify the correct passive form, “People thought that the despot was corrupt”** *[49th BCS 2025-10-10]*  
+    (a) The despot had been thought to be corrupt  
+    (b) It was thought that the despot was corrupt  
+    (c) The despot was thought to be corrupt  
+    (d) The despot is thought to be corrupt
+
+    answer: c — The despot was thought to be corrupt  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (c) The despot was thought to be corrupt।** that-clause যুক্ত বাক্যকে দুইভাবে passive করা যায়— (১) Impersonal: It + was thought + that-clause → ‘It was thought that the despot was corrupt’; (২) Personal: subject সামনে এনে → ‘The despot was thought to be corrupt’। মূল verb ‘thought’ (past) থাকায় passive-ও past-এ হবে।
+
+    **নোট (প্রশ্নটি কিছুটা ত্রুটিপূর্ণ):** (b) ‘It was thought that the despot was corrupt’-ও ব্যাকরণগতভাবে শুদ্ধ passive রূপ; তাই এখানে (b) ও (c) উভয়ই গ্রহণযোগ্য। (d) ভুল— কারণ এটি present (is thought); (a) ভুল— had been thought অতিরিক্ত perfect রূপ এখানে প্রযোজ্য নয়।
+
+    </blockquote>
+    </details>
+
+## Narration (1)
+
+34. **‘Helena said I took the laptop home with me.’ Its indirect form is-** *[50th BCS 2026-01-30]*  
+    (a) Helena said that she took the laptop home with her  
+    (b) Helena said that she had taken the laptop home with her  
+    (c) Helena confirmed that she has taken the laptop home with her  
+    (d) Helena told that she had the laptop taken home with her
+
+    answer: b — Helena said that she had taken the laptop home with her  
+
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
+
+    **সঠিক উত্তর: (b)।** Indirect speech-এ reporting verb ‘said’ → ‘said that’, এবং tense shift: ‘took’ (past simple) → ‘had taken’ (past perfect); pronoun ‘I/me’ → ‘she/her’। তাই (b) সঠিক।
 
     </blockquote>
     </details>
