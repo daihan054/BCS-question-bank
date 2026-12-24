@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 730 |
-| english-language | 671 |
-| international-affairs | 614 |
-| bangla-sahitya | 487 |
-| math | 466 |
-| general-science | 430 |
-| bangla-bhasha | 378 |
-| computer-ict | 198 |
+| bangladesh-affairs | 746 |
+| english-language | 690 |
+| international-affairs | 634 |
+| bangla-sahitya | 497 |
+| math | 480 |
+| general-science | 438 |
+| bangla-bhasha | 388 |
+| computer-ict | 199 |
 | mental-ability | 194 |
-| english-literature | 186 |
+| english-literature | 188 |
 | geography-environment | 153 |
 | ethics-governance | 125 |
 
-**Total: 4632**
+**Total: 4732**
 
 ---
 
@@ -57,8 +57,17 @@
 | 20th BCS (1998-12-11) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (৩টি ব্ল্যাঙ্ক সমাধান + analogy ও RC প্যাসেজসহ) |
 | 19th BCS (1998-12-11) | ✅ সম্পূর্ণ — ৫০ নম্বরের স্পেশাল বিসিএস (General অংশ, কোড শাপলা), ৫০ প্রশ্ন (agri/livestock-থিম; ৮টি ব্ল্যাঙ্ক সমাধানসহ) |
 | 18th BCS (1996-10-10) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড দোয়েল), ১০০ প্রশ্ন (৪টি ব্ল্যাঙ্ক সমাধান + analogy, ২টি RC প্যাসেজ; Q34 override) |
+| 17th BCS (1995-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান) |
 
-**পরবর্তী:** 17th BCS → 16th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 16th BCS → 15th BCS → ... → 10th BCS (একই লুপে)।
+
+### ১৭তমে নোট
+- **১৭তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড পদ্ম; uttoron-এ তারিখ placeholder 1995-01-01)। বিষয়ভিত্তিক বণ্টন (মোট ১০০): international-affairs 20, english-language 19, bangladesh-affairs 16, math 14, bangla-sahitya 10, bangla-bhasha 10, general-science 8, english-literature 2, computer-ict 1।
+- **২টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই):** Q38 (জাতিসংঘের সদস্য নয় → সুইজারল্যান্ড; ১৯৯৫-এ সঠিক, পরে ২০০২-এ সুইজারল্যান্ড সদস্য হয়), Q64 (ওপেকের একমাত্র অ-আরব এশীয় দেশ → ইন্দোনেশিয়া; পরে ২০০৯/২০১৬-এ বেরিয়ে যায়)।
+- **সময়সাপেক্ষ (নোটসহ):** Q67 (কমনওয়েলথ সদস্য → বর্তমান ৫৬ ধরা হয়েছে)।
+- **ত্রুটিপূর্ণ (একাধিক সঠিক অপশন):** Q42 (f(x)=x²+x+1 হলে f(1)=3 ও f(0)=1 দুটিই সত্য; উৎসের উত্তর f(1)=3 রাখা, নোটে ব্যাখ্যা)। Q92 (English lit— "literary collaborators": উৎসে Pope & Dryden/সমগোত্রীয়; আক্ষরিক অর্থে Eliot & Pound-ও গ্রহণযোগ্য, নোটে উল্লেখ)।
+- **গণিত স্টেম:** KaTeX রেন্ডার থেকে ভগ্নাংশ/সূত্র পরিষ্কার Unicode-এ ট্রান্সক্রাইব। **ইংরেজি স্টেম:** উৎসের বাংলা গ্লস বাদ দিয়ে কেবল মূল ইংরেজি অংশ রাখা।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই (stray-B নেই)।
 
 ### ১৮তমে নোট
 - **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** english-language 23, bangla-bhasha 18, bangladesh-affairs 16, math 15, general-science 12, international-affairs 12, bangla-sahitya 3, geography-environment 1।
