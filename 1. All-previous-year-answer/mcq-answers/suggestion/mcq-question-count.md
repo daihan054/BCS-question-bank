@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 714 |
-| english-language | 648 |
-| international-affairs | 602 |
-| bangla-sahitya | 484 |
-| math | 451 |
-| general-science | 418 |
-| bangla-bhasha | 360 |
+| bangladesh-affairs | 730 |
+| english-language | 671 |
+| international-affairs | 614 |
+| bangla-sahitya | 487 |
+| math | 466 |
+| general-science | 430 |
+| bangla-bhasha | 378 |
 | computer-ict | 198 |
 | mental-ability | 194 |
 | english-literature | 186 |
-| geography-environment | 152 |
+| geography-environment | 153 |
 | ethics-governance | 125 |
 
-**Total: 4532**
+**Total: 4632**
 
 ---
 
@@ -56,8 +56,16 @@
 | 21st BCS (1999-12-24) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা), ১০০ প্রশ্ন (৫টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান + analogy ও ২টি RC প্যাসেজসহ) |
 | 20th BCS (1998-12-11) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (৩টি ব্ল্যাঙ্ক সমাধান + analogy ও RC প্যাসেজসহ) |
 | 19th BCS (1998-12-11) | ✅ সম্পূর্ণ — ৫০ নম্বরের স্পেশাল বিসিএস (General অংশ, কোড শাপলা), ৫০ প্রশ্ন (agri/livestock-থিম; ৮টি ব্ল্যাঙ্ক সমাধানসহ) |
+| 18th BCS (1996-10-10) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড দোয়েল), ১০০ প্রশ্ন (৪টি ব্ল্যাঙ্ক সমাধান + analogy, ২টি RC প্যাসেজ; Q34 override) |
 
-**পরবর্তী:** 18th BCS → 17th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 17th BCS → 16th BCS → ... → 10th BCS (একই লুপে)।
+
+### ১৮তমে নোট
+- **বিষয়ভিত্তিক বণ্টন (মোট ১০০):** english-language 23, bangla-bhasha 18, bangladesh-affairs 16, math 15, general-science 12, international-affairs 12, bangla-sahitya 3, geography-environment 1।
+- **৪টি ব্ল্যাঙ্ক সমাধান:** Q9 ভাববাচক প্রত্যয় → আই (উৎস ব্যাখ্যায়), Q45 মুক্তিযুদ্ধ জাদুঘর → সেগুনবাগিচা (সময়সাপেক্ষ), Q51 সর্বাধিক FDI → দক্ষিণ কোরিয়া (সময়সাপেক্ষ), Q83 প্রণালী → জিব্রাল্টার।
+- **Q34 override:** metaphorical statement = implied comparison (B); উৎসে ভুলবশত blatant-overt (D) চিহ্নিত ছিল— ব্যাখ্যায় কারণসহ সংশোধন।
+- **English:** analogy (Q29-31) + ২টি RC প্যাসেজ (Q23/employee-assistance, Q41-44/salt) — কপিরাইটের কারণে মূল অনুচ্ছেদ হুবহু তোলা হয়নি। Q27/Q28/Q40/Q6/Q15/Q16 কিছু বিতর্কিত উত্তর ‘উৎস অনুযায়ী’ নোটসহ রাখা।
+- answer-key DOM active লেবেল থেকে যাচাই।
 
 ### ১৯তমে নোট
 - **১৯তম = ৫০ নম্বরের স্পেশাল বিসিএস** (General অংশ, ৫০ প্রশ্ন); কৃষি/প্রাণিসম্পদ-থিম প্রাধান্য। বিষয় মিশ্র, সেকশনবিহীন।
