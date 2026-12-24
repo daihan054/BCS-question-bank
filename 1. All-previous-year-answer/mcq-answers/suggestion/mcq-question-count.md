@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 746 |
-| english-language | 690 |
-| international-affairs | 634 |
-| bangla-sahitya | 497 |
-| math | 480 |
-| general-science | 438 |
-| bangla-bhasha | 388 |
-| computer-ict | 199 |
+| bangladesh-affairs | 764 |
+| english-language | 709 |
+| international-affairs | 653 |
+| bangla-sahitya | 511 |
+| math | 491 |
+| general-science | 448 |
+| bangla-bhasha | 393 |
+| computer-ict | 201 |
 | mental-ability | 194 |
-| english-literature | 188 |
+| english-literature | 190 |
 | geography-environment | 153 |
 | ethics-governance | 125 |
 
-**Total: 4732**
+**Total: 4832**
 
 ---
 
@@ -58,8 +58,18 @@
 | 19th BCS (1998-12-11) | ✅ সম্পূর্ণ — ৫০ নম্বরের স্পেশাল বিসিএস (General অংশ, কোড শাপলা), ৫০ প্রশ্ন (agri/livestock-থিম; ৮টি ব্ল্যাঙ্ক সমাধানসহ) |
 | 18th BCS (1996-10-10) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড দোয়েল), ১০০ প্রশ্ন (৪টি ব্ল্যাঙ্ক সমাধান + analogy, ২টি RC প্যাসেজ; Q34 override) |
 | 17th BCS (1995-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান) |
+| 16th BCS (1994-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; Q15 override; ১টি ডুপ্লিকেট প্রশ্ন) |
 
-**পরবর্তী:** 16th BCS → 15th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 15th BCS → 14th BCS → ... → 10th BCS (একই লুপে)।
+
+### ১৬তমে নোট
+- **১৬তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড শাপলা; uttoron-এ তারিখ placeholder 1994-01-01)। অধিকাংশ আন্তর্জাতিক প্রশ্ন ১৯৯৩-৯৪ সালের সমসাময়িক ঘটনা। বিষয়ভিত্তিক বণ্টন (মোট ১০০): international-affairs 19, english-language 19, bangladesh-affairs 18, bangla-sahitya 14, math 11, general-science 10, bangla-bhasha 5, computer-ict 2, english-literature 2।
+- **override (উৎসের উত্তর ভুল):** Q15 (APEC সিয়াটল ১৯৯৩-এ অনুপস্থিত সরকারপ্রধান)—উৎসে "জাপান" ভুল; প্রকৃতপক্ষে মালয়েশিয়ার মাহাথির বৈঠক বর্জন করেন → সংশোধন করে "মালয়েশিয়া" (a)।
+- **২টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই):** Q8 (প্রত্যয়গতভাবে শুদ্ধ → উৎকর্ষ), Q87 (দীর্ঘতম রেলসেতু → হার্ডিঞ্জ সেতু; ১৯৯৪ প্রেক্ষাপটে, পরে ১৯৯৮-এ বঙ্গবন্ধু সেতু)।
+- **ডুপ্লিকেট প্রশ্ন:** Q80 ও Q81 হুবহু একই (১৯৯৩ রাশিয়ার ডুমা নির্বাচন—উভয়ের উত্তর LDP); উৎসেই দুবার এসেছে, তাই দুটিই byte-identical রাখা।
+- **তারিখ-বিতর্কিত (নোটসহ উৎসের উত্তর):** Q35 (জর্ডান-ইসরাইল ওয়াশিংটন ঘোষণা—উৎসে ২৬ জুলাই; আন্তর্জাতিকভাবে ২৫ জুলাই ১৯৯৪), Q53 (শুমেকার-লেভি ৯—উৎসে ১৫ জুলাই; আন্তর্জাতিকভাবে প্রথম আঘাত ১৬ জুলাই UTC), Q84 (আবিওলা আত্মঘোষণা—উৎসে ৭ জুন; এপেতেদো ঘোষণা সাধারণত ১১ জুন ১৯৯৪)।
+- **বিতর্কিত (নোটসহ উৎসের উত্তর):** Q20 (পরপর দুই জোয়ারের ব্যবধান—উৎসে ~২৪ ঘণ্টা/চান্দ্রদিবস; প্রকৃত semi-diurnal ব্যবধান ~১২ঘ ২৫মি), Q72 (অভ্যন্তরীণ কন্টেইনার ডিপো—উৎসে চট্টগ্রাম; প্রকৃত ICD কমলাপুর, ঢাকা)।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই (stray-B নেই)।
 
 ### ১৭তমে নোট
 - **১৭তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড পদ্ম; uttoron-এ তারিখ placeholder 1995-01-01)। বিষয়ভিত্তিক বণ্টন (মোট ১০০): international-affairs 20, english-language 19, bangladesh-affairs 16, math 14, bangla-sahitya 10, bangla-bhasha 10, general-science 8, english-literature 2, computer-ict 1।
