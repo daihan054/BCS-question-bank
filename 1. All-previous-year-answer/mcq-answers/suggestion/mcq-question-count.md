@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 804 |
-| english-language | 742 |
-| international-affairs | 693 |
-| bangla-sahitya | 531 |
-| math | 512 |
-| general-science | 466 |
-| bangla-bhasha | 412 |
+| bangladesh-affairs | 824 |
+| english-language | 757 |
+| international-affairs | 713 |
+| bangla-sahitya | 542 |
+| math | 522 |
+| general-science | 476 |
+| bangla-bhasha | 421 |
+| english-literature | 203 |
 | computer-ict | 201 |
-| english-literature | 198 |
 | mental-ability | 194 |
 | geography-environment | 154 |
 | ethics-governance | 125 |
 
-**Total: 5032**
+**Total: 5132**
 
 ---
 
@@ -61,8 +61,16 @@
 | 16th BCS (1994-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; Q15 override; ১টি ডুপ্লিকেট প্রশ্ন) |
 | 15th BCS (1993-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৭টি ব্ল্যাঙ্ক সমাধান; Q7/Q60 override) |
 | 14th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q23 override) |
+| 13th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী; uttoron slug "13rd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q64 override; অনেক সমীক্ষা-নির্ভর সময়সাপেক্ষ প্রশ্ন) |
 
-**পরবর্তী:** 13th BCS → 12th BCS → 11th BCS → 10th BCS (একই লুপে)।
+**পরবর্তী:** 12th BCS → 11th BCS → 10th BCS (একই লুপে; uttoron slug যথাক্রমে "12nd-bcs", "11st-bcs", "10th-bcs")।
+
+### ১৩তমে নোট
+- **১৩তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড চামেলী; uttoron-এ তারিখ placeholder 1992-01-01, slug "13rd-bcs")। Q1-২০ প্রায় পুরোটাই ১৯৮৮-৯১ সালের Business International/বিভিন্ন সমীক্ষা-নির্ভর সমসাময়িক আন্তর্জাতিক প্রশ্ন। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 20, international-affairs 20, english-language 15, bangla-sahitya 11, math 10, general-science 10, bangla-bhasha 9, english-literature 5।
+- **override (উৎসের উত্তর ভুল):** Q64 (সবচেয়ে উঁচু পাহাড় চূড়া—উৎসে "গারো" ভুল; গারো একটি পাহাড়শ্রেণি/নৃগোষ্ঠী, শৃঙ্গ নয় → সংশোধন করে কেওক্রাডং, C; প্রশ্নের সময়ের প্রচলিত উত্তর)।
+- **৫টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই):** Q1 (ব্যয়বহুল শহর → টোকিও, সময়সাপেক্ষ), Q30 (সমাপিকা ক্রিয়া → "আমি দুপুরে ভাত খাই"; প্রশ্ন শিথিল), Q38 (দুই শুদ্ধ বানান → হাতি/হাতী), Q66 (চিকিৎসক-জনসংখ্যা অনুপাত → ~৪৭৯৭, সময়সাপেক্ষ), Q70 (সুন্দরবনের আয়তন → ~৫৮০০ বর্গ কিমি, আনুমানিক; প্রকৃত বাংলাদেশ অংশ ~৬০১৭)।
+- **সমীক্ষা-নির্ভর সময়সাপেক্ষ (নোটসহ উৎসের উত্তর):** Q2 (সর্ববৃহৎ বিক্রয়কারী কোম্পানি → IBM), Q3 (গড় আয়ু আঞ্চলিক → ইউরোপ), Q4 (জনপ্রতি বিদ্যুৎ → পাকিস্তান), Q5 (US অভিবাসী → ভারত), Q7 (Asia Watch → তিয়ানমেন), Q13 (PLO শান্তি সম্মেলন → নিউইয়র্ক), Q17 (সংরক্ষণ সংস্থা অধিবেশন → আশখাবাদ)—সবই উৎস-নির্ধারিত, বছর/সূত্রভেদে পরিবর্তনশীল।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই (stray-B নেই)।
 
 ### ১৪তমে নোট
 - **১৪তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড পদ্ম; uttoron-এ তারিখ placeholder 1992-01-01)। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 20, international-affairs 20, english-language 18, bangla-bhasha 11, math 11, bangla-sahitya 9, general-science 9, english-literature 2।
