@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 784 |
-| english-language | 724 |
-| international-affairs | 673 |
-| bangla-sahitya | 522 |
-| math | 501 |
-| general-science | 457 |
-| bangla-bhasha | 401 |
+| bangladesh-affairs | 804 |
+| english-language | 742 |
+| international-affairs | 693 |
+| bangla-sahitya | 531 |
+| math | 512 |
+| general-science | 466 |
+| bangla-bhasha | 412 |
 | computer-ict | 201 |
-| english-literature | 196 |
+| english-literature | 198 |
 | mental-ability | 194 |
 | geography-environment | 154 |
 | ethics-governance | 125 |
 
-**Total: 4932**
+**Total: 5032**
 
 ---
 
@@ -60,8 +60,16 @@
 | 17th BCS (1995-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান) |
 | 16th BCS (1994-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; Q15 override; ১টি ডুপ্লিকেট প্রশ্ন) |
 | 15th BCS (1993-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৭টি ব্ল্যাঙ্ক সমাধান; Q7/Q60 override) |
+| 14th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q23 override) |
 
-**পরবর্তী:** 14th BCS → 13th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 13th BCS → 12th BCS → 11th BCS → 10th BCS (একই লুপে)।
+
+### ১৪তমে নোট
+- **১৪তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড পদ্ম; uttoron-এ তারিখ placeholder 1992-01-01)। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 20, international-affairs 20, english-language 18, bangla-bhasha 11, math 11, bangla-sahitya 9, general-science 9, english-literature 2।
+- **override (উৎসের উত্তর ভুল):** Q23 (বজ্রপাতে গাড়িতে থাকলে করণীয়—উৎসে "মাটিতে শুয়ে পড়া"; প্রকৃতপক্ষে ধাতব গাড়ি ফ্যারাডে খাঁচা, তাই গাড়ির ভেতরে থাকাই নিরাপদ → সংশোধন করে "গাড়ির মধ্যেই বসে থাকবেন", A)।
+- **৩টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই):** Q17 (কমনওয়েলথ রিয়েলম → অস্ট্রেলিয়া; কানাডাও প্রযোজ্য), Q19 (রাজীব গান্ধী হত্যার আত্মঘাতী → থানু/ধানু), Q87 (পিতৃতান্ত্রিক উপজাতি → মারমা; সাঁওতালও প্রযোজ্য)।
+- **বিতর্কিত/অস্পষ্ট (নোটসহ উৎসের উত্তর):** Q22 (শব্দের গতি সর্বনিম্ন—উৎসে শূন্যতায়; শূন্যতা প্রকৃত মাধ্যম নয়, মাধ্যমে সর্বনিম্ন বায়বীয়ে), Q24 (সমুদ্র গভীরতা—প্রতিফলন/প্রতিধ্বনি উভয়ই সংশ্লিষ্ট), Q36 (meet trouble half-way—ইডিয়ম অর্থ বিতর্কিত), Q60 (সূচকবিধি—আসলে সব m,n-এ সত্য), Q63 (OIC অঙ্গ), Q67 (তামার বিষ vs ঢাকের বাঁয়া), Q70 (বিশেষণ বাচক—শ্রেণিকরণ দুর্বল), Q72/Q86 (ব্যাখ্যামূলক)।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই (stray-B নেই)।
 
 ### ১৫তমে নোট
 - **১৫তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড শাপলা; uttoron-এ তারিখ placeholder 1993-01-01)। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 20, international-affairs 20, english-language 15, bangla-sahitya 11, math 10, general-science 9, bangla-bhasha 8, english-literature 6, geography-environment 1।
