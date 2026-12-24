@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 764 |
-| english-language | 709 |
-| international-affairs | 653 |
-| bangla-sahitya | 511 |
-| math | 491 |
-| general-science | 448 |
-| bangla-bhasha | 393 |
+| bangladesh-affairs | 784 |
+| english-language | 724 |
+| international-affairs | 673 |
+| bangla-sahitya | 522 |
+| math | 501 |
+| general-science | 457 |
+| bangla-bhasha | 401 |
 | computer-ict | 201 |
+| english-literature | 196 |
 | mental-ability | 194 |
-| english-literature | 190 |
-| geography-environment | 153 |
+| geography-environment | 154 |
 | ethics-governance | 125 |
 
-**Total: 4832**
+**Total: 4932**
 
 ---
 
@@ -59,8 +59,18 @@
 | 18th BCS (1996-10-10) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড দোয়েল), ১০০ প্রশ্ন (৪টি ব্ল্যাঙ্ক সমাধান + analogy, ২টি RC প্যাসেজ; Q34 override) |
 | 17th BCS (1995-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি সময়সাপেক্ষ ব্ল্যাঙ্ক সমাধান) |
 | 16th BCS (1994-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; Q15 override; ১টি ডুপ্লিকেট প্রশ্ন) |
+| 15th BCS (1993-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৭টি ব্ল্যাঙ্ক সমাধান; Q7/Q60 override) |
 
-**পরবর্তী:** 15th BCS → 14th BCS → ... → 10th BCS (একই লুপে)।
+**পরবর্তী:** 14th BCS → 13th BCS → ... → 10th BCS (একই লুপে)।
+
+### ১৫তমে নোট
+- **১৫তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড শাপলা; uttoron-এ তারিখ placeholder 1993-01-01)। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 20, international-affairs 20, english-language 15, bangla-sahitya 11, math 10, general-science 9, bangla-bhasha 8, english-literature 6, geography-environment 1।
+- **override (উৎসের উত্তর ভুল):** Q7 (GBM অববাহিকার কত % বাংলাদেশে—উৎসে ৩৩%; প্রকৃত ভৌগোলিক তথ্যে ~৭-৮% → সংশোধন করে ৭, C); Q60 (ডিজিটাল ঘড়ির কালচে অনুজ্জ্বল লেখা—উৎসে "সিলিকন চিপ"; প্রকৃতপক্ষে LCD → সংশোধন করে এলসিডি, C)।
+- **৭টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই):** Q3 (ক্রুজিরো → ব্রাজিল), Q14 (সদর দপ্তর বাংলাদেশে → IJO), Q38 (নাব্য নদীপথ → ৫,২০০ কিমি), Q39 (GDP-তে কৃষি → ৩২%, সময়সাপেক্ষ), Q89 (RMG রপ্তানি অংশ → ৬০%, সময়সাপেক্ষ), Q90 (সংরক্ষিত মহিলা আসন → ৩০, সময়সাপেক্ষ), Q98 (সরকারি মেডিকেল কলেজ → ১৩, সময়সাপেক্ষ), Q100 (২০০০-এ জনসংখ্যা প্রক্ষেপণ → ১২০ মিলিয়ন)।
+- **সময়সাপেক্ষ (নোটসহ উৎসের উত্তর):** Q5 (জনসংখ্যায় স্থান → অষ্টম), Q6 (ভূ-উপগ্রহ কেন্দ্র → চার)।
+- **বিতর্কিত/অস্পষ্ট (নোটসহ উৎসের উত্তর):** Q4 (WEF competitiveness 1993 শীর্ষ → দক্ষিণ কোরিয়া; বছর-নির্ভর), Q55 (Club of Vienna → চিত্রশিল্পী সংগঠন; স্বল্প-পরিচিত), Q26 (তিন বৃত্তের ব্যাস—অপশন C ও D গাণিতিকভাবে অভিন্ন, উত্তর c+a−b)।
+- **ত্রুটি-স্পষ্টীকরণ:** Q27 (রেখাত্রয়ে গঠিত ত্রিভুজ—উত্তর সমদ্বিবাহু, প্রকৃতপক্ষে সমকোণী সমদ্বিবাহু বলে "সমকোণী"ও প্রযোজ্য)।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই (stray-B নেই)।
 
 ### ১৬তমে নোট
 - **১৬তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড শাপলা; uttoron-এ তারিখ placeholder 1994-01-01)। অধিকাংশ আন্তর্জাতিক প্রশ্ন ১৯৯৩-৯৪ সালের সমসাময়িক ঘটনা। বিষয়ভিত্তিক বণ্টন (মোট ১০০): international-affairs 19, english-language 19, bangladesh-affairs 18, bangla-sahitya 14, math 11, general-science 10, bangla-bhasha 5, computer-ict 2, english-literature 2।
