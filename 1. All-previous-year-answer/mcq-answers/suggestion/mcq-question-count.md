@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 842 |
-| english-language | 768 |
-| international-affairs | 725 |
-| bangla-sahitya | 553 |
-| math | 538 |
-| general-science | 494 |
-| bangla-bhasha | 430 |
-| english-literature | 208 |
-| computer-ict | 201 |
+| bangladesh-affairs | 860 |
+| english-language | 782 |
+| international-affairs | 742 |
+| bangla-sahitya | 561 |
+| math | 555 |
+| general-science | 507 |
+| bangla-bhasha | 439 |
+| english-literature | 210 |
+| computer-ict | 203 |
 | mental-ability | 194 |
 | geography-environment | 154 |
 | ethics-governance | 125 |
 
-**Total: 5232**
+**Total: 5332**
 
 ---
 
@@ -63,8 +63,16 @@
 | 14th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q23 override) |
 | 13th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী; uttoron slug "13rd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q64 override; অনেক সমীক্ষা-নির্ভর সময়সাপেক্ষ প্রশ্ন) |
 | 12th BCS (1991-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা; uttoron slug "12nd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q14/Q82/Q83 override) |
+| 11th BCS (1991-10-17) | ✅ সম্পূর্ণ — ১০০ নম্বর (General; uttoron slug "11st-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q97 override) |
 
-**পরবর্তী:** 11th BCS → 10th BCS (একই লুপে; uttoron slug যথাক্রমে "11st-bcs", "10th-bcs")।
+**পরবর্তী:** 10th BCS (একই লুপে; uttoron slug "10th-bcs")।
+
+### ১১তমে নোট
+- **১১তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, General; uttoron তারিখ 1991-10-17, slug "11st-bcs")। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 18, international-affairs 17, english-language 14, general-science 13, math 17, bangla-bhasha 9, bangla-sahitya 8, english-literature 2, computer-ict 2।
+- **override (উৎসের উত্তর ভুল):** Q97 (মাইক্রোওয়েভ টেলিযোগাযোগে সিগন্যাল অধিকাংশ দূরত্ব যেভাবে অতিক্রম করে—উৎসে "ওয়েভ গাইড" ভুল; মাইক্রোওয়েভ line-of-sight ব্যবস্থায় মুক্ত আকাশে সরল রেখায় যায়, ওয়েভ গাইড কেবল অ্যান্টেনা পর্যন্ত → সংশোধন করে "খোলামেলা জায়গার মধ্য দিয়ে সরল রেখায়", D)।
+- **৩টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই):** Q37 (তুলা চাষের উপযোগী জেলা → যশোর), Q46 (মোট আবাদযোগ্য জমি → ~২ কোটি ২৫ লক্ষ একর, সময়সাপেক্ষ), Q81 (পাশাপাশি দুই বর্গক্ষেত্রে DE → ১৫ ফুট; চিত্রনির্ভর, উৎসে চিত্র ছিল না)।
+- **বিতর্কিত (নোটসহ উৎসের উত্তর):** Q36 (বৃহত্তম নদী—উৎসে পদ্মা; প্রস্থে মেঘনা প্রশস্ততম, মানদণ্ডভেদে উত্তর ভিন্ন), Q8/Q89 (উৎসে (b)=(c) ডুপ্লিকেট অপশন, byte-identical রাখা), Q100 (ধীরগতির পাখায় বিদ্যুৎ খরচ—সনাতন রেগুলেটরে একই)।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই; অবস্থান-ভিত্তিক দ্বিতীয়বার ক্রস-চেক (Q74 গণনা-যাচাইসহ, stray-B নেই)।
 
 ### ১২তমে নোট
 - **১২তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড সুরমা; uttoron-এ তারিখ placeholder 1991-01-01, slug "12nd-bcs")। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 18, general-science 18, math 16, international-affairs 12, bangla-sahitya 11, english-language 11, bangla-bhasha 9, english-literature 5।
