@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 824 |
-| english-language | 757 |
-| international-affairs | 713 |
-| bangla-sahitya | 542 |
-| math | 522 |
-| general-science | 476 |
-| bangla-bhasha | 421 |
-| english-literature | 203 |
+| bangladesh-affairs | 842 |
+| english-language | 768 |
+| international-affairs | 725 |
+| bangla-sahitya | 553 |
+| math | 538 |
+| general-science | 494 |
+| bangla-bhasha | 430 |
+| english-literature | 208 |
 | computer-ict | 201 |
 | mental-ability | 194 |
 | geography-environment | 154 |
 | ethics-governance | 125 |
 
-**Total: 5132**
+**Total: 5232**
 
 ---
 
@@ -62,8 +62,15 @@
 | 15th BCS (1993-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড শাপলা), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৭টি ব্ল্যাঙ্ক সমাধান; Q7/Q60 override) |
 | 14th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড পদ্ম), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q23 override) |
 | 13th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী; uttoron slug "13rd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q64 override; অনেক সমীক্ষা-নির্ভর সময়সাপেক্ষ প্রশ্ন) |
+| 12th BCS (1991-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা; uttoron slug "12nd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q14/Q82/Q83 override) |
 
-**পরবর্তী:** 12th BCS → 11th BCS → 10th BCS (একই লুপে; uttoron slug যথাক্রমে "12nd-bcs", "11st-bcs", "10th-bcs")।
+**পরবর্তী:** 11th BCS → 10th BCS (একই লুপে; uttoron slug যথাক্রমে "11st-bcs", "10th-bcs")।
+
+### ১২তমে নোট
+- **১২তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড সুরমা; uttoron-এ তারিখ placeholder 1991-01-01, slug "12nd-bcs")। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 18, general-science 18, math 16, international-affairs 12, bangla-sahitya 11, english-language 11, bangla-bhasha 9, english-literature 5।
+- **override (উৎসের উত্তর ভুল):** Q14 (কবিগানের রচয়িতা+গায়ক উভয়ই—উৎসে "এন্টনি ফিরিঙ্গি ও রামপ্রসাদ রায়" ভুল; রামপ্রসাদ রায় কবিয়াল নন → সংশোধন করে "রাম বসু ও ভোলা ময়রা", A); Q82 (৮/১০/১২ সারি বর্গ সাজানো → ৩৬০০=৬০², উৎসে ২৪০০ ভুল); Q83 (যৌগিক অনুপাত (৫·৭·৩):(১৮·২·৬)=১০৫:২১৬=৩৫:৭২, উৎসে ১৫:৭২ ভুল)।
+- **৫টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই, সময়সাপেক্ষ):** Q39 (কেওক্রাডং উচ্চতা → ~১২৩২ মিটার), Q40 (বার্ষিক চা উৎপাদন → ~১০.৫ কোটি পাউন্ড), Q41 (ঢাকা মেট্রো আয়তন → ~১৬০ বর্গমাইল), Q58 (শিশুমৃত্যু হার → ~১১৭/হাজার), Q65 (কঙ্গো প্রজাতন্ত্রের তৎকালীন নাম → জায়ারে; ১৯৯৭-এ DR কঙ্গো)।
+- answer-key DOM-এর active লেবেল থেকে পুরো ১০০টি যাচাই (stray-B নেই)।
 
 ### ১৩তমে নোট
 - **১৩তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, কোড চামেলী; uttoron-এ তারিখ placeholder 1992-01-01, slug "13rd-bcs")। Q1-২০ প্রায় পুরোটাই ১৯৮৮-৯১ সালের Business International/বিভিন্ন সমীক্ষা-নির্ভর সমসাময়িক আন্তর্জাতিক প্রশ্ন। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 20, international-affairs 20, english-language 15, bangla-sahitya 11, math 10, general-science 10, bangla-bhasha 9, english-literature 5।
