@@ -1,11 +1,11 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 210 questions
+**Table of Contents** — 5 subtopics · 213 questions
 
 - [Poetry (70)](#poetry-70)
+- [Novel & Fiction (52)](#novel--fiction-52)
 - [Drama (51)](#drama-51)
-- [Novel & Fiction (50)](#novel--fiction-50)
 - [Literary Movement & Criticism (24)](#literary-movement--criticism-24)
-- [Prose (15)](#prose-15)
+- [Prose (16)](#prose-16)
 
 <!-- TOC END -->
 
@@ -1205,1377 +1205,506 @@
     </blockquote>
     </details>
 
-## Drama (51)
+## Novel & Fiction (52)
 
-71. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
-    (a) Pygmalion  
-    (b) The Skin Game  
-    (c) Waiting for Godot  
-    (d) Candida
+71. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
+    (a) pride  
+    (b) lies  
+    (c) peace & wisdom  
+    (d) silly rules
 
-    answer: c — Waiting for Godot  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) Waiting for Godot।** Samuel Beckett-এর *Waiting for Godot* ‘Theatre of the Absurd’ ধারার অগ্রগণ্য নাটক। দুই চরিত্র Vladimir ও Estragon অর্থহীন কথোপকথনে Godot-এর জন্য অপেক্ষা করে এবং নিজেদের কথা-উদ্দেশ্য বারবার ভুলে যায় — যা মানুষের অস্তিত্বের অর্থহীনতা তুলে ধরে।
-
-    </blockquote>
-    </details>
-
-72. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
-    (a) Oliver  
-    (b) Orlando  
-    (c) Jaques  
-    (d) Rosalind
-
-    answer: c — Jaques  
+    answer: c — peace & wisdom  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) Jaques।** Shakespeare-এর *As You Like It*-এর Act II, Scene VII-এ বিখ্যাত “All the world’s a stage…” তথা Seven Ages of Man বক্তৃতাটি দেন বিষণ্ন-দার্শনিক চরিত্র Jaques।
+    **সঠিক উত্তর: (c) peace & wisdom।** Jonathan Swift-এর ব্যঙ্গাত্মক উপন্যাস *Gulliver’s Travels*-এর প্রথম যাত্রায় লিলিপুটদের মধ্যে ফুটে উঠেছে মিথ্যা গর্ব (pride), মিথ্যাচার (lies) ও অযৌক্তিক রীতিনীতি (silly rules) — অর্থাৎ Swift তাদের সমাজের প্রহসন করেছেন। কিন্তু ‘শান্তি ও প্রজ্ঞা’ (peace & wisdom) তিনি দেখাননি; বরং এর অনুপস্থিতিই ব্যঙ্গের লক্ষ্য। তাই এটিই ব্যতিক্রম।
 
     </blockquote>
     </details>
 
-73. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
-    (a) Christopher Marlowe  
-    (b) Thomas Kyd  
-    (c) William Haughton  
-    (d) Ben Johnson
+72. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
+    (a) Jane Eyre  
+    (b) Emma  
+    (c) Wuthering Heights  
+    (d) Persuasion
 
-    answer: c — William Haughton  
+    answer: c — Wuthering Heights  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) William Haughton।** ‘Englishmen for My Money, or A Woman Will Have Her Will’ (১৫৯৮) এলিজাবেথীয় যুগের নাট্যকার William Haughton-এর রচিত কমেডি; এটিকে ইংরেজি সাহিত্যের প্রথম ‘সিটি কমেডি’ হিসেবে গণ্য করা হয়।
-
-    কেন বাকিগুলো নয়: Christopher Marlowe (‘Doctor Faustus’), Thomas Kyd (‘The Spanish Tragedy’) ও Ben Jonson (‘Volpone’)— এঁরা ভিন্ন নাট্যকার, এই নাটকের রচয়িতা নন।
+    **সঠিক উত্তর: (c) Wuthering Heights।** Emily Brontë রচিত *Wuthering Heights* প্রেম, ঘৃণা, হিংসা ও প্রতিশোধের এক তীব্র, ধ্বংসাত্মক আখ্যান, যা Catherine ও Heathcliff-কে ঘিরে দুই প্রজন্ম ধরে চলে। *Jane Eyre* (Charlotte Brontë) এবং *Emma*, *Persuasion* (Jane Austen) ভিন্ন ধরনের উপন্যাস।
 
     </blockquote>
     </details>
 
-74. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
-    (a) a comedy  
-    (b) a tragedy  
-    (c) a historical novel  
-    (d) an absurd play
+73. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
+    (a) Shadow of the Moon by MM Kaye  
+    (b) Bhowani Junction by John Masters  
+    (c) Kim by Rudyard Kipling  
+    (d) A Passage to India by EM Forster
 
-    answer: b — a tragedy  
+    answer: d — A Passage to India by EM Forster  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) a tragedy।** ‘Doctor Faustus’ (পূর্ণ নাম The Tragical History of the Life and Death of Doctor Faustus) Christopher Marlowe রচিত একটি ট্র্যাজেডি। অতিরিক্ত জ্ঞানলিপ্সা ও অহংকারে Faustus শয়তানের সঙ্গে চুক্তি করে শেষে আত্মা হারায়— এই পতনই ট্র্যাজেডির মূল সুর।
+    **সঠিক উত্তর: (d) A Passage to India by EM Forster।** E.M. Forster-এর *A Passage to India* ঔপনিবেশিক ভারতে বর্ণবৈষম্য, ক্ষমতার দমননীতি এবং প্রাচ্য-পাশ্চাত্যের মধ্যে দুস্তর ব্যবধানকে ফুটিয়ে তোলে — Dr. Aziz ও Fielding-এর বন্ধুত্বের ব্যর্থতায় “পূর্ব-পশ্চিমের মিলন সহজ নয়” বার্তাটি স্পষ্ট। প্রধান চরিত্র — Dr. Aziz, Fielding, Mrs. Moore, Adela Quested।
 
     </blockquote>
     </details>
 
-75. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
-    (a) G. B. Shaw  
-    (b) Oscar Wilde  
-    (c) J. M. Synge  
-    (d) John Galsworthy
+74. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
+    (a) Ellise Bellet  
+    (b) Ellis Belle  
+    (c) Ellis Bell  
+    (d) Una Elis
 
-    answer: c — J. M. Synge  
+    answer: c — Ellis Bell  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) J. M. Synge।** আইরিশ নাট্যকার J. M. Synge-এর বিখ্যাত এক-অঙ্কের ট্র্যাজেডি ‘Riders to the Sea’ (১৯০৪), সমুদ্র-নির্ভর আইরিশ জেলেজীবনের বিয়োগান্ত চিত্র।
+    **সঠিক উত্তর: (c) Ellis Bell।** ‘Wuthering Heights’ (১৮৪৭) উপন্যাসের লেখক Emily Brontë, যিনি ‘Ellis Bell’ পুরুষালি ছদ্মনামে লিখতেন। ঊনবিংশ শতকের ব্রিটেনে নারী-লেখকদের প্রতি সামাজিক বাধা এড়াতে ব্রন্টি তিন বোন পুরুষ ছদ্মনাম নেন— Charlotte = Currer Bell, Emily = Ellis Bell, Anne = Acton Bell।
+
+    কেন বাকিগুলো নয়: Ellise Bellet, Ellis Belle ও Una Elis— কোনোটিই Emily Brontë-এর প্রকৃত ছদ্মনাম নয়।
 
     </blockquote>
     </details>
 
-76. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
-    (a) Macbeth  
-    (b) King Lear  
-    (c) Measure for Measure  
-    (d) Hamlet
+75. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
+    (a) Robinson Crusoe  
+    (b) A Doll’s House  
+    (c) Vanity Fair  
+    (d) Gulliver’s Travels
 
-    answer: d — Hamlet  
+    answer: d — Gulliver’s Travels  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) Hamlet।** উক্তিটি Shakespeare-এর ‘Hamlet’ নাটকে Polonius তার পুত্র Laertes-কে উপদেশ দিতে গিয়ে বলেন।
+    **সঠিক উত্তর: (d) Gulliver’s Travels।** উক্তিটি Jonathan Swift-এর ব্যঙ্গ-উপন্যাস ‘Gulliver’s Travels’ (১৭২৬)-এর দ্বিতীয় পর্ব ‘A Voyage to Brobdingnag’-এ ব্রবডিংনাগের রাজা গালিভারের কাছে ইংরেজ জাতির বর্ণনা শুনে মন্তব্যটি করেন— এটি তৎকালীন ইউরোপীয় সমাজ ও রাজনীতির প্রতি সুইফটের তীব্র ব্যঙ্গ।
+
+    কেন বাকিগুলো নয়: ‘Robinson Crusoe’ (Daniel Defoe), ‘A Doll’s House’ (Ibsen-এর নাটক) ও ‘Vanity Fair’ (Thackeray)— এই উক্তির উৎস নয়।
 
     </blockquote>
     </details>
 
-77. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
-    (a) Julius Caesar  
-    (b) Romeo and Juliet  
-    (c) The Tempest  
-    (d) Twelfth Night
+76. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
+    (a) poet  
+    (b) playwright  
+    (c) politician  
+    (d) novelist
 
-    answer: a — Julius Caesar  
+    answer: d — novelist  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) Julius Caesar।** উক্তিটি Shakespeare-এর ‘Julius Caesar’ নাটকে Caesar-এর মুখে বলা।
+    **সঠিক উত্তর: (d) novelist।** চার্লস ডিকেন্স ঊনবিংশ শতকের বিখ্যাত ইংরেজ ঔপন্যাসিক, যিনি সামাজিক বৈষম্য ও দারিদ্র্যকে উপন্যাসে তুলে ধরেন। বিখ্যাত উপন্যাস— Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।
 
     </blockquote>
     </details>
 
-78. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
-    (a) Christopher Marlowe  
-    (b) Henrick Ibsen  
-    (c) John Milton  
-    (d) Arthur Miller
-
-    answer: c — John Milton  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) John Milton।** গ্রিক ট্র্যাজেডির আদলে লেখা নাট্যকাব্য ‘Samson Agonistes’ (১৬৭১) রচনা করেন John Milton।
-
-    </blockquote>
-    </details>
-
-79. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
-    (a) Jean Genet  
-    (b) Samuel Beckett  
-    (c) Harold Pinter  
-    (d) Tom Stoppard
-
-    answer: b — Samuel Beckett  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Samuel Beckett।** অ্যাবসার্ড নাটকের বিখ্যাত উদাহরণ ‘Waiting for Godot’ (১৯৫৩) রচনা করেন Samuel Beckett।
-
-    </blockquote>
-    </details>
-
-80. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
-    (a) Hamlet  
-    (b) Macbeth  
-    (c) Othello  
-    (d) King Lear
-
-    answer: a — Hamlet  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) Hamlet।** বিখ্যাত পঙ্‌ক্তিটি Shakespeare-এর ‘Hamlet’ নাটকে Hamlet-এর মুখে, তার মায়ের দ্রুত পুনর্বিবাহের প্রতি ক্ষোভ প্রকাশে উচ্চারিত।
-
-    </blockquote>
-    </details>
-
-81. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
-    (a) Horatio  
-    (b) Hamlet  
-    (c) King Lear  
-    (d) Macbeth
-
-    answer: c — King Lear  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) King Lear।** উক্তিটি Shakespeare-এর ‘King Lear’ নাটকে ঝড়ের দৃশ্যে King Lear-এর মুখে— তিনি নিজেকে অপরাধীর চেয়ে অধিক অন্যায়ের শিকার বলে বর্ণনা করেন।
-
-    </blockquote>
-    </details>
-
-82. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
-    (a) Macbeth  
-    (b) Othello  
-    (c) Hamlet  
-    (d) King Lear
-
-    answer: b — Othello  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) Othello।** ডেসডিমোনা শেক্সপিয়রের ট্র্যাজেডি ‘Othello’-এর নায়িকা, ওথেলোর স্ত্রী।
-
-    </blockquote>
-    </details>
-
-83. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
-    (a) Julias Caesar  
-    (b) Macbeth  
-    (c) Comedy of Errors  
-    (d) As you Like it
-
-    answer: d — As you Like it  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) As you Like it।** বিখ্যাত পঙ্‌ক্তি ‘Sweet are the uses of adversity’ শেক্সপিয়রের কমেডি ‘As You Like It’-এর সংলাপ।
-
-    </blockquote>
-    </details>
-
-84. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
-    (a) Lady Macbeth  
-    (b) Banquo  
-    (c) Duncan  
-    (d) Macbeth
-
-    answer: d — Macbeth  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (d) Macbeth।** এই বিখ্যাত সংলাপ শেক্সপিয়রের ট্র্যাজেডি ‘Macbeth’-এ স্বয়ং ম্যাকবেথ উচ্চারণ করেন (স্ত্রীর মৃত্যুসংবাদের পর)।
-
-    </blockquote>
-    </details>
-
-85. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
-    (a) Harold Pinter  
-    (b) G.B. Shaw  
-    (c) T.S. Eliot  
-    (d) Samuel Beckett
-
-    answer: c — T.S. Eliot  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) T.S. Eliot।** কাব্যনাটক ‘Murder in the Cathedral’ রচনা করেন টি. এস. এলিয়ট (আর্চবিশপ টমাস বেকেটের হত্যা নিয়ে)।
-
-    </blockquote>
-    </details>
-
-86. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
-    (a) John Dryden  
-    (b) William Congreve  
-    (c) John Bunyan  
-    (d) Francis Bacon
-
-    answer: a — John Dryden  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) John Dryden।** ‘All for Love’ নাটকটি জন ড্রাইডেনের লেখা (অ্যান্টনি-ক্লিওপেট্রা কাহিনি অবলম্বনে)।
-
-    </blockquote>
-    </details>
-
-87. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
-    (a) The Tempest  
-    (b) Hamlet  
-    (c) Macbeth  
-    (d) Othello
-
-    answer: a — The Tempest  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (a) The Tempest।** ক্যালিবান শেক্সপিয়রের ‘The Tempest’ নাটকের একটি গুরুত্বপূর্ণ (দানবীয়) চরিত্র।
-
-    </blockquote>
-    </details>
-
-88. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
-    (a) a tragedy by William Shakespeare  
-    (b) a poem by Lord Byron  
-    (c) a play by Bernard Shaw  
-    (d) a novel by S.T. Coleridge
-
-    answer: c — a play by Bernard Shaw  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (c) a play by Bernard Shaw।** ‘Caesar and Cleopatra’ জর্জ বার্নার্ড শ রচিত নাটক।
-
-    </blockquote>
-    </details>
-
-89. **Who wrote the play ‘The Way of the World’?** *[43rd BCS 2021-10-29]*  
+77. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
     (a) William Shakespeare  
-    (b) William Congreve  
-    (c) Ben Jonson  
-    (d) Oscar Wilde
+    (b) William Wordsworth  
+    (c) William Golding  
+    (d) T.S. Eliot
 
-    answer: b — William Congreve  
-
-    <details>
-    <summary><b>Explanation</b></summary>
-    <blockquote>
-
-    **সঠিক উত্তর: (b) William Congreve।** restoration comedy ‘The Way of the World’ রচনা করেন উইলিয়াম কংগ্রিভ।
-
-    </blockquote>
-    </details>
-
-90. **Where is the setting of the play ‘Hamlet’?** *[43rd BCS 2021-10-29]*  
-    (a) England  
-    (b) Italy  
-    (c) France  
-    (d) Denmark
-
-    answer: d — Denmark  
+    answer: c — William Golding  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) Denmark।** শেক্সপিয়রের ‘Hamlet’ নাটকের পটভূমি ডেনমার্কের এলসিনোর দুর্গ।
+    **সঠিক উত্তর: (c) William Golding।** ‘Lord of the Flies’ (১৯৫৪) William Golding রচিত একটি রূপকধর্মী (allegorical) উপন্যাস, যেখানে একদল শিশু নির্জন দ্বীপে আটকা পড়ে মানব-প্রকৃতির আদিম হিংস্রতা প্রকাশ করে। Golding ১৯৮৩ সালে সাহিত্যে নোবেল পান।
 
     </blockquote>
     </details>
 
-91. **What kind of play is ‘Julius Ceasar’?** *[43rd BCS 2021-10-29]*  
-    (a) romantic  
-    (b) anti-romantic  
-    (c) comedy  
-    (d) historical
+78. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
+    (a) E. M. Forster  
+    (b) Virginia Woolf  
+    (c) Aldous Leonard Huxley  
+    (d) Graham Greene
 
-    answer: d — historical  
+    answer: c — Aldous Leonard Huxley  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) historical।** শেক্সপিয়রের ‘Julius Caesar’ একটি ইতিহাসাশ্রিত (তথা রোমান) ট্র্যাজেডি/ঐতিহাসিক নাটক।
+    **সঠিক উত্তর: (c) Aldous Huxley।** ডিস্টোপীয়/ভবিষ্যৎ-কল্পনানির্ভর উপন্যাস ‘Brave New World’ (১৯৩২) রচনা করেন Aldous Huxley।
 
     </blockquote>
     </details>
 
-92. **‘Shylock’ is a character in the play-** *[41st BCS 2021-03-19]*  
-    (a) Twelfth Night  
-    (b) The Merchant of Venice  
-    (c) Romeo and Juliet  
-    (d) Measure of Measure
+79. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
+    (a) Joseph Conrad  
+    (b) Doris Lessing  
+    (c) John Osborne  
+    (d) Thomas Hardy
 
-    answer: b — The Merchant of Venice  
+    answer: a — Joseph Conrad  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (b) The Merchant of Venice।** শাইলক শেক্সপিয়রের ‘The Merchant of Venice’ নাটকের ইহুদি মহাজন চরিত্র।
+    **সঠিক উত্তর: (a) Joseph Conrad।** ঔপনিবেশিক আফ্রিকার পটভূমিতে লেখা নভেলা ‘Heart of Darkness’ (১৮৯৯) রচনা করেন Joseph Conrad।
 
     </blockquote>
     </details>
 
-93. **The play ‘The Birthday Party’ is written by-** *[41st BCS 2021-03-19]*  
-    (a) Samuel Beckett  
-    (b) Henry Livings  
-    (c) Harold Pinter  
-    (d) Arthur Miller
+80. **The two cities in A Tale of Two Cities are -** *[46th BCS 2024-04-26]*  
+    (a) London and Manchester  
+    (b) London and Paris  
+    (c) Paris and New York  
+    (d) Paris and Geneva
 
-    answer: c — Harold Pinter  
+    answer: b — London and Paris  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) Harold Pinter।** অ্যাবসার্ড নাটক ‘The Birthday Party’ রচনা করেন হ্যারল্ড পিন্টার।
+    **সঠিক উত্তর: (b) London and Paris।** Charles Dickens-এর ঐতিহাসিক উপন্যাস ‘A Tale of Two Cities’ (১৮৫৯) ফরাসি বিপ্লবের পটভূমিতে লন্ডন ও প্যারিস— এই দুই শহরকে কেন্দ্র করে রচিত।
 
     </blockquote>
     </details>
 
-94. **‘Why, then, ‘its none to you, for there is nothing either good or bad, but thinking makes it so.’ This extract is taken from the drama-** *[41st BCS 2021-03-19]*  
-    (a) King Lear  
-    (b) Macbeth  
-    (c) As You Like It  
-    (d) Hamlet
+81. **The author of A Farewell to Arms is -** *[46th BCS 2024-04-26]*  
+    (a) Somerset Maugham  
+    (b) Ernest Hemingway  
+    (c) D.H. Lawrence  
+    (d) Jane Austen
 
-    answer: d — Hamlet  
+    answer: b — Ernest Hemingway  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (d) Hamlet।** বিখ্যাত উক্তি ‘there is nothing either good or bad, but thinking makes it so’ শেক্সপিয়রের ‘Hamlet’ নাটকের।
+    **সঠিক উত্তর: (b) Ernest Hemingway।** যুদ্ধ ও প্রেমের পটভূমিতে লেখা উপন্যাস ‘A Farewell to Arms’ (১৯২৯) রচনা করেন মার্কিন ঔপন্যাসিক Ernest Hemingway।
 
     </blockquote>
     </details>
 
-95. **In Shakespeare’s play Hamlet, Hamlet was prince of-** *[41st BCS 2021-03-19]*  
-    (a) Norway  
-    (b) Britain  
-    (c) Denmark  
-    (d) France
+82. **Which novel is written by an Indian novelist?** *[46th BCS 2024-04-26]*  
+    (a) The Ministry of Utmost Happiness  
+    (b) The Return of the Native  
+    (c) Things Fall Apart  
+    (d) Heart of Darkness
 
-    answer: c — Denmark  
+    answer: a — The Ministry of Utmost Happiness  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) Denmark।** ‘Hamlet’ নাটকে হ্যামলেট ছিলেন ডেনমার্কের যুবরাজ।
+    **সঠিক উত্তর: (a) The Ministry of Utmost Happiness।** এটি ভারতীয় লেখিকা অরুন্ধতী রায়ের উপন্যাস (২০১৭)। (Return of the Native— Hardy; Things Fall Apart— Achebe; Heart of Darkness— Conrad।)
 
     </blockquote>
     </details>
 
-96. **‘Was this the face that launch’d a thousand ships, And burnt the topless towers of Ilium?’ Who speaks the famous lines?** *[41st BCS 2021-03-19]*  
-    (a) Caesar  
-    (b) Antony  
-    (c) Faustus  
-    (d) Romeo
+83. **Which of the following novels was written by George Orwell?** *[45th BCS 2023-05-19]*  
+    (a) 1984  
+    (b) Brave New World  
+    (c) A clockwork Orange  
+    (d) For Whom the Bell Tolls
 
-    answer: c — Faustus  
+    answer: a — 1984  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) Faustus।** ক্রিস্টোফার মার্লোর ‘Doctor Faustus’ নাটকে হেলেনকে দেখে ফস্টাস এই বিখ্যাত পঙ্‌ক্তি উচ্চারণ করেন।
+    **সঠিক উত্তর: (a) 1984।** ডিস্টোপীয় উপন্যাস ‘1984’ লিখেছেন জর্জ অরওয়েল। (Brave New World— হাক্সলি, A Clockwork Orange— বার্জেস, For Whom the Bell Tolls— হেমিংওয়ে।)
 
     </blockquote>
     </details>
 
-97. **The Character ‘Alfred Doolittle’ is taken from Shaw’s play titled-** *[41st BCS 2021-03-19]*  
-    (a) Pygmalion  
-    (b) Man and Superman  
-    (c) The Doctor’s Dilemma  
-    (d) Mrs. Warren’s Profession
+84. **The character, Elizabeth Bennett, appears in the novel––** *[45th BCS 2023-05-19]*  
+    (a) Pride and Prejudice  
+    (b) Tess of the D’Urbervilles  
+    (c) Wuthering Heights  
+    (d) Jane Eyre
 
-    answer: a — Pygmalion  
+    answer: a — Pride and Prejudice  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (a) Pygmalion।** আলফ্রেড ডুলিটল (ইলাইজার বাবা) জর্জ বার্নার্ড শ-এর ‘Pygmalion’ নাটকের চরিত্র।
+    **সঠিক উত্তর: (a) Pride and Prejudice।** এলিজাবেথ বেনেট জেন অস্টেনের ‘Pride and Prejudice’ উপন্যাসের প্রধান নারী চরিত্র।
 
     </blockquote>
     </details>
 
-98. **William Shakespeare was born in -** *[40th BCS 2019-05-03]*  
-    (a) 1616  
-    (b) 1664  
-    (c) 1564  
-    (d) 1493
+85. **Clym Yeobringht is the protagonist of the novel––** *[45th BCS 2023-05-19]*  
+    (a) David Copperfield  
+    (b) Adam Bede  
+    (c) A passage of India  
+    (d) The Return of the Native
 
-    answer: c — 1564  
+    answer: d — The Return of the Native  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) 1564।** শেক্সপিয়ার ১৫৬৪ সালে স্ট্র্যাটফোর্ড-আপন-অ্যাভনে জন্মগ্রহণ করেন এবং ১৬১৬ সালে মারা যান।
+    **সঠিক উত্তর: (d) The Return of the Native।** ক্লিম ইয়োব্রাইট টমাস হার্ডির উপন্যাস ‘The Return of the Native’-এর প্রধান চরিত্র।
 
     </blockquote>
     </details>
 
-99. **‘Sweet Helen make me immortal with a kiss.’ The sentence has been taken from the play-** *[40th BCS 2019-05-03]*  
-    (a) Remeo and Juliet  
-    (b) Caesar and Cleopatra  
-    (c) Doctor Faustus  
-    (d) Antony and Cleopatra
+86. **Who wrote the picaresque novel titled ‘Tom Jones’?** *[44th BCS 2022-05-27]*  
+    (a) Samuel Richardson  
+    (b) Horace Walpole  
+    (c) Henry Fielding  
+    (d) Laurence Sterne
 
-    answer: c — Doctor Faustus  
+    answer: c — Henry Fielding  
 
     <details>
     <summary><b>Explanation</b></summary>
     <blockquote>
 
-    **সঠিক উত্তর: (c) Doctor Faustus।** ক্রিস্টোফার মার্লোর ‘Doctor Faustus’ নাটকে হেলেনকে উদ্দেশ্য করে ফস্টাসের এই বিখ্যাত উক্তি।
+    **সঠিক উত্তর: (c) Henry Fielding।** picaresque উপন্যাস ‘Tom Jones’ রচনা করেন হেনরি ফিল্ডিং।
 
     </blockquote>
     </details>
 
-100. **‘What’s in a name? That which we call a rose By any other name would smell as sweet’- Who said this?** *[40th BCS 2019-05-03]*  
-     (a) Juliet  
-     (b) Romeo  
-     (c) Portia  
-     (d) Rosalind
+87. **The story of ‘Moby Dick’ centres on-** *[44th BCS 2022-05-27]*  
+    (a) a mermaid  
+    (b) a whale  
+    (c) a crocodile  
+    (d) a shark
 
-     answer: a — Juliet  
+    answer: b — a whale  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (a) Juliet।** শেক্সপিয়ারের ‘Romeo and Juliet’ নাটকে জুলিয়েট এই উক্তিটি করেন— নাম নয়, মানুষটিই আসল।
+    **সঠিক উত্তর: (b) a whale।** হারমান মেলভিলের ‘Moby Dick’ উপন্যাসের কেন্দ্রে রয়েছে একটি বিশাল সাদা তিমি (whale)।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-101. **‘All the perfumes of Arabia will not sweeten this little hand.’- Who said this?** *[40th BCS 2019-05-03]*  
-     (a) Macbeth  
-     (b) Lady Macbeth  
-     (c) Lady Macduff  
-     (d) Macduff
+88. **Who wrote the short story ‘The Ant and the Grasshopper’?** *[44th BCS 2022-05-27]*  
+    (a) Guy de Maupassant  
+    (b) W. Somerest Maugham  
+    (c) J.K. Rawlings  
+    (d) O’Henry
 
-     answer: b — Lady Macbeth  
+    answer: b — W. Somerest Maugham  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (b) Lady Macbeth।** ‘Macbeth’ নাটকের ঘুমন্ত-হাঁটা দৃশ্যে অপরাধবোধে জর্জরিত লেডি ম্যাকবেথ এই উক্তি করেন।
+    **সঠিক উত্তর: (b) W. Somerest Maugham।** ছোটগল্প ‘The Ant and the Grasshopper’ রচনা করেন ডব্লিউ. সমারসেট মম।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-102. **‘To be, or not to be that is the question,’ – is a famous soliloquy from –** *[39th BCS 2018-08-03]*  
-     (a) Macbeth  
-     (b) King Lear  
-     (c) Othello  
-     (d) Hamlet
+89. **Who is the author of ‘Jane Eyre’?** *[43rd BCS 2021-10-29]*  
+    (a) Charlotte Bronte  
+    (b) Emily Bronte  
+    (c) Jane Austen  
+    (d) Mary Shelley
 
-     answer: d — Hamlet  
+    answer: a — Charlotte Bronte  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (d) Hamlet।** শেক্সপিয়ারের ‘Hamlet’ নাটকে হ্যামলেটের বিখ্যাত স্বগতোক্তি ‘To be, or not to be’।
+    **সঠিক উত্তর: (a) Charlotte Bronte।** ‘Jane Eyre’ উপন্যাসের লেখক শার্লট ব্রন্টি।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-103. **Who is the author of ‘Man and Superman’?** *[38th BCS 2017-12-29]*  
-     (a) G.B. Shaw  
-     (b) Thomas Hardy  
-     (c) Ernest Hemingway  
-     (d) Charles Dickens
+90. **Which of the following novels is not written by an English writer?** *[43rd BCS 2021-10-29]*  
+    (a) A Passage to India  
+    (b) Sons and Lovers  
+    (c) Once Hundred Years of Solitude  
+    (d) Pride and Prejudice
 
-     answer: a — G.B. Shaw  
+    answer: c — Once Hundred Years of Solitude  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (a) G.B. Shaw।** ‘Man and Superman’ (১৯০৩) জর্জ বার্নার্ড শ-র বিখ্যাত নাটক।
+    **সঠিক উত্তর: (c) One Hundred Years of Solitude।** এটি কলম্বীয় লেখক গাব্রিয়েল গার্সিয়া মার্কেসের উপন্যাস। বাকিগুলো ইংরেজ লেখকদের।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-104. **The play ‘The Spanish Tragedy’ is written by–** *[38th BCS 2017-12-29]*  
-     (a) Thomas Kyd  
-     (b) Christopher Marlowe  
-     (c) Shakespeare  
-     (d) Ben Jonson
+91. **O’Henry was from-** *[43rd BCS 2021-10-29]*  
+    (a) Canada  
+    (b) America  
+    (c) England  
+    (d) Ireland
 
-     answer: a — Thomas Kyd  
+    answer: b — America  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (a) Thomas Kyd।** ‘The Spanish Tragedy’ টমাস কিডের বিখ্যাত প্রতিশোধমূলক (revenge) নাটক।
+    **সঠিক উত্তর: (b) America।** ছোটগল্পকার ও’হেনরি (William Sydney Porter) ছিলেন একজন মার্কিন লেখক।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-105. **Fill in the blank.‘_____’ is Shakespeare's last play.** *[37th BCS 2016-09-30]*  
-     (a) As You Like It  
-     (b) Macbeth  
-     (c) Tempest  
-     (d) Othello
+92. **Who is the author of the novel ‘The God of Small Things’?** *[43rd BCS 2021-10-29]*  
+    (a) Thomas Hardy  
+    (b) Jhumpa Lahiri  
+    (c) R. K. Narayan  
+    (d) Arundhati Roy
 
-     answer: c — Tempest  
+    answer: d — Arundhati Roy  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (c) Tempest।** ‘The Tempest’ সাধারণভাবে শেক্সপিয়ারের একক-রচিত শেষ নাটক হিসেবে বিবেচিত।
+    **সঠিক উত্তর: (d) Arundhati Roy।** বুকার পুরস্কারজয়ী উপন্যাস ‘The God of Small Things’ লিখেছেন অরুন্ধতী রায়।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-106. **Who has written the play ‘Volpone’?** *[37th BCS 2016-09-30]*  
-     (a) John Webster  
-     (b) Ben Jonson  
-     (c) Christopher Marlowe  
-     (d) William Shakespeare
+93. **‘Moby Dick’ a novel, was written by-** *[43rd BCS 2021-10-29]*  
+    (a) Herman Melville  
+    (b) Nathaniel Hawthorne  
+    (c) Mark Twain  
+    (d) William Faulkner
 
-     answer: b — Ben Jonson  
+    answer: a — Herman Melville  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (b) Ben Jonson।** ব্যঙ্গাত্মক কমেডি ‘Volpone’ বেন জনসনের রচনা।
+    **সঠিক উত্তর: (a) Herman Melville।** ‘Moby Dick’ উপন্যাসের লেখক হারমান মেলভিল।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-107. **Othello gave Desdemona _____ as a token of love :** *[37th BCS 2016-09-30]*  
-     (a) Ring  
-     (b) Handkerchief  
-     (c) Pendant  
-     (d) Bangles
+94. **“A Passage to India” is written by:** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) E.M. Forster  
+    (b) Nirad C. Chaudhuri  
+    (c) Rudyard Kipling  
+    (d) Walt Whitman
 
-     answer: b — Handkerchief  
+    answer: a — E.M. Forster  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (b) Handkerchief।** ‘Othello’ নাটকে ভালোবাসার নিদর্শন হিসেবে ওথেলো ডেসডিমোনাকে একটি রুমাল (handkerchief) দেয়— যা পরে ট্র্যাজেডির কেন্দ্রবিন্দু হয়।
+    **সঠিক উত্তর: (a) E.M. Forster।** উপন্যাস ‘A Passage to India’ রচনা করেন ইংরেজ লেখক ই. এম. ফরস্টার।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-108. **Shakespeare's ‘Measure for Measure’ is a successful–** *[36th BCS 2016-01-08]*  
-     (a) tragedy  
-     (b) comedy  
-     (c) tragi-comedy  
-     (d) melodrama
+95. **Who wrote Dr. Zivago?** *[42nd BCS (Special-Health) 2021-02-26]*  
+    (a) Maxim Gorky  
+    (b) Boris Pastornak  
+    (c) Fyodor Dostoevsky  
+    (d) Leo Tolstoy
 
-     answer: b — comedy  
+    answer: b — Boris Pastornak  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (b) comedy।** উৎসে ‘comedy’ ধরা হয়েছে (First Folio-তে এটি Comedy শ্রেণিতে)। *উল্লেখ্য, গম্ভীর বিষয়বস্তুর কারণে একে ‘problem play/tragi-comedy’-ও বলা হয়।*
+    **সঠিক উত্তর: (b) Boris Pasternak।** নোবেলজয়ী উপন্যাস ‘Doctor Zhivago’ লিখেছেন রুশ লেখক বরিস পাস্তেরনাক।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-109. **‘Frailty thy name is woman’–is a famous dialogue from.** *[36th BCS 2016-01-08]*  
-     (a) Christopher Marlowe  
-     (b) John Webstar  
-     (c) W. Shakespeare  
-     (d) T.S. Eliot
+96. **‘Vanity Fair’ is a novel written by-** *[41st BCS 2021-03-19]*  
+    (a) D. H. Lawrence  
+    (b) William Makepeace Thackeray  
+    (c) Joseph Conrad  
+    (d) Virgina Woolf
 
-     answer: c — W. Shakespeare  
+    answer: b — William Makepeace Thackeray  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (c) W. Shakespeare।** ‘Frailty, thy name is woman’ শেক্সপিয়ারের ‘Hamlet’ নাটকের বিখ্যাত সংলাপ।
+    **সঠিক উত্তর: (b) William Makepeace Thackeray।** ‘Vanity Fair’ উপন্যাসের লেখক উইলিয়াম মেকপিস থ্যাকারে।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-110. **‘The Merchant of Venice’ is a Shakespearean play about–** *[36th BCS 2016-01-08]*  
-     (a) a Jew  
-     (b) a Moor  
-     (c) a Roman  
-     (d) a Turk
+97. **‘Pip’ is the protagonist in Charles Dickens’ novel-** *[41st BCS 2021-03-19]*  
+    (a) A Christmas Carol  
+    (b) A Tale of Two Cities  
+    (c) Oliver Twist  
+    (d) Great Expectations
 
-     answer: a — a Jew  
+    answer: d — Great Expectations  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (a) a Jew।** ‘The Merchant of Venice’-এর কেন্দ্রীয় চরিত্র ইহুদি মহাজন শাইলক (a Jew)।
+    **সঠিক উত্তর: (d) Great Expectations।** ‘Pip’ (Philip Pirrip) চার্লস ডিকেন্সের ‘Great Expectations’ উপন্যাসের নায়ক।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-111. **The play ‘Candida’ is by–** *[36th BCS 2016-01-08]*  
-     (a) James Joyce  
-     (b) Shakespeare  
-     (c) G. B. Shaw  
-     (d) Arthur Miller
+98. **‘Lady Chatterley’s Lover’ was written by the author of-** *[41st BCS 2021-03-19]*  
+    (a) Lord Jim  
+    (b) The Rainbow  
+    (c) Ulysses  
+    (d) A Passage to India
 
-     answer: c — G. B. Shaw  
+    answer: b — The Rainbow  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (c) G. B. Shaw।** ‘Candida’ জর্জ বার্নার্ড শ-র নাটক।
+    **সঠিক উত্তর: (b) The Rainbow।** ‘Lady Chatterley’s Lover’-এর লেখক ডি. এইচ. লরেন্স; তিনিই ‘The Rainbow’ উপন্যাসেরও রচয়িতা।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-112. **The play Arms and the Man is by-** *[35th BCS 2015-03-06]*  
-     (a) James Joyce  
-     (b) Samuel Beckett  
-     (c) Arthur Miller  
-     (d) George Bernard Shaw
+99. **Who is the author of the first scientific romance ‘The Time Machine’?** *[41st BCS 2021-03-19]*  
+    (a) H. G. Wells  
+    (b) Samuel Butler  
+    (c) Henry James  
+    (d) George Moore
 
-     answer: d — George Bernard Shaw  
+    answer: a — H. G. Wells  
 
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
+    <details>
+    <summary><b>Explanation</b></summary>
+    <blockquote>
 
-     **সঠিক উত্তর: (d) George Bernard Shaw।** যুদ্ধবিরোধী ব্যঙ্গনাটক ‘Arms and the Man’ জি.বি. শ-র রচনা।
+    **সঠিক উত্তর: (a) H. G. Wells।** বিজ্ঞান-কল্পকাহিনি ‘The Time Machine’ রচনা করেন এইচ. জি. ওয়েলস।
 
-     </blockquote>
-     </details>
+    </blockquote>
+    </details>
 
-113. **Othello is a Shakespeare's play about -** *[35th BCS 2015-03-06]*  
-     (a) A Jew  
-     (b) A Roman  
-     (c) A Turk  
-     (d) A Moor
-
-     answer: d — A Moor  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) A Moor।** ‘Othello’ নাটকের কেন্দ্রীয় চরিত্র ওথেলো একজন মুর (A Moor)— উত্তর আফ্রিকান যোদ্ধা।
-
-     </blockquote>
-     </details>
-
-114. **Riders to the Sea is -** *[35th BCS 2015-03-06]*  
-     (a) an epic poem  
-     (b) a novella  
-     (c) a one-act play  
-     (d) a theatrical adaptation of a poem
-
-     answer: c — a one-act play  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) a one-act play।** জে.এম. সিঙের ‘Riders to the Sea’ একটি বিখ্যাত একাঙ্কিকা (one-act play)।
-
-     </blockquote>
-     </details>
-
-115. **"To be, or not to be, that is the question" is a famous dialogue from-** *[35th BCS 2015-03-06]*  
-     (a) Othello  
-     (b) Romeo and Juliet  
-     (c) Hamlet  
-     (d) Macbeth
-
-     answer: c — Hamlet  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) Hamlet।** শেক্সপিয়ারের ‘Hamlet’ নাটকের বিখ্যাত স্বগতোক্তি।
-
-     </blockquote>
-     </details>
-
-116. **"To be or not to be, that is the ____."** *[29th BCS 2009-08-14]*  
-     (a) meaning  
-     (b) question  
-     (c) answer  
-     (d) issue
-
-     answer: b — question  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) question।** বিখ্যাত উক্তিটি শেক্সপিয়রের নাটক ‘Hamlet’-এর— ‘To be or not to be, that is the question’।
-
-     </blockquote>
-     </details>
-
-117. **Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream?** *[29th BCS 2009-08-14]*  
-     (a) Ben Johnson  
-     (b) Christopher Marlowe  
-     (c) John Dryden  
-     (d) William Shakespeare
-
-     answer: d — William Shakespeare  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) William Shakespeare।** ‘The Tempest’ ও ‘A Midsummer Night’s Dream’— উভয় নাটকের রচয়িতা উইলিয়াম শেক্সপিয়র।
-
-     </blockquote>
-     </details>
-
-118. **Shakespeare is known mostly for his-** *[16th BCS 1994-01-01]*  
-     (a) poetry  
-     (b) novels  
-     (c) autobiography  
-     (d) plays
-
-     answer: d — plays  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) plays।** উইলিয়াম শেকসপিয়র মূলত নাট্যকার হিসেবে বিশ্বখ্যাত; তাঁর রচিত ট্র্যাজেডি (Hamlet, Macbeth, Othello, King Lear), কমেডি ও ঐতিহাসিক নাটকই তাঁর প্রধান কীর্তি। তিনি সনেটও লিখেছেন, তবে সবচেয়ে বেশি পরিচিত তাঁর নাটকের (plays) জন্য।
-
-     </blockquote>
-     </details>
-
-119. **Which of the following school of literary writings is connected with a medical theory?** *[15th BCS 1993-01-01]*  
-     (a) Comedy of Manners  
-     (b) Theater of the Absurd  
-     (c) Heroic Tragedy  
-     (d) Comedy of Humours
-
-     answer: d — Comedy of Humours  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) Comedy of Humours।** "Comedy of Humours" ধারাটি (বেন জনসন প্রবর্তিত) মধ্যযুগীয় চিকিৎসাতত্ত্বের ওপর ভিত্তি করে গড়া; ঐ তত্ত্ব অনুযায়ী দেহের চারটি তরল বা "humour" (রক্ত, কফ, পীত পিত্ত ও কৃষ্ণ পিত্ত)-এর ভারসাম্যই মানুষের স্বভাব নির্ধারণ করে। এর কোনো একটির আধিক্যে সৃষ্ট একপেশে চরিত্র নিয়েই এই কমেডি।
-
-     </blockquote>
-     </details>
-
-120. **‘Caesar and Cleopatra’ is-** *[12th BCS 1991-01-01]*  
-     (a) a tragedy by Shakespeare  
-     (b) a play By G.B. Shaw  
-     (c) a poem by Lord Byron  
-     (d) a novel by S.T. Coleridge
-
-     answer: b — a play By G.B. Shaw  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) a play by G.B. Shaw।** "Caesar and Cleopatra" (১৯০১) আইরিশ নাট্যকার জর্জ বার্নার্ড শ-এর লেখা একটি নাটক, যা রোমান সেনাপতি সিজার ও মিশরের রানী ক্লিওপেট্রার সম্পর্ক নিয়ে রচিত।
-
-     </blockquote>
-     </details>
-
-121. **Who is the greatest modern English dramatist?** *[12th BCS 1991-01-01]*  
-     (a) Verginia Woolf  
-     (b) George Bernard Shaw  
-     (c) P.B. Shelley  
-     (d) S.T. Coleridge
-
-     answer: b — George Bernard Shaw  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) George Bernard Shaw।** জর্জ বার্নার্ড শ আধুনিক ইংরেজি সাহিত্যের শ্রেষ্ঠ নাট্যকার হিসেবে বিবেচিত; তিনি ১৯২৫ সালে সাহিত্যে নোবেল পুরস্কার পান। (Virginia Woolf—ঔপন্যাসিক; Shelley—কবি।)
-
-     </blockquote>
-     </details>
-
-## Novel & Fiction (50)
-
-122. **In Gulliver’s Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?** *[50th BCS 2026-01-30]*  
-     (a) pride  
-     (b) lies  
-     (c) peace & wisdom  
-     (d) silly rules
-
-     answer: c — peace & wisdom  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) peace & wisdom।** Jonathan Swift-এর ব্যঙ্গাত্মক উপন্যাস *Gulliver’s Travels*-এর প্রথম যাত্রায় লিলিপুটদের মধ্যে ফুটে উঠেছে মিথ্যা গর্ব (pride), মিথ্যাচার (lies) ও অযৌক্তিক রীতিনীতি (silly rules) — অর্থাৎ Swift তাদের সমাজের প্রহসন করেছেন। কিন্তু ‘শান্তি ও প্রজ্ঞা’ (peace & wisdom) তিনি দেখাননি; বরং এর অনুপস্থিতিই ব্যঙ্গের লক্ষ্য। তাই এটিই ব্যতিক্রম।
-
-     </blockquote>
-     </details>
-
-123. **Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?** *[50th BCS 2026-01-30]*  
-     (a) Jane Eyre  
-     (b) Emma  
-     (c) Wuthering Heights  
-     (d) Persuasion
-
-     answer: c — Wuthering Heights  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) Wuthering Heights।** Emily Brontë রচিত *Wuthering Heights* প্রেম, ঘৃণা, হিংসা ও প্রতিশোধের এক তীব্র, ধ্বংসাত্মক আখ্যান, যা Catherine ও Heathcliff-কে ঘিরে দুই প্রজন্ম ধরে চলে। *Jane Eyre* (Charlotte Brontë) এবং *Emma*, *Persuasion* (Jane Austen) ভিন্ন ধরনের উপন্যাস।
-
-     </blockquote>
-     </details>
-
-124. **Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-** *[50th BCS 2026-01-30]*  
-     (a) Shadow of the Moon by MM Kaye  
-     (b) Bhowani Junction by John Masters  
-     (c) Kim by Rudyard Kipling  
-     (d) A Passage to India by EM Forster
-
-     answer: d — A Passage to India by EM Forster  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) A Passage to India by EM Forster।** E.M. Forster-এর *A Passage to India* ঔপনিবেশিক ভারতে বর্ণবৈষম্য, ক্ষমতার দমননীতি এবং প্রাচ্য-পাশ্চাত্যের মধ্যে দুস্তর ব্যবধানকে ফুটিয়ে তোলে — Dr. Aziz ও Fielding-এর বন্ধুত্বের ব্যর্থতায় “পূর্ব-পশ্চিমের মিলন সহজ নয়” বার্তাটি স্পষ্ট। প্রধান চরিত্র — Dr. Aziz, Fielding, Mrs. Moore, Adela Quested।
-
-     </blockquote>
-     </details>
-
-125. **The novel ‘Wuthering Heights’ was penned by the author under the penname-** *[49th BCS 2025-10-10]*  
-     (a) Ellise Bellet  
-     (b) Ellis Belle  
-     (c) Ellis Bell  
-     (d) Una Elis
-
-     answer: c — Ellis Bell  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) Ellis Bell।** ‘Wuthering Heights’ (১৮৪৭) উপন্যাসের লেখক Emily Brontë, যিনি ‘Ellis Bell’ পুরুষালি ছদ্মনামে লিখতেন। ঊনবিংশ শতকের ব্রিটেনে নারী-লেখকদের প্রতি সামাজিক বাধা এড়াতে ব্রন্টি তিন বোন পুরুষ ছদ্মনাম নেন— Charlotte = Currer Bell, Emily = Ellis Bell, Anne = Acton Bell।
-
-     কেন বাকিগুলো নয়: Ellise Bellet, Ellis Belle ও Una Elis— কোনোটিই Emily Brontë-এর প্রকৃত ছদ্মনাম নয়।
-
-     </blockquote>
-     </details>
-
-126. **“____ I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth” - the statement occurs in-** *[49th BCS 2025-10-10]*  
-     (a) Robinson Crusoe  
-     (b) A Doll’s House  
-     (c) Vanity Fair  
-     (d) Gulliver’s Travels
-
-     answer: d — Gulliver’s Travels  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) Gulliver’s Travels।** উক্তিটি Jonathan Swift-এর ব্যঙ্গ-উপন্যাস ‘Gulliver’s Travels’ (১৭২৬)-এর দ্বিতীয় পর্ব ‘A Voyage to Brobdingnag’-এ ব্রবডিংনাগের রাজা গালিভারের কাছে ইংরেজ জাতির বর্ণনা শুনে মন্তব্যটি করেন— এটি তৎকালীন ইউরোপীয় সমাজ ও রাজনীতির প্রতি সুইফটের তীব্র ব্যঙ্গ।
-
-     কেন বাকিগুলো নয়: ‘Robinson Crusoe’ (Daniel Defoe), ‘A Doll’s House’ (Ibsen-এর নাটক) ও ‘Vanity Fair’ (Thackeray)— এই উক্তির উৎস নয়।
-
-     </blockquote>
-     </details>
-
-127. **Charles Dickens was an English ___** *[48th BCS 2025-07-18]*  
-     (a) poet  
-     (b) playwright  
-     (c) politician  
-     (d) novelist
-
-     answer: d — novelist  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) novelist।** চার্লস ডিকেন্স ঊনবিংশ শতকের বিখ্যাত ইংরেজ ঔপন্যাসিক, যিনি সামাজিক বৈষম্য ও দারিদ্র্যকে উপন্যাসে তুলে ধরেন। বিখ্যাত উপন্যাস— Oliver Twist, David Copperfield, A Tale of Two Cities, Great Expectations, Hard Times।
-
-     </blockquote>
-     </details>
-
-128. **Lord of the Flies was written by ___.** *[48th BCS 2025-07-18]*  
-     (a) William Shakespeare  
-     (b) William Wordsworth  
-     (c) William Golding  
-     (d) T.S. Eliot
-
-     answer: c — William Golding  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) William Golding।** ‘Lord of the Flies’ (১৯৫৪) William Golding রচিত একটি রূপকধর্মী (allegorical) উপন্যাস, যেখানে একদল শিশু নির্জন দ্বীপে আটকা পড়ে মানব-প্রকৃতির আদিম হিংস্রতা প্রকাশ করে। Golding ১৯৮৩ সালে সাহিত্যে নোবেল পান।
-
-     </blockquote>
-     </details>
-
-129. **Who authored the futuristic novel ‘Brave New World’?** *[47th BCS 2025-09-19]*  
-     (a) E. M. Forster  
-     (b) Virginia Woolf  
-     (c) Aldous Leonard Huxley  
-     (d) Graham Greene
-
-     answer: c — Aldous Leonard Huxley  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) Aldous Huxley।** ডিস্টোপীয়/ভবিষ্যৎ-কল্পনানির্ভর উপন্যাস ‘Brave New World’ (১৯৩২) রচনা করেন Aldous Huxley।
-
-     </blockquote>
-     </details>
-
-130. **Who wrote the novella ‘Heart of Darkness’?** *[47th BCS 2025-09-19]*  
-     (a) Joseph Conrad  
-     (b) Doris Lessing  
-     (c) John Osborne  
-     (d) Thomas Hardy
-
-     answer: a — Joseph Conrad  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) Joseph Conrad।** ঔপনিবেশিক আফ্রিকার পটভূমিতে লেখা নভেলা ‘Heart of Darkness’ (১৮৯৯) রচনা করেন Joseph Conrad।
-
-     </blockquote>
-     </details>
-
-131. **The two cities in A Tale of Two Cities are -** *[46th BCS 2024-04-26]*  
-     (a) London and Manchester  
-     (b) London and Paris  
-     (c) Paris and New York  
-     (d) Paris and Geneva
-
-     answer: b — London and Paris  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) London and Paris।** Charles Dickens-এর ঐতিহাসিক উপন্যাস ‘A Tale of Two Cities’ (১৮৫৯) ফরাসি বিপ্লবের পটভূমিতে লন্ডন ও প্যারিস— এই দুই শহরকে কেন্দ্র করে রচিত।
-
-     </blockquote>
-     </details>
-
-132. **The author of A Farewell to Arms is -** *[46th BCS 2024-04-26]*  
-     (a) Somerset Maugham  
-     (b) Ernest Hemingway  
-     (c) D.H. Lawrence  
-     (d) Jane Austen
-
-     answer: b — Ernest Hemingway  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) Ernest Hemingway।** যুদ্ধ ও প্রেমের পটভূমিতে লেখা উপন্যাস ‘A Farewell to Arms’ (১৯২৯) রচনা করেন মার্কিন ঔপন্যাসিক Ernest Hemingway।
-
-     </blockquote>
-     </details>
-
-133. **Which novel is written by an Indian novelist?** *[46th BCS 2024-04-26]*  
-     (a) The Ministry of Utmost Happiness  
-     (b) The Return of the Native  
-     (c) Things Fall Apart  
-     (d) Heart of Darkness
-
-     answer: a — The Ministry of Utmost Happiness  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) The Ministry of Utmost Happiness।** এটি ভারতীয় লেখিকা অরুন্ধতী রায়ের উপন্যাস (২০১৭)। (Return of the Native— Hardy; Things Fall Apart— Achebe; Heart of Darkness— Conrad।)
-
-     </blockquote>
-     </details>
-
-134. **Which of the following novels was written by George Orwell?** *[45th BCS 2023-05-19]*  
-     (a) 1984  
-     (b) Brave New World  
-     (c) A clockwork Orange  
-     (d) For Whom the Bell Tolls
-
-     answer: a — 1984  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) 1984।** ডিস্টোপীয় উপন্যাস ‘1984’ লিখেছেন জর্জ অরওয়েল। (Brave New World— হাক্সলি, A Clockwork Orange— বার্জেস, For Whom the Bell Tolls— হেমিংওয়ে।)
-
-     </blockquote>
-     </details>
-
-135. **The character, Elizabeth Bennett, appears in the novel––** *[45th BCS 2023-05-19]*  
-     (a) Pride and Prejudice  
-     (b) Tess of the D’Urbervilles  
-     (c) Wuthering Heights  
-     (d) Jane Eyre
-
-     answer: a — Pride and Prejudice  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) Pride and Prejudice।** এলিজাবেথ বেনেট জেন অস্টেনের ‘Pride and Prejudice’ উপন্যাসের প্রধান নারী চরিত্র।
-
-     </blockquote>
-     </details>
-
-136. **Clym Yeobringht is the protagonist of the novel––** *[45th BCS 2023-05-19]*  
-     (a) David Copperfield  
-     (b) Adam Bede  
-     (c) A passage of India  
-     (d) The Return of the Native
-
-     answer: d — The Return of the Native  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) The Return of the Native।** ক্লিম ইয়োব্রাইট টমাস হার্ডির উপন্যাস ‘The Return of the Native’-এর প্রধান চরিত্র।
-
-     </blockquote>
-     </details>
-
-137. **Who wrote the picaresque novel titled ‘Tom Jones’?** *[44th BCS 2022-05-27]*  
-     (a) Samuel Richardson  
-     (b) Horace Walpole  
-     (c) Henry Fielding  
-     (d) Laurence Sterne
-
-     answer: c — Henry Fielding  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) Henry Fielding।** picaresque উপন্যাস ‘Tom Jones’ রচনা করেন হেনরি ফিল্ডিং।
-
-     </blockquote>
-     </details>
-
-138. **The story of ‘Moby Dick’ centres on-** *[44th BCS 2022-05-27]*  
-     (a) a mermaid  
-     (b) a whale  
-     (c) a crocodile  
-     (d) a shark
-
-     answer: b — a whale  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) a whale।** হারমান মেলভিলের ‘Moby Dick’ উপন্যাসের কেন্দ্রে রয়েছে একটি বিশাল সাদা তিমি (whale)।
-
-     </blockquote>
-     </details>
-
-139. **Who wrote the short story ‘The Ant and the Grasshopper’?** *[44th BCS 2022-05-27]*  
-     (a) Guy de Maupassant  
-     (b) W. Somerest Maugham  
-     (c) J.K. Rawlings  
-     (d) O’Henry
-
-     answer: b — W. Somerest Maugham  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) W. Somerest Maugham।** ছোটগল্প ‘The Ant and the Grasshopper’ রচনা করেন ডব্লিউ. সমারসেট মম।
-
-     </blockquote>
-     </details>
-
-140. **Who is the author of ‘Jane Eyre’?** *[43rd BCS 2021-10-29]*  
-     (a) Charlotte Bronte  
-     (b) Emily Bronte  
-     (c) Jane Austen  
-     (d) Mary Shelley
-
-     answer: a — Charlotte Bronte  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) Charlotte Bronte।** ‘Jane Eyre’ উপন্যাসের লেখক শার্লট ব্রন্টি।
-
-     </blockquote>
-     </details>
-
-141. **Which of the following novels is not written by an English writer?** *[43rd BCS 2021-10-29]*  
-     (a) A Passage to India  
-     (b) Sons and Lovers  
-     (c) Once Hundred Years of Solitude  
-     (d) Pride and Prejudice
-
-     answer: c — Once Hundred Years of Solitude  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (c) One Hundred Years of Solitude।** এটি কলম্বীয় লেখক গাব্রিয়েল গার্সিয়া মার্কেসের উপন্যাস। বাকিগুলো ইংরেজ লেখকদের।
-
-     </blockquote>
-     </details>
-
-142. **O’Henry was from-** *[43rd BCS 2021-10-29]*  
-     (a) Canada  
-     (b) America  
-     (c) England  
-     (d) Ireland
-
-     answer: b — America  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) America।** ছোটগল্পকার ও’হেনরি (William Sydney Porter) ছিলেন একজন মার্কিন লেখক।
-
-     </blockquote>
-     </details>
-
-143. **Who is the author of the novel ‘The God of Small Things’?** *[43rd BCS 2021-10-29]*  
-     (a) Thomas Hardy  
-     (b) Jhumpa Lahiri  
-     (c) R. K. Narayan  
-     (d) Arundhati Roy
-
-     answer: d — Arundhati Roy  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) Arundhati Roy।** বুকার পুরস্কারজয়ী উপন্যাস ‘The God of Small Things’ লিখেছেন অরুন্ধতী রায়।
-
-     </blockquote>
-     </details>
-
-144. **‘Moby Dick’ a novel, was written by-** *[43rd BCS 2021-10-29]*  
-     (a) Herman Melville  
-     (b) Nathaniel Hawthorne  
-     (c) Mark Twain  
-     (d) William Faulkner
-
-     answer: a — Herman Melville  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) Herman Melville।** ‘Moby Dick’ উপন্যাসের লেখক হারমান মেলভিল।
-
-     </blockquote>
-     </details>
-
-145. **“A Passage to India” is written by:** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) E.M. Forster  
-     (b) Nirad C. Chaudhuri  
-     (c) Rudyard Kipling  
-     (d) Walt Whitman
-
-     answer: a — E.M. Forster  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) E.M. Forster।** উপন্যাস ‘A Passage to India’ রচনা করেন ইংরেজ লেখক ই. এম. ফরস্টার।
-
-     </blockquote>
-     </details>
-
-146. **Who wrote Dr. Zivago?** *[42nd BCS (Special-Health) 2021-02-26]*  
-     (a) Maxim Gorky  
-     (b) Boris Pastornak  
-     (c) Fyodor Dostoevsky  
-     (d) Leo Tolstoy
-
-     answer: b — Boris Pastornak  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) Boris Pasternak।** নোবেলজয়ী উপন্যাস ‘Doctor Zhivago’ লিখেছেন রুশ লেখক বরিস পাস্তেরনাক।
-
-     </blockquote>
-     </details>
-
-147. **‘Vanity Fair’ is a novel written by-** *[41st BCS 2021-03-19]*  
-     (a) D. H. Lawrence  
-     (b) William Makepeace Thackeray  
-     (c) Joseph Conrad  
-     (d) Virgina Woolf
-
-     answer: b — William Makepeace Thackeray  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) William Makepeace Thackeray।** ‘Vanity Fair’ উপন্যাসের লেখক উইলিয়াম মেকপিস থ্যাকারে।
-
-     </blockquote>
-     </details>
-
-148. **‘Pip’ is the protagonist in Charles Dickens’ novel-** *[41st BCS 2021-03-19]*  
-     (a) A Christmas Carol  
-     (b) A Tale of Two Cities  
-     (c) Oliver Twist  
-     (d) Great Expectations
-
-     answer: d — Great Expectations  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (d) Great Expectations।** ‘Pip’ (Philip Pirrip) চার্লস ডিকেন্সের ‘Great Expectations’ উপন্যাসের নায়ক।
-
-     </blockquote>
-     </details>
-
-149. **‘Lady Chatterley’s Lover’ was written by the author of-** *[41st BCS 2021-03-19]*  
-     (a) Lord Jim  
-     (b) The Rainbow  
-     (c) Ulysses  
-     (d) A Passage to India
-
-     answer: b — The Rainbow  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (b) The Rainbow।** ‘Lady Chatterley’s Lover’-এর লেখক ডি. এইচ. লরেন্স; তিনিই ‘The Rainbow’ উপন্যাসেরও রচয়িতা।
-
-     </blockquote>
-     </details>
-
-150. **Who is the author of the first scientific romance ‘The Time Machine’?** *[41st BCS 2021-03-19]*  
-     (a) H. G. Wells  
-     (b) Samuel Butler  
-     (c) Henry James  
-     (d) George Moore
-
-     answer: a — H. G. Wells  
-
-     <details>
-     <summary><b>Explanation</b></summary>
-     <blockquote>
-
-     **সঠিক উত্তর: (a) H. G. Wells।** বিজ্ঞান-কল্পকাহিনি ‘The Time Machine’ রচনা করেন এইচ. জি. ওয়েলস।
-
-     </blockquote>
-     </details>
-
-151. **Adela Quested and Mrs. Moore are characters from the novel-** *[41st BCS 2021-03-19]*  
+100. **Adela Quested and Mrs. Moore are characters from the novel-** *[41st BCS 2021-03-19]*  
      (a) David Copperfield  
      (b) The Return of the Native  
      (c) A Passage to India  
@@ -2592,7 +1721,7 @@
      </blockquote>
      </details>
 
-152. **‘Ulysses’ is a novel written by-** *[40th BCS 2019-05-03]*  
+101. **‘Ulysses’ is a novel written by-** *[40th BCS 2019-05-03]*  
      (a) Joseph Conrad  
      (b) Thomas Hardy  
      (c) Charles Dickens  
@@ -2609,7 +1738,7 @@
      </blockquote>
      </details>
 
-153. **The short story ‘The Diamond Necklace’ was written by-** *[40th BCS 2019-05-03]*  
+102. **The short story ‘The Diamond Necklace’ was written by-** *[40th BCS 2019-05-03]*  
      (a) Guy de Maupassant  
      (b) O Henry  
      (c) Somerset Maugham  
@@ -2626,7 +1755,7 @@
      </blockquote>
      </details>
 
-154. **Who is the central character of ‘Wuthering Height’' by Emily Bronte?** *[40th BCS 2019-05-03]*  
+103. **Who is the central character of ‘Wuthering Height’' by Emily Bronte?** *[40th BCS 2019-05-03]*  
      (a) Mr. Earnshaw  
      (b) Catherine  
      (c) Heathcliff  
@@ -2643,7 +1772,7 @@
      </blockquote>
      </details>
 
-155. **‘A Christmas Carol’ is a ___ by Charles Dickens.** *[39th BCS 2018-08-03]*  
+104. **‘A Christmas Carol’ is a ___ by Charles Dickens.** *[39th BCS 2018-08-03]*  
      (a) ballad  
      (b) sketch story  
      (c) historical novel  
@@ -2660,7 +1789,7 @@
      </blockquote>
      </details>
 
-156. **Who among the following Indian English writers is famous novelist?** *[38th BCS 2017-12-29]*  
+105. **Who among the following Indian English writers is famous novelist?** *[38th BCS 2017-12-29]*  
      (a) Gayatri Chakravorty Spivak  
      (b) R.K. Narayan  
      (c) Nissim Ezekiel  
@@ -2677,7 +1806,7 @@
      </blockquote>
      </details>
 
-157. **‘The Sun Also Rises’ is a novel written by–** *[37th BCS 2016-09-30]*  
+106. **‘The Sun Also Rises’ is a novel written by–** *[37th BCS 2016-09-30]*  
      (a) Charles Dickens  
      (b) Hermanne Melville  
      (c) Earnest Hemingway  
@@ -2694,7 +1823,7 @@
      </blockquote>
      </details>
 
-158. **‘David Copperfield’ is a/an _____ novel.** *[36th BCS 2016-01-08]*  
+107. **‘David Copperfield’ is a/an _____ novel.** *[36th BCS 2016-01-08]*  
      (a) Victorian  
      (b) Eligabethan  
      (c) Romantic  
@@ -2711,7 +1840,7 @@
      </blockquote>
      </details>
 
-159. **Which of the following books is written by Thomas Hardy?** *[36th BCS 2016-01-08]*  
+108. **Which of the following books is written by Thomas Hardy?** *[36th BCS 2016-01-08]*  
      (a) Vanity Fair  
      (b) The Return of the Native  
      (c) Pride and Prejudice  
@@ -2728,7 +1857,7 @@
      </blockquote>
      </details>
 
-160. **London town is found a living being in the works of–** *[36th BCS 2016-01-08]*  
+109. **London town is found a living being in the works of–** *[36th BCS 2016-01-08]*  
      (a) Thomas Hardy  
      (b) Charles Dickens  
      (c) W. Congreve  
@@ -2745,7 +1874,7 @@
      </blockquote>
      </details>
 
-161. **“A Passage to India” is written by–** *[36th BCS 2016-01-08]*  
+110. **“A Passage to India” is written by–** *[36th BCS 2016-01-08]*  
      (a) E.M. Forster  
      (b) Rudyard Kipling  
      (c) Galls Worthy  
@@ -2762,7 +1891,7 @@
      </blockquote>
      </details>
 
-162. **Who of the following writers was not a novelist?** *[36th BCS 2016-01-08]*  
+111. **Who of the following writers was not a novelist?** *[36th BCS 2016-01-08]*  
      (a) Charles Dickens  
      (b) W.B. Yeats  
      (c) James Joyce  
@@ -2779,7 +1908,7 @@
      </blockquote>
      </details>
 
-163. **Who among the following writers is not a Nobel Laureate?** *[35th BCS 2015-03-06]*  
+112. **Who among the following writers is not a Nobel Laureate?** *[35th BCS 2015-03-06]*  
      (a) T.S. Eliot  
      (b) Toni Morrison  
      (c) Grahame Greene  
@@ -2796,7 +1925,7 @@
      </blockquote>
      </details>
 
-164. **Find the odd-man-out –** *[35th BCS 2015-03-06]*  
+113. **Find the odd-man-out –** *[35th BCS 2015-03-06]*  
      (a) George Eliot  
      (b) Thomas Hardy  
      (c) Joseph Conrad  
@@ -2813,7 +1942,7 @@
      </blockquote>
      </details>
 
-165. **Find the odd-man-out-** *[35th BCS 2015-03-06]*  
+114. **Find the odd-man-out-** *[35th BCS 2015-03-06]*  
      (a) The Bluest Eye  
      (b) Sula  
      (c) As I Lay Dying  
@@ -2830,7 +1959,7 @@
      </blockquote>
      </details>
 
-166. **Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?** *[29th BCS 2009-08-14]*  
+115. **Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?** *[29th BCS 2009-08-14]*  
      (a) Thomas Hardy  
      (b) Jane Austen  
      (c) George Eliot  
@@ -2847,7 +1976,7 @@
      </blockquote>
      </details>
 
-167. **'Animal Farm' was written by-** *[28th BCS 2008-11-28]*  
+116. **'Animal Farm' was written by-** *[28th BCS 2008-11-28]*  
      (a) Geogre Orwell  
      (b) Stevenson  
      (c) Swift  
@@ -2864,7 +1993,7 @@
      </blockquote>
      </details>
 
-168. **‘The rainbow’ is-** *[13th BCS 1992-01-01]*  
+117. **‘The rainbow’ is-** *[13th BCS 1992-01-01]*  
      (a) a poem by Wordsworth  
      (b) a short story by Somerst Maugham  
      (c) a novel by D.H. Lawrence  
@@ -2881,7 +2010,7 @@
      </blockquote>
      </details>
 
-169. **‘Tom Jones’ by Henry Fielding was first published in-** *[13th BCS 1992-01-01]*  
+118. **‘Tom Jones’ by Henry Fielding was first published in-** *[13th BCS 1992-01-01]*  
      (a) the 1st half of 19th century  
      (b) the 2nd half of 18th century  
      (c) the 1st half of 18th century  
@@ -2898,7 +2027,7 @@
      </blockquote>
      </details>
 
-170. **Who is the author of ‘A Farewell to Arms’?** *[12th BCS 1991-01-01]*  
+119. **Who is the author of ‘A Farewell to Arms’?** *[12th BCS 1991-01-01]*  
      (a) T.S.Eliot  
      (b) John Milton  
      (c) Plato  
@@ -2915,7 +2044,7 @@
      </blockquote>
      </details>
 
-171. **Who is the author of ‘For Whom the Bell Tolls’?** *[11th BCS 1991-10-17]*  
+120. **Who is the author of ‘For Whom the Bell Tolls’?** *[11th BCS 1991-10-17]*  
      (a) Charles Dickens  
      (b) Homer  
      (c) Lord Tennison  
@@ -2932,9 +2061,914 @@
      </blockquote>
      </details>
 
+121. **Who is the author of ‘A Farewell to Arms’?** *[10th BCS 1989-01-01]*  
+     (a) H. G. Wells  
+     (b) George Orwel  
+     (c) Thomas Hardy  
+     (d) Ernest Hemingway
+
+     answer: d — Ernest Hemingway  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Ernest Hemingway।** "A Farewell to Arms" (১৯২৯) মার্কিন ঔপন্যাসিক আর্নেস্ট হেমিংওয়ের লেখা উপন্যাস, যা প্রথম বিশ্বযুদ্ধের পটভূমিতে প্রেম ও যুদ্ধের কাহিনি তুলে ধরে।
+
+     </blockquote>
+     </details>
+
+122. **Who is the author of ‘Animal Farm’?** *[10th BCS 1989-01-01]*  
+     (a) Thomas more  
+     (b) George Orwel  
+     (c) Boris Pasternak  
+     (d) Charles Dickens
+
+     answer: b — George Orwel  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) George Orwell।** "Animal Farm" (১৯৪৫) ব্রিটিশ লেখক জর্জ অরওয়েলের লেখা একটি রূপক উপন্যাস (allegory), যেখানে খামারের পশুদের বিদ্রোহের মাধ্যমে স্বৈরতন্ত্র ও বিপ্লব-পরবর্তী বিশ্বাসঘাতকতা ব্যঙ্গ করা হয়েছে।
+
+     </blockquote>
+     </details>
+
+## Drama (51)
+
+123. **Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?** *[50th BCS 2026-01-30]*  
+     (a) Pygmalion  
+     (b) The Skin Game  
+     (c) Waiting for Godot  
+     (d) Candida
+
+     answer: c — Waiting for Godot  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Waiting for Godot।** Samuel Beckett-এর *Waiting for Godot* ‘Theatre of the Absurd’ ধারার অগ্রগণ্য নাটক। দুই চরিত্র Vladimir ও Estragon অর্থহীন কথোপকথনে Godot-এর জন্য অপেক্ষা করে এবং নিজেদের কথা-উদ্দেশ্য বারবার ভুলে যায় — যা মানুষের অস্তিত্বের অর্থহীনতা তুলে ধরে।
+
+     </blockquote>
+     </details>
+
+124. **In William Shakeseapre’s play As you like it, the Seven Ages of Man speech was delivered by-** *[50th BCS 2026-01-30]*  
+     (a) Oliver  
+     (b) Orlando  
+     (c) Jaques  
+     (d) Rosalind
+
+     answer: c — Jaques  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Jaques।** Shakespeare-এর *As You Like It*-এর Act II, Scene VII-এ বিখ্যাত “All the world’s a stage…” তথা Seven Ages of Man বক্তৃতাটি দেন বিষণ্ন-দার্শনিক চরিত্র Jaques।
+
+     </blockquote>
+     </details>
+
+125. **The play “Englishmen for My Money” was written by-** *[49th BCS 2025-10-10]*  
+     (a) Christopher Marlowe  
+     (b) Thomas Kyd  
+     (c) William Haughton  
+     (d) Ben Johnson
+
+     answer: c — William Haughton  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) William Haughton।** ‘Englishmen for My Money, or A Woman Will Have Her Will’ (১৫৯৮) এলিজাবেথীয় যুগের নাট্যকার William Haughton-এর রচিত কমেডি; এটিকে ইংরেজি সাহিত্যের প্রথম ‘সিটি কমেডি’ হিসেবে গণ্য করা হয়।
+
+     কেন বাকিগুলো নয়: Christopher Marlowe (‘Doctor Faustus’), Thomas Kyd (‘The Spanish Tragedy’) ও Ben Jonson (‘Volpone’)— এঁরা ভিন্ন নাট্যকার, এই নাটকের রচয়িতা নন।
+
+     </blockquote>
+     </details>
+
+126. **Doctor Faustus is ____** *[48th BCS 2025-07-18]*  
+     (a) a comedy  
+     (b) a tragedy  
+     (c) a historical novel  
+     (d) an absurd play
+
+     answer: b — a tragedy  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) a tragedy।** ‘Doctor Faustus’ (পূর্ণ নাম The Tragical History of the Life and Death of Doctor Faustus) Christopher Marlowe রচিত একটি ট্র্যাজেডি। অতিরিক্ত জ্ঞানলিপ্সা ও অহংকারে Faustus শয়তানের সঙ্গে চুক্তি করে শেষে আত্মা হারায়— এই পতনই ট্র্যাজেডির মূল সুর।
+
+     </blockquote>
+     </details>
+
+127. **The one-act play ‘Riders to the Sea’ was written by-** *[47th BCS 2025-09-19]*  
+     (a) G. B. Shaw  
+     (b) Oscar Wilde  
+     (c) J. M. Synge  
+     (d) John Galsworthy
+
+     answer: c — J. M. Synge  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) J. M. Synge।** আইরিশ নাট্যকার J. M. Synge-এর বিখ্যাত এক-অঙ্কের ট্র্যাজেডি ‘Riders to the Sea’ (১৯০৪), সমুদ্র-নির্ভর আইরিশ জেলেজীবনের বিয়োগান্ত চিত্র।
+
+     </blockquote>
+     </details>
+
+128. **‘Neither a borrower nor a lender be, For loan oft loses both itself and friend.’ This extract is taken from Shakespeare’s play.** *[47th BCS 2025-09-19]*  
+     (a) Macbeth  
+     (b) King Lear  
+     (c) Measure for Measure  
+     (d) Hamlet
+
+     answer: d — Hamlet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Hamlet।** উক্তিটি Shakespeare-এর ‘Hamlet’ নাটকে Polonius তার পুত্র Laertes-কে উপদেশ দিতে গিয়ে বলেন।
+
+     </blockquote>
+     </details>
+
+129. **‘Cowards die many times before their deaths: The valiant never taste of death but once’. In which play of Shakespeare do you find this quote?** *[47th BCS 2025-09-19]*  
+     (a) Julius Caesar  
+     (b) Romeo and Juliet  
+     (c) The Tempest  
+     (d) Twelfth Night
+
+     answer: a — Julius Caesar  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Julius Caesar।** উক্তিটি Shakespeare-এর ‘Julius Caesar’ নাটকে Caesar-এর মুখে বলা।
+
+     </blockquote>
+     </details>
+
+130. **The tragedy ‘Samson Agonistes’ was penned by____.** *[47th BCS 2025-09-19]*  
+     (a) Christopher Marlowe  
+     (b) Henrick Ibsen  
+     (c) John Milton  
+     (d) Arthur Miller
+
+     answer: c — John Milton  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) John Milton।** গ্রিক ট্র্যাজেডির আদলে লেখা নাট্যকাব্য ‘Samson Agonistes’ (১৬৭১) রচনা করেন John Milton।
+
+     </blockquote>
+     </details>
+
+131. **Who is the playwright of the absurd drama “Waiting for Godot”?** *[47th BCS 2025-09-19]*  
+     (a) Jean Genet  
+     (b) Samuel Beckett  
+     (c) Harold Pinter  
+     (d) Tom Stoppard
+
+     answer: b — Samuel Beckett  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Samuel Beckett।** অ্যাবসার্ড নাটকের বিখ্যাত উদাহরণ ‘Waiting for Godot’ (১৯৫৩) রচনা করেন Samuel Beckett।
+
+     </blockquote>
+     </details>
+
+132. **The line ‘Frailty, thy name is woman’ occurs in Shakespeare’s play -** *[46th BCS 2024-04-26]*  
+     (a) Hamlet  
+     (b) Macbeth  
+     (c) Othello  
+     (d) King Lear
+
+     answer: a — Hamlet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Hamlet।** বিখ্যাত পঙ্‌ক্তিটি Shakespeare-এর ‘Hamlet’ নাটকে Hamlet-এর মুখে, তার মায়ের দ্রুত পুনর্বিবাহের প্রতি ক্ষোভ প্রকাশে উচ্চারিত।
+
+     </blockquote>
+     </details>
+
+133. **‘I am a man more sinned against than sinning’ This is uttered by -** *[46th BCS 2024-04-26]*  
+     (a) Horatio  
+     (b) Hamlet  
+     (c) King Lear  
+     (d) Macbeth
+
+     answer: c — King Lear  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) King Lear।** উক্তিটি Shakespeare-এর ‘King Lear’ নাটকে ঝড়ের দৃশ্যে King Lear-এর মুখে— তিনি নিজেকে অপরাধীর চেয়ে অধিক অন্যায়ের শিকার বলে বর্ণনা করেন।
+
+     </blockquote>
+     </details>
+
+134. **Desdemona is a character in the following Shakespearean play:** *[45th BCS 2023-05-19]*  
+     (a) Macbeth  
+     (b) Othello  
+     (c) Hamlet  
+     (d) King Lear
+
+     answer: b — Othello  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Othello।** ডেসডিমোনা শেক্সপিয়রের ট্র্যাজেডি ‘Othello’-এর নায়িকা, ওথেলোর স্ত্রী।
+
+     </blockquote>
+     </details>
+
+135. **‘Sweet are the uses of adversity’ is quoted from shakespear’s-** *[44th BCS 2022-05-27]*  
+     (a) Julias Caesar  
+     (b) Macbeth  
+     (c) Comedy of Errors  
+     (d) As you Like it
+
+     answer: d — As you Like it  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) As you Like it।** বিখ্যাত পঙ্‌ক্তি ‘Sweet are the uses of adversity’ শেক্সপিয়রের কমেডি ‘As You Like It’-এর সংলাপ।
+
+     </blockquote>
+     </details>
+
+136. **“Life’s but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more.” These memorable lines in Shakespearen tragedy are spoken by-** *[44th BCS 2022-05-27]*  
+     (a) Lady Macbeth  
+     (b) Banquo  
+     (c) Duncan  
+     (d) Macbeth
+
+     answer: d — Macbeth  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Macbeth।** এই বিখ্যাত সংলাপ শেক্সপিয়রের ট্র্যাজেডি ‘Macbeth’-এ স্বয়ং ম্যাকবেথ উচ্চারণ করেন (স্ত্রীর মৃত্যুসংবাদের পর)।
+
+     </blockquote>
+     </details>
+
+137. **The poetic drama ‘Murder in the Cathedral’ was written by-** *[44th BCS 2022-05-27]*  
+     (a) Harold Pinter  
+     (b) G.B. Shaw  
+     (c) T.S. Eliot  
+     (d) Samuel Beckett
+
+     answer: c — T.S. Eliot  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) T.S. Eliot।** কাব্যনাটক ‘Murder in the Cathedral’ রচনা করেন টি. এস. এলিয়ট (আর্চবিশপ টমাস বেকেটের হত্যা নিয়ে)।
+
+     </blockquote>
+     </details>
+
+138. **‘All for Love’ is a drama written by-** *[44th BCS 2022-05-27]*  
+     (a) John Dryden  
+     (b) William Congreve  
+     (c) John Bunyan  
+     (d) Francis Bacon
+
+     answer: a — John Dryden  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) John Dryden।** ‘All for Love’ নাটকটি জন ড্রাইডেনের লেখা (অ্যান্টনি-ক্লিওপেট্রা কাহিনি অবলম্বনে)।
+
+     </blockquote>
+     </details>
+
+139. **Caliban is an important character from Shakespear’s-** *[44th BCS 2022-05-27]*  
+     (a) The Tempest  
+     (b) Hamlet  
+     (c) Macbeth  
+     (d) Othello
+
+     answer: a — The Tempest  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) The Tempest।** ক্যালিবান শেক্সপিয়রের ‘The Tempest’ নাটকের একটি গুরুত্বপূর্ণ (দানবীয়) চরিত্র।
+
+     </blockquote>
+     </details>
+
+140. **‘Caesar and Cleopatra’ is-** *[44th BCS 2022-05-27]*  
+     (a) a tragedy by William Shakespeare  
+     (b) a poem by Lord Byron  
+     (c) a play by Bernard Shaw  
+     (d) a novel by S.T. Coleridge
+
+     answer: c — a play by Bernard Shaw  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) a play by Bernard Shaw।** ‘Caesar and Cleopatra’ জর্জ বার্নার্ড শ রচিত নাটক।
+
+     </blockquote>
+     </details>
+
+141. **Who wrote the play ‘The Way of the World’?** *[43rd BCS 2021-10-29]*  
+     (a) William Shakespeare  
+     (b) William Congreve  
+     (c) Ben Jonson  
+     (d) Oscar Wilde
+
+     answer: b — William Congreve  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) William Congreve।** restoration comedy ‘The Way of the World’ রচনা করেন উইলিয়াম কংগ্রিভ।
+
+     </blockquote>
+     </details>
+
+142. **Where is the setting of the play ‘Hamlet’?** *[43rd BCS 2021-10-29]*  
+     (a) England  
+     (b) Italy  
+     (c) France  
+     (d) Denmark
+
+     answer: d — Denmark  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Denmark।** শেক্সপিয়রের ‘Hamlet’ নাটকের পটভূমি ডেনমার্কের এলসিনোর দুর্গ।
+
+     </blockquote>
+     </details>
+
+143. **What kind of play is ‘Julius Ceasar’?** *[43rd BCS 2021-10-29]*  
+     (a) romantic  
+     (b) anti-romantic  
+     (c) comedy  
+     (d) historical
+
+     answer: d — historical  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) historical।** শেক্সপিয়রের ‘Julius Caesar’ একটি ইতিহাসাশ্রিত (তথা রোমান) ট্র্যাজেডি/ঐতিহাসিক নাটক।
+
+     </blockquote>
+     </details>
+
+144. **‘Shylock’ is a character in the play-** *[41st BCS 2021-03-19]*  
+     (a) Twelfth Night  
+     (b) The Merchant of Venice  
+     (c) Romeo and Juliet  
+     (d) Measure of Measure
+
+     answer: b — The Merchant of Venice  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) The Merchant of Venice।** শাইলক শেক্সপিয়রের ‘The Merchant of Venice’ নাটকের ইহুদি মহাজন চরিত্র।
+
+     </blockquote>
+     </details>
+
+145. **The play ‘The Birthday Party’ is written by-** *[41st BCS 2021-03-19]*  
+     (a) Samuel Beckett  
+     (b) Henry Livings  
+     (c) Harold Pinter  
+     (d) Arthur Miller
+
+     answer: c — Harold Pinter  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Harold Pinter।** অ্যাবসার্ড নাটক ‘The Birthday Party’ রচনা করেন হ্যারল্ড পিন্টার।
+
+     </blockquote>
+     </details>
+
+146. **‘Why, then, ‘its none to you, for there is nothing either good or bad, but thinking makes it so.’ This extract is taken from the drama-** *[41st BCS 2021-03-19]*  
+     (a) King Lear  
+     (b) Macbeth  
+     (c) As You Like It  
+     (d) Hamlet
+
+     answer: d — Hamlet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Hamlet।** বিখ্যাত উক্তি ‘there is nothing either good or bad, but thinking makes it so’ শেক্সপিয়রের ‘Hamlet’ নাটকের।
+
+     </blockquote>
+     </details>
+
+147. **In Shakespeare’s play Hamlet, Hamlet was prince of-** *[41st BCS 2021-03-19]*  
+     (a) Norway  
+     (b) Britain  
+     (c) Denmark  
+     (d) France
+
+     answer: c — Denmark  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Denmark।** ‘Hamlet’ নাটকে হ্যামলেট ছিলেন ডেনমার্কের যুবরাজ।
+
+     </blockquote>
+     </details>
+
+148. **‘Was this the face that launch’d a thousand ships, And burnt the topless towers of Ilium?’ Who speaks the famous lines?** *[41st BCS 2021-03-19]*  
+     (a) Caesar  
+     (b) Antony  
+     (c) Faustus  
+     (d) Romeo
+
+     answer: c — Faustus  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Faustus।** ক্রিস্টোফার মার্লোর ‘Doctor Faustus’ নাটকে হেলেনকে দেখে ফস্টাস এই বিখ্যাত পঙ্‌ক্তি উচ্চারণ করেন।
+
+     </blockquote>
+     </details>
+
+149. **The Character ‘Alfred Doolittle’ is taken from Shaw’s play titled-** *[41st BCS 2021-03-19]*  
+     (a) Pygmalion  
+     (b) Man and Superman  
+     (c) The Doctor’s Dilemma  
+     (d) Mrs. Warren’s Profession
+
+     answer: a — Pygmalion  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Pygmalion।** আলফ্রেড ডুলিটল (ইলাইজার বাবা) জর্জ বার্নার্ড শ-এর ‘Pygmalion’ নাটকের চরিত্র।
+
+     </blockquote>
+     </details>
+
+150. **William Shakespeare was born in -** *[40th BCS 2019-05-03]*  
+     (a) 1616  
+     (b) 1664  
+     (c) 1564  
+     (d) 1493
+
+     answer: c — 1564  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) 1564।** শেক্সপিয়ার ১৫৬৪ সালে স্ট্র্যাটফোর্ড-আপন-অ্যাভনে জন্মগ্রহণ করেন এবং ১৬১৬ সালে মারা যান।
+
+     </blockquote>
+     </details>
+
+151. **‘Sweet Helen make me immortal with a kiss.’ The sentence has been taken from the play-** *[40th BCS 2019-05-03]*  
+     (a) Remeo and Juliet  
+     (b) Caesar and Cleopatra  
+     (c) Doctor Faustus  
+     (d) Antony and Cleopatra
+
+     answer: c — Doctor Faustus  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Doctor Faustus।** ক্রিস্টোফার মার্লোর ‘Doctor Faustus’ নাটকে হেলেনকে উদ্দেশ্য করে ফস্টাসের এই বিখ্যাত উক্তি।
+
+     </blockquote>
+     </details>
+
+152. **‘What’s in a name? That which we call a rose By any other name would smell as sweet’- Who said this?** *[40th BCS 2019-05-03]*  
+     (a) Juliet  
+     (b) Romeo  
+     (c) Portia  
+     (d) Rosalind
+
+     answer: a — Juliet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Juliet।** শেক্সপিয়ারের ‘Romeo and Juliet’ নাটকে জুলিয়েট এই উক্তিটি করেন— নাম নয়, মানুষটিই আসল।
+
+     </blockquote>
+     </details>
+
+153. **‘All the perfumes of Arabia will not sweeten this little hand.’- Who said this?** *[40th BCS 2019-05-03]*  
+     (a) Macbeth  
+     (b) Lady Macbeth  
+     (c) Lady Macduff  
+     (d) Macduff
+
+     answer: b — Lady Macbeth  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Lady Macbeth।** ‘Macbeth’ নাটকের ঘুমন্ত-হাঁটা দৃশ্যে অপরাধবোধে জর্জরিত লেডি ম্যাকবেথ এই উক্তি করেন।
+
+     </blockquote>
+     </details>
+
+154. **‘To be, or not to be that is the question,’ – is a famous soliloquy from –** *[39th BCS 2018-08-03]*  
+     (a) Macbeth  
+     (b) King Lear  
+     (c) Othello  
+     (d) Hamlet
+
+     answer: d — Hamlet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Hamlet।** শেক্সপিয়ারের ‘Hamlet’ নাটকে হ্যামলেটের বিখ্যাত স্বগতোক্তি ‘To be, or not to be’।
+
+     </blockquote>
+     </details>
+
+155. **Who is the author of ‘Man and Superman’?** *[38th BCS 2017-12-29]*  
+     (a) G.B. Shaw  
+     (b) Thomas Hardy  
+     (c) Ernest Hemingway  
+     (d) Charles Dickens
+
+     answer: a — G.B. Shaw  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) G.B. Shaw।** ‘Man and Superman’ (১৯০৩) জর্জ বার্নার্ড শ-র বিখ্যাত নাটক।
+
+     </blockquote>
+     </details>
+
+156. **The play ‘The Spanish Tragedy’ is written by–** *[38th BCS 2017-12-29]*  
+     (a) Thomas Kyd  
+     (b) Christopher Marlowe  
+     (c) Shakespeare  
+     (d) Ben Jonson
+
+     answer: a — Thomas Kyd  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) Thomas Kyd।** ‘The Spanish Tragedy’ টমাস কিডের বিখ্যাত প্রতিশোধমূলক (revenge) নাটক।
+
+     </blockquote>
+     </details>
+
+157. **Fill in the blank.‘_____’ is Shakespeare's last play.** *[37th BCS 2016-09-30]*  
+     (a) As You Like It  
+     (b) Macbeth  
+     (c) Tempest  
+     (d) Othello
+
+     answer: c — Tempest  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Tempest।** ‘The Tempest’ সাধারণভাবে শেক্সপিয়ারের একক-রচিত শেষ নাটক হিসেবে বিবেচিত।
+
+     </blockquote>
+     </details>
+
+158. **Who has written the play ‘Volpone’?** *[37th BCS 2016-09-30]*  
+     (a) John Webster  
+     (b) Ben Jonson  
+     (c) Christopher Marlowe  
+     (d) William Shakespeare
+
+     answer: b — Ben Jonson  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Ben Jonson।** ব্যঙ্গাত্মক কমেডি ‘Volpone’ বেন জনসনের রচনা।
+
+     </blockquote>
+     </details>
+
+159. **Othello gave Desdemona _____ as a token of love :** *[37th BCS 2016-09-30]*  
+     (a) Ring  
+     (b) Handkerchief  
+     (c) Pendant  
+     (d) Bangles
+
+     answer: b — Handkerchief  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) Handkerchief।** ‘Othello’ নাটকে ভালোবাসার নিদর্শন হিসেবে ওথেলো ডেসডিমোনাকে একটি রুমাল (handkerchief) দেয়— যা পরে ট্র্যাজেডির কেন্দ্রবিন্দু হয়।
+
+     </blockquote>
+     </details>
+
+160. **Shakespeare's ‘Measure for Measure’ is a successful–** *[36th BCS 2016-01-08]*  
+     (a) tragedy  
+     (b) comedy  
+     (c) tragi-comedy  
+     (d) melodrama
+
+     answer: b — comedy  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) comedy।** উৎসে ‘comedy’ ধরা হয়েছে (First Folio-তে এটি Comedy শ্রেণিতে)। *উল্লেখ্য, গম্ভীর বিষয়বস্তুর কারণে একে ‘problem play/tragi-comedy’-ও বলা হয়।*
+
+     </blockquote>
+     </details>
+
+161. **‘Frailty thy name is woman’–is a famous dialogue from.** *[36th BCS 2016-01-08]*  
+     (a) Christopher Marlowe  
+     (b) John Webstar  
+     (c) W. Shakespeare  
+     (d) T.S. Eliot
+
+     answer: c — W. Shakespeare  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) W. Shakespeare।** ‘Frailty, thy name is woman’ শেক্সপিয়ারের ‘Hamlet’ নাটকের বিখ্যাত সংলাপ।
+
+     </blockquote>
+     </details>
+
+162. **‘The Merchant of Venice’ is a Shakespearean play about–** *[36th BCS 2016-01-08]*  
+     (a) a Jew  
+     (b) a Moor  
+     (c) a Roman  
+     (d) a Turk
+
+     answer: a — a Jew  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (a) a Jew।** ‘The Merchant of Venice’-এর কেন্দ্রীয় চরিত্র ইহুদি মহাজন শাইলক (a Jew)।
+
+     </blockquote>
+     </details>
+
+163. **The play ‘Candida’ is by–** *[36th BCS 2016-01-08]*  
+     (a) James Joyce  
+     (b) Shakespeare  
+     (c) G. B. Shaw  
+     (d) Arthur Miller
+
+     answer: c — G. B. Shaw  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) G. B. Shaw।** ‘Candida’ জর্জ বার্নার্ড শ-র নাটক।
+
+     </blockquote>
+     </details>
+
+164. **The play Arms and the Man is by-** *[35th BCS 2015-03-06]*  
+     (a) James Joyce  
+     (b) Samuel Beckett  
+     (c) Arthur Miller  
+     (d) George Bernard Shaw
+
+     answer: d — George Bernard Shaw  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) George Bernard Shaw।** যুদ্ধবিরোধী ব্যঙ্গনাটক ‘Arms and the Man’ জি.বি. শ-র রচনা।
+
+     </blockquote>
+     </details>
+
+165. **Othello is a Shakespeare's play about -** *[35th BCS 2015-03-06]*  
+     (a) A Jew  
+     (b) A Roman  
+     (c) A Turk  
+     (d) A Moor
+
+     answer: d — A Moor  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) A Moor।** ‘Othello’ নাটকের কেন্দ্রীয় চরিত্র ওথেলো একজন মুর (A Moor)— উত্তর আফ্রিকান যোদ্ধা।
+
+     </blockquote>
+     </details>
+
+166. **Riders to the Sea is -** *[35th BCS 2015-03-06]*  
+     (a) an epic poem  
+     (b) a novella  
+     (c) a one-act play  
+     (d) a theatrical adaptation of a poem
+
+     answer: c — a one-act play  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) a one-act play।** জে.এম. সিঙের ‘Riders to the Sea’ একটি বিখ্যাত একাঙ্কিকা (one-act play)।
+
+     </blockquote>
+     </details>
+
+167. **"To be, or not to be, that is the question" is a famous dialogue from-** *[35th BCS 2015-03-06]*  
+     (a) Othello  
+     (b) Romeo and Juliet  
+     (c) Hamlet  
+     (d) Macbeth
+
+     answer: c — Hamlet  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Hamlet।** শেক্সপিয়ারের ‘Hamlet’ নাটকের বিখ্যাত স্বগতোক্তি।
+
+     </blockquote>
+     </details>
+
+168. **"To be or not to be, that is the ____."** *[29th BCS 2009-08-14]*  
+     (a) meaning  
+     (b) question  
+     (c) answer  
+     (d) issue
+
+     answer: b — question  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) question।** বিখ্যাত উক্তিটি শেক্সপিয়রের নাটক ‘Hamlet’-এর— ‘To be or not to be, that is the question’।
+
+     </blockquote>
+     </details>
+
+169. **Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream?** *[29th BCS 2009-08-14]*  
+     (a) Ben Johnson  
+     (b) Christopher Marlowe  
+     (c) John Dryden  
+     (d) William Shakespeare
+
+     answer: d — William Shakespeare  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) William Shakespeare।** ‘The Tempest’ ও ‘A Midsummer Night’s Dream’— উভয় নাটকের রচয়িতা উইলিয়াম শেক্সপিয়র।
+
+     </blockquote>
+     </details>
+
+170. **Shakespeare is known mostly for his-** *[16th BCS 1994-01-01]*  
+     (a) poetry  
+     (b) novels  
+     (c) autobiography  
+     (d) plays
+
+     answer: d — plays  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) plays।** উইলিয়াম শেকসপিয়র মূলত নাট্যকার হিসেবে বিশ্বখ্যাত; তাঁর রচিত ট্র্যাজেডি (Hamlet, Macbeth, Othello, King Lear), কমেডি ও ঐতিহাসিক নাটকই তাঁর প্রধান কীর্তি। তিনি সনেটও লিখেছেন, তবে সবচেয়ে বেশি পরিচিত তাঁর নাটকের (plays) জন্য।
+
+     </blockquote>
+     </details>
+
+171. **Which of the following school of literary writings is connected with a medical theory?** *[15th BCS 1993-01-01]*  
+     (a) Comedy of Manners  
+     (b) Theater of the Absurd  
+     (c) Heroic Tragedy  
+     (d) Comedy of Humours
+
+     answer: d — Comedy of Humours  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (d) Comedy of Humours।** "Comedy of Humours" ধারাটি (বেন জনসন প্রবর্তিত) মধ্যযুগীয় চিকিৎসাতত্ত্বের ওপর ভিত্তি করে গড়া; ঐ তত্ত্ব অনুযায়ী দেহের চারটি তরল বা "humour" (রক্ত, কফ, পীত পিত্ত ও কৃষ্ণ পিত্ত)-এর ভারসাম্যই মানুষের স্বভাব নির্ধারণ করে। এর কোনো একটির আধিক্যে সৃষ্ট একপেশে চরিত্র নিয়েই এই কমেডি।
+
+     </blockquote>
+     </details>
+
+172. **‘Caesar and Cleopatra’ is-** *[12th BCS 1991-01-01]*  
+     (a) a tragedy by Shakespeare  
+     (b) a play By G.B. Shaw  
+     (c) a poem by Lord Byron  
+     (d) a novel by S.T. Coleridge
+
+     answer: b — a play By G.B. Shaw  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) a play by G.B. Shaw।** "Caesar and Cleopatra" (১৯০১) আইরিশ নাট্যকার জর্জ বার্নার্ড শ-এর লেখা একটি নাটক, যা রোমান সেনাপতি সিজার ও মিশরের রানী ক্লিওপেট্রার সম্পর্ক নিয়ে রচিত।
+
+     </blockquote>
+     </details>
+
+173. **Who is the greatest modern English dramatist?** *[12th BCS 1991-01-01]*  
+     (a) Verginia Woolf  
+     (b) George Bernard Shaw  
+     (c) P.B. Shelley  
+     (d) S.T. Coleridge
+
+     answer: b — George Bernard Shaw  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (b) George Bernard Shaw।** জর্জ বার্নার্ড শ আধুনিক ইংরেজি সাহিত্যের শ্রেষ্ঠ নাট্যকার হিসেবে বিবেচিত; তিনি ১৯২৫ সালে সাহিত্যে নোবেল পুরস্কার পান। (Virginia Woolf—ঔপন্যাসিক; Shelley—কবি।)
+
+     </blockquote>
+     </details>
+
 ## Literary Movement & Criticism (24)
 
-172. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
+174. **Which of these is not characteristic of English Romantic Poetry?** *[50th BCS 2026-01-30]*  
      (a) Ordinary life  
      (b) Everyday language  
      (c) Expression of feelings rather than action or plot  
@@ -2951,7 +2985,7 @@
      </blockquote>
      </details>
 
-173. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
+175. **‘Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquility’ is a statement ascribed to-** *[50th BCS 2026-01-30]*  
      (a) Coleridge  
      (b) William Wordsworth  
      (c) TS Eliot  
@@ -2968,7 +3002,7 @@
      </blockquote>
      </details>
 
-174. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
+176. **Who is the writer of the famous essay ‘Tradition and the Individual Talent’?** *[47th BCS 2025-09-19]*  
      (a) George Orwell  
      (b) Aldous Leonard Huxley  
      (c) T. S. Eliot  
@@ -2985,7 +3019,7 @@
      </blockquote>
      </details>
 
-175. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
+177. **Which event influenced the literature of the Romantic Period?** *[46th BCS 2024-04-26]*  
      (a) French revolution  
      (b) Industrial Revolution  
      (c) Russian Revolution  
@@ -3002,7 +3036,7 @@
      </blockquote>
      </details>
 
-176. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
+178. **Which period is known as “The Golden Age of English Literature”?** *[46th BCS 2024-04-26]*  
      (a) The Victorian Age  
      (b) The Elizabethan Age  
      (c) The Eighteen century  
@@ -3019,7 +3053,7 @@
      </blockquote>
      </details>
 
-177. **Who is not an Irish writer?** *[43rd BCS 2021-10-29]*  
+179. **Who is not an Irish writer?** *[43rd BCS 2021-10-29]*  
      (a) Oscar Wilde  
      (b) James Joyce  
      (c) Jonathan Swift  
@@ -3036,7 +3070,7 @@
      </blockquote>
      </details>
 
-178. **‘Jacobean Period’ of English Literature refers to–** *[38th BCS 2017-12-29]*  
+180. **‘Jacobean Period’ of English Literature refers to–** *[38th BCS 2017-12-29]*  
      (a) 1558-1603  
      (b) 1625-1649  
      (c) 1603-1625  
@@ -3053,7 +3087,7 @@
      </blockquote>
      </details>
 
-179. **The literary term ‘euphemism’ means–** *[38th BCS 2017-12-29]*  
+181. **The literary term ‘euphemism’ means–** *[38th BCS 2017-12-29]*  
      (a) vague idea  
      (b) in offensive expression  
      (c) a sonnet  
@@ -3070,7 +3104,7 @@
      </blockquote>
      </details>
 
-180. **Which period is known as ‘The golden age of English literature’?** *[38th BCS 2017-12-29]*  
+182. **Which period is known as ‘The golden age of English literature’?** *[38th BCS 2017-12-29]*  
      (a) The Victorian age  
      (b) The Elizabethan age  
      (c) The Restoration age  
@@ -3087,7 +3121,7 @@
      </blockquote>
      </details>
 
-181. **Shakespeare composed much of his plays in what sort of verse?** *[37th BCS 2016-09-30]*  
+183. **Shakespeare composed much of his plays in what sort of verse?** *[37th BCS 2016-09-30]*  
      (a) Alliterative verse  
      (b) Sonnet form  
      (c) Iambic pentameter  
@@ -3104,7 +3138,7 @@
      </blockquote>
      </details>
 
-182. **The repetition of beginning consonant sound is know as–** *[37th BCS 2016-09-30]*  
+184. **The repetition of beginning consonant sound is know as–** *[37th BCS 2016-09-30]*  
      (a) Personification  
      (b) onomatopoeia  
      (c) alliteration  
@@ -3121,7 +3155,7 @@
      </blockquote>
      </details>
 
-183. **Which of the following is not a poetic tradition?** *[37th BCS 2016-09-30]*  
+185. **Which of the following is not a poetic tradition?** *[37th BCS 2016-09-30]*  
      (a) The Epic  
      (b) The Comic  
      (c) The Occult  
@@ -3138,7 +3172,7 @@
      </blockquote>
      </details>
 
-184. **The comparison of unlike things using the words like on as is known to be–** *[37th BCS 2016-09-30]*  
+186. **The comparison of unlike things using the words like on as is known to be–** *[37th BCS 2016-09-30]*  
      (a) metaphor  
      (b) simile  
      (c) alliteration  
@@ -3155,7 +3189,7 @@
      </blockquote>
      </details>
 
-185. **‘Restoration period’ in English literature refers to–** *[37th BCS 2016-09-30]*  
+187. **‘Restoration period’ in English literature refers to–** *[37th BCS 2016-09-30]*  
      (a) 1560  
      (b) 1660  
      (c) 1760  
@@ -3172,7 +3206,7 @@
      </blockquote>
      </details>
 
-186. **The romantic age in English literature began with the publication of–** *[36th BCS 2016-01-08]*  
+188. **The romantic age in English literature began with the publication of–** *[36th BCS 2016-01-08]*  
      (a) Preface to Shakespeare  
      (b) Perface to Lyrical Ballads  
      (c) Preface to Ancient Mariners  
@@ -3189,7 +3223,7 @@
      </blockquote>
      </details>
 
-187. **Which of the following writers belongs to the romantic period in English literature?** *[36th BCS 2016-01-08]*  
+189. **Which of the following writers belongs to the romantic period in English literature?** *[36th BCS 2016-01-08]*  
      (a) A. Tennyson  
      (b) Alexander Pope  
      (c) John Dryden  
@@ -3206,7 +3240,7 @@
      </blockquote>
      </details>
 
-188. **The Climax of a plot is what happens–** *[36th BCS 2016-01-08]*  
+190. **The Climax of a plot is what happens–** *[36th BCS 2016-01-08]*  
      (a) in the beginning  
      (b) at the height  
      (c) at the end  
@@ -3223,7 +3257,7 @@
      </blockquote>
      </details>
 
-189. **‘Man is a political animal’– who said this?** *[36th BCS 2016-01-08]*  
+191. **‘Man is a political animal’– who said this?** *[36th BCS 2016-01-08]*  
      (a) Dante  
      (b) Plato  
      (c) Aristotle  
@@ -3240,7 +3274,7 @@
      </blockquote>
      </details>
 
-190. **The 'climax' of a plot is what happens-** *[35th BCS 2015-03-06]*  
+192. **The 'climax' of a plot is what happens-** *[35th BCS 2015-03-06]*  
      (a) in the beginning  
      (b) at the end  
      (c) at the height  
@@ -3257,7 +3291,7 @@
      </blockquote>
      </details>
 
-191. **Which of the following writers belong to the Elizabethan period?** *[35th BCS 2015-03-06]*  
+193. **Which of the following writers belong to the Elizabethan period?** *[35th BCS 2015-03-06]*  
      (a) Christopher Marlowe  
      (b) Alexander Pope  
      (c) John Dryden  
@@ -3274,7 +3308,7 @@
      </blockquote>
      </details>
 
-192. **Class relations and societal conflict is the key understanding of-** *[35th BCS 2015-03-06]*  
+194. **Class relations and societal conflict is the key understanding of-** *[35th BCS 2015-03-06]*  
      (a) Feminism  
      (b) Formalism  
      (c) Structuralism  
@@ -3291,7 +3325,7 @@
      </blockquote>
      </details>
 
-193. **In which century was the Victorian period?** *[16th BCS 1994-01-01]*  
+195. **In which century was the Victorian period?** *[16th BCS 1994-01-01]*  
      (a) 17th century  
      (b) 18th century  
      (c) 19th century  
@@ -3308,7 +3342,7 @@
      </blockquote>
      </details>
 
-194. **Which of the following ages in literary history is the latest?** *[15th BCS 1993-01-01]*  
+196. **Which of the following ages in literary history is the latest?** *[15th BCS 1993-01-01]*  
      (a) The Augustan Age  
      (b) The Victorian Age  
      (c) The Georgian Age  
@@ -3325,7 +3359,7 @@
      </blockquote>
      </details>
 
-195. **The ‘Poet Laureate’ is -** *[15th BCS 1993-01-01]*  
+197. **The ‘Poet Laureate’ is -** *[15th BCS 1993-01-01]*  
      (a) the best poet of the country  
      (b) a winner of the Noble Prize in poetry  
      (c) the Court Poet England  
@@ -3342,9 +3376,9 @@
      </blockquote>
      </details>
 
-## Prose (15)
+## Prose (16)
 
-196. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
+198. **Which of these works contains a defence of the right of freedom of speech and expression?** *[50th BCS 2026-01-30]*  
      (a) Holy Living and Holy Dying  
      (b) Areopagitica  
      (c) Religio Medici  
@@ -3361,7 +3395,7 @@
      </blockquote>
      </details>
 
-197. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
+199. **Who wrote “A Vindication of the Rights of Women”?** *[49th BCS 2025-10-10]*  
      (a) Claire Clairmont  
      (b) Marry Wollstonecraft  
      (c) Mary Wollstonecraft Godwin  
@@ -3380,7 +3414,7 @@
      </blockquote>
      </details>
 
-198. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
+200. **Who was the writer of the autobiographical as well as political essay ‘Shooting and Elephant’?** *[47th BCS 2025-09-19]*  
      (a) Francis Bacon  
      (b) George Orwell  
      (c) Joseph Addison  
@@ -3397,7 +3431,7 @@
      </blockquote>
      </details>
 
-199. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
+201. **Who of the following compiled an English Dictionary?** *[46th BCS 2024-04-26]*  
      (a) Samuel Johnson  
      (b) T.S. Eliot  
      (c) John Dryden  
@@ -3414,7 +3448,7 @@
      </blockquote>
      </details>
 
-200. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
+202. **Who is the most famous satirist in English literature?** *[46th BCS 2024-04-26]*  
      (a) Alexander Pope  
      (b) Jonathan Swift  
      (c) John Dryden  
@@ -3431,7 +3465,7 @@
      </blockquote>
      </details>
 
-201. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
+203. **Francis Bacon is an illustrious-** *[44th BCS 2022-05-27]*  
      (a) essayist  
      (b) dramatist  
      (c) novelist  
@@ -3448,7 +3482,7 @@
      </blockquote>
      </details>
 
-202. **The most famous satirist in English literature is–** *[38th BCS 2017-12-29]*  
+204. **The most famous satirist in English literature is–** *[38th BCS 2017-12-29]*  
      (a) Jonathan Swift  
      (b) Alexander Pope  
      (c) Joseph Addison  
@@ -3465,7 +3499,7 @@
      </blockquote>
      </details>
 
-203. **Who wrote “Biographia Literaria”?** *[37th BCS 2016-09-30]*  
+205. **Who wrote “Biographia Literaria”?** *[37th BCS 2016-09-30]*  
      (a) Lord Byron  
      (b) P.B. Shelley  
      (c) S.T. Coleridge  
@@ -3482,7 +3516,7 @@
      </blockquote>
      </details>
 
-204. **"I have a ____ that one day this nation will live out the true meaning of its creed that all men are created equal."** *[29th BCS 2009-08-14]*  
+206. **"I have a ____ that one day this nation will live out the true meaning of its creed that all men are created equal."** *[29th BCS 2009-08-14]*  
      (a) desire  
      (b) hope  
      (c) dream  
@@ -3499,7 +3533,7 @@
      </blockquote>
      </details>
 
-205. **Who did write first engligh dictionary?** *[28th BCS 2008-11-28]*  
+207. **Who did write first engligh dictionary?** *[28th BCS 2008-11-28]*  
      (a) Boswell  
      (b) Ben Jonson  
      (c) Samuel Johnson  
@@ -3516,7 +3550,7 @@
      </blockquote>
      </details>
 
-206. **The first English dictionary was completed by-** *[15th BCS 1993-01-01]*  
+208. **The first English dictionary was completed by-** *[15th BCS 1993-01-01]*  
      (a) Iazak Walton  
      (b) Samuel Johnson  
      (c) Samuel Butler  
@@ -3533,7 +3567,7 @@
      </blockquote>
      </details>
 
-207. **What is the full name of the great American short story writer O’Henry?** *[14th BCS 1992-01-01]*  
+209. **What is the full name of the great American short story writer O’Henry?** *[14th BCS 1992-01-01]*  
      (a) Walt Whitman  
      (b) William Sydney Porter  
      (c) Marjorie Kinnan Rawlings  
@@ -3550,7 +3584,7 @@
      </blockquote>
      </details>
 
-208. **What was the real name of the great American short writer, ‘O Henry?** *[13th BCS 1992-01-01]*  
+210. **What was the real name of the great American short writer, ‘O Henry?** *[13th BCS 1992-01-01]*  
      (a) Samuel L.Clemen  
      (b) William Sydney Porter  
      (c) Fitz-James O’Brien  
@@ -3567,7 +3601,7 @@
      </blockquote>
      </details>
 
-209. **Who is the modern philosopher who was awarded Nobel Prize for literature?** *[12th BCS 1991-01-01]*  
+211. **Who is the modern philosopher who was awarded Nobel Prize for literature?** *[12th BCS 1991-01-01]*  
      (a) James Baker  
      (b) Dr. Kissinger  
      (c) Bertrand Russel  
@@ -3584,7 +3618,7 @@
      </blockquote>
      </details>
 
-210. **Who is the most famous satirist in English literature?** *[12th BCS 1991-01-01]*  
+212. **Who is the most famous satirist in English literature?** *[12th BCS 1991-01-01]*  
      (a) Alexander Pope  
      (b) Jonathan Swift  
      (c) William Wordsworth  
@@ -3597,6 +3631,23 @@
      <blockquote>
 
      **সঠিক উত্তর: (b) Jonathan Swift।** জোনাথন সুইফট ইংরেজি সাহিত্যের সবচেয়ে বিখ্যাত ব্যঙ্গ-রচয়িতা (satirist); তাঁর "Gulliver’s Travels" ও "A Modest Proposal" তীব্র সামাজিক-রাজনৈতিক ব্যঙ্গের জন্য বিখ্যাত।
+
+     </blockquote>
+     </details>
+
+213. **Who is the author of ‘India Wins Freedom’?** *[10th BCS 1989-01-01]*  
+     (a) Mahatma Gandhi  
+     (b) J. L. Nehru  
+     (c) Abul Kalam Azad  
+     (d) Moulana Akram Khan
+
+     answer: c — Abul Kalam Azad  
+
+     <details>
+     <summary><b>Explanation</b></summary>
+     <blockquote>
+
+     **সঠিক উত্তর: (c) Abul Kalam Azad।** "India Wins Freedom" মাওলানা আবুল কালাম আজাদের আত্মজীবনীমূলক গ্রন্থ, যেখানে তিনি ভারতের স্বাধীনতা সংগ্রাম ও দেশভাগের ঘটনাপ্রবাহ তুলে ধরেছেন।
 
      </blockquote>
      </details>

@@ -2,20 +2,20 @@
 
 | Subject | Questions |
 |---|---|
-| bangladesh-affairs | 860 |
-| english-language | 782 |
-| international-affairs | 742 |
-| bangla-sahitya | 561 |
-| math | 555 |
-| general-science | 507 |
-| bangla-bhasha | 439 |
-| english-literature | 210 |
+| bangladesh-affairs | 878 |
+| english-language | 795 |
+| international-affairs | 759 |
+| bangla-sahitya | 567 |
+| math | 571 |
+| general-science | 522 |
+| bangla-bhasha | 451 |
+| english-literature | 213 |
 | computer-ict | 203 |
 | mental-ability | 194 |
 | geography-environment | 154 |
 | ethics-governance | 125 |
 
-**Total: 5332**
+**Total: 5432**
 
 ---
 
@@ -64,8 +64,16 @@
 | 13th BCS (1992-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড চামেলী; uttoron slug "13rd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q64 override; অনেক সমীক্ষা-নির্ভর সময়সাপেক্ষ প্রশ্ন) |
 | 12th BCS (1991-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General, কোড সুরমা; uttoron slug "12nd-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৫টি ব্ল্যাঙ্ক সমাধান; Q14/Q82/Q83 override) |
 | 11th BCS (1991-10-17) | ✅ সম্পূর্ণ — ১০০ নম্বর (General; uttoron slug "11st-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ৩টি ব্ল্যাঙ্ক সমাধান; Q97 override) |
+| 10th BCS (1989-01-01) | ✅ সম্পূর্ণ — ১০০ নম্বর (General; uttoron slug "10th-bcs"), ১০০ প্রশ্ন (মিশ্র/সেকশনবিহীন; ২টি ব্ল্যাঙ্ক সমাধান; কোনো override নেই) |
 
-**পরবর্তী:** 10th BCS (একই লুপে; uttoron slug "10th-bcs")।
+**পরবর্তী:** সাধারণ বিসিএস প্রিলির ১০ম–৫০তম পর্যন্ত মূল লুপ সম্পূর্ণ। এরপর—৫১তম বিসিএস (অনুষ্ঠিত হলে) এবং task list অনুযায়ী ব্যাংক/প্রাইমারি/NTRCA জব সল্যুশন।
+
+### ১০মে নোট
+- **১০ম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, General; uttoron তারিখ 1989-01-01, slug "10th-bcs")। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 18, international-affairs 17, math 16, general-science 15, english-language 13, bangla-bhasha 12, bangla-sahitya 6, english-literature 3।
+- **override:** নেই (উৎসের সব active উত্তর গ্রহণযোগ্য)।
+- **২টি ব্ল্যাঙ্ক সমাধান (উৎসে active উত্তর নেই, সময়সাপেক্ষ):** Q55 (পিএলও-এর সদর দপ্তর → তিউনিস; ১৯৮২-পরবর্তী, পরে স্থানান্তরিত), Q59 (তৎকালীন জাতিসংঘ সদস্য সংখ্যা → ~১৫৮; বর্তমানে ১৯৩)।
+- **নোটসহ উৎসের উত্তর:** Q36 (সংবিধান প্রবর্তন → ১৬ ডিসেম্বর ১৯৭২; উৎসের অপশনে "ডিসেস্বর" বানান-ত্রুটি, byte-identical রাখা)।
+- answer-key DOM-এর active লেবেল থেকে অবস্থান-ভিত্তিক পুরো ১০০টি যাচাই; গাণিতিক প্রশ্নগুলো হিসাব করে ক্রস-চেক।
 
 ### ১১তমে নোট
 - **১১তম মিশ্র/সেকশনবিহীন পেপার** (১০০ নম্বর, General; uttoron তারিখ 1991-10-17, slug "11st-bcs")। বিষয়ভিত্তিক বণ্টন (মোট ১০০): bangladesh-affairs 18, international-affairs 17, english-language 14, general-science 13, math 17, bangla-bhasha 9, bangla-sahitya 8, english-literature 2, computer-ict 2।
